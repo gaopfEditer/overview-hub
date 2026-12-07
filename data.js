@@ -14702,5 +14702,110 @@ MVP 功能范围：编码检测与转换、分隔符/引号修复、坏行报告
 
 动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 Website Order-Handling Claude Chatbot（382） / Build AI Real Estate Management Platform（345，新进，已排除） / AI Order Processing Automation（329，新进） / WordPress Course Site Redesign - from Craft CMS to WP（322，新进） / WKP WEB SITE（321，新进） / Service Booking Website Development（269，新进） / Build Appointment Booking Business Website（257） / Local Service Booking App Development（231，新进） / AI Telegram Support Chatbot Build（161，新进） / Appointment Booking Mobile App Build（138，新进） / Local Service Booking App Development - 30/11/2026 13:53 EST（135，新进） / Photo-Enhanced Service Booking Website（130，新进） / SENIOR MACHINE LEARNING ENGINEER（130，新进） / WooCommerce Gift Booking Cart Setup（130，新进） / Website For Cafe（124，新进） / Clinic Management SaaS Development（120） / Local Service Booking App Development - 28/11/2026 16:31 EST（120，新进） / Move Your Clients' Apps from Vercel/Supabase to DODIL - Paid per Client（94，新进） / Review & Productise Aluminium Dog Crate for SA Pickups（80） / MediBookHome Web and Apps（77，新进，已排除） / Blender Technical Animator for TVET Videos（74，新进） / Business Booking Mobile App in FlutterFlow and Flutter with Supabase（73，新进） / Meta WhatsApp Embedded Signup Setup（68，新进） / Virtual Assistant: Email & Support（57，新进） / All-Rounder Digital Business Manager & Growth Specialist for LoanSathi.in（47，新进） / Cleaning Service SEO & Marketing（41，新进） / NSE Options Dynamic Flip Trading Bot（35，新进） / Sales-Focused IG & TikTok Management（29，新进） / UK Business Development Manager – B2B Sales, Partnership Negotiation & Healthcare Service Launch（25，新进） / Remote AI Automation Appointment Setter（14，新进） / Cold Caller / Appointment Setter - US Business Owners (100% Commission)（12） / Event Promotion & Business Development Freelancers（8，新进） / Experienced B2B SaaS Appointment Setter – HR Decision-Makers – Commission Only（6） / Bosch Fire Alarm Commissioning Expert（1）。本刷淡出的 De todo en Comidas Criollas y Boricuas（281）、n8n AI Chatbot: Web & WhatsApp（386）、WhatsApp AI FAQ Chatbot Build（73）、Automated Appointment Booking Software（87）、Ayurvedic Physician Appointment Website（100）、Ayurvedic Physician Appointment Website -- 2（92）、AI Lead Generation Automation Expert（141）、AI Shopify Store Automation Expert（161）、Appointment Scheduling Call Assistant（23）、Cross-Platform Car Rental App（256）、Dual-Side Service Booking App（213）、Dubai Salon Local SEO Overhaul（313）、Healthcare Clinic Website with Booking（281）、LeadGenaration Agency（25）、Mobile Detailing CRM & Web Integration（451）、Mobile Detailing CRM Setup（165）、My Chip Server（75）、Online Rental Boyfriend Marketplace（80）、Perth Salon SaaS Appointment Setters（32）、Remote Medical Admin Client Support（63）、Spa Bookings Social Media Manager（38）、Thar Roxx Spare-Wheel Cover Template（9）、Automate Three Business Websites（361）、Commission-Based Sales Partner for Software Development Agency (Web, Mobile & AI)（12），不补投。
 `},
+{"id": "doc-radar-pulse-1207", "title": "需求雷达脉搏 2026-12-07（06:42 早间）", "theme": "市场研究", "date": "2026-12-07 06:42", "summary": "公开池 28/1→29/0 @06:42（相对晚间 01:57，新进21/淡出20）。推荐仍空。KW 4：Build Gym WhatsApp AI Automation 98→123、WhatsApp Business Setup for Startup 29、AI Chatbot Integration Needed 313、AI Telegram Support Chatbot Build 182→196，都不投。本刷最大涨幅是 WKP WEB SITE 342→378。新进 WhatsApp Business Setup for Startup（29）、AI Chatbot Integration Needed（313）、AI Marketing Chat Automation Setup（187）、AI Triage & Clinic Automation（218）、Android Vehicle Tracking Application（81）、Bilingual Receptionist for Patient Scheduling（6）、Build Booking Management Mobile App（37）、Build Mobile Booking & Sales App（74）、Car Wash Booking Marketplace Development（286）、Cyprus Services Marketplace Platform Development（166）、Generate Travel Leads Through Instagram（20）、Ocean Freight Booking Coordinator（0）、Phone Callers: Confirm Dealership Software (DMS) for 21,000 Auto Dealers in US & Canada -- 2（25）、Remote Customer Support Agent - UK Console Repair Company (Long-term)（71）、Service Booking Mobile App（142）、UK Vehicle Marketplace MVP Development（183）、US Sales & Marketing Partner for AI Voice Receptionist SaaS (Lifetime Recurring Commission)（5）、Virtual Assistant for Client Outreach（50）、Virtual Companion Booking Platform（56）、Build AI Review Copilot PWA（91）、Trekking Trip Website Development（98），不投。淡出 Move Your Clients' Apps from Vercel/Supabase to DODIL - Paid per Client（94）、Meta WhatsApp Embedded Signup Setup（69）、Appointment Booking Mobile App Build（159）、AI Order Processing Automation（343）、All-Rounder Digital Business Manager & Growth Specialist for LoanSathi.in（48）、B2B Promotional Calling Campaign（10）、Boutique Hotel Content Shoot in North Goa（2）、Create Informative Business Website（158）、E-commerce QA Tester Needed（113）、Local Service Booking App Development - 28/11/2026 16:31 EST（125）、Local Service Booking App Development - 30/11/2026 13:53 EST（151）、Luxury Trip Itinerary PDF Design (Beutify already made pdf)（44）、Remote AI Automation Appointment Setter（17）、Sales-Focused Facebook Video Ads（25）、Sales-Focused IG & TikTok Management（29）、SENIOR MACHINE LEARNING ENGINEER（140）、Service Booking Website Development（275）、Spain Email & Calendar Assistant（40）、UK Business Development Manager – B2B Sales, Partnership Negotiation & Healthcare Service Launch（25）、Complete MediBookHome Web and Flutter Apps（71），不补投。机会卡 145→134，观察 13→2。", "tags": ["雷达", "Freelancer", "脉搏", "预约", "高客单", "SEO", "早间", "29帖", "KW4", "BuildGymWhatsAppAIAutomation", "WhatsAppBusinessSetupForStar", "AIChatbotIntegrationNeeded", "AITelegramSupportChatbotBuil", "AIMarketingChatAutomationSet", "AITriageClinicAutomation", "AndroidVehicleTrackingApplic", "BilingualReceptionistForPati", "BuildBookingManagementMobile", "BuildMobileBookingSalesApp", "CarWashBookingMarketplaceDev", "CyprusServicesMarketplacePla", "GenerateTravelLeadsThroughIn", "OceanFreightBookingCoordinat", "PhoneCallersConfirmDealershi", "RemoteCustomerSupportAgentUK", "ServiceBookingMobileApp", "UKVehicleMarketplaceMVPDevel", "USSalesMarketingPartnerFor", "VirtualAssistantForClientOut", "VirtualCompanionBookingPlatf", "BuildAIReviewCopilotPWA", "TrekkingTripWebsiteDevelopme", "淡出MoveYourClientsAppsFrom", "淡出MetaWhatsAppEmbeddedSign", "淡出AppointmentBookingMobile", "淡出AIOrderProcessingAutomat", "淡出AllRounderDigitalBusines", "淡出B2BPromotionalCallingCam", "淡出BoutiqueHotelContentShoo", "淡出CreateInformativeBusines", "淡出ECommerceQATesterNeeded", "淡出LocalServiceBookingAppDe", "淡出LuxuryTripItineraryPDFDe", "淡出RemoteAIAutomationAppoin", "淡出SalesFocusedFacebookVide", "淡出SalesFocusedIGTikTokMana"], "source": "", "path": "docs/notes/radar_pulse_2026-12-07.md", "related_docs": ["doc-radar-pulse-1019", "doc-radar-pulse-1020", "doc-radar-pulse-1021", "doc-radar-pulse-1022", "doc-radar-pulse-1023", "doc-radar-pulse-1026", "doc-radar-pulse-1027", "doc-radar-pulse-1028", "doc-radar-pulse-1029", "doc-radar-pulse-1030"], "content": `# 需求雷达脉搏 · 2026-12-07（Asia/Shanghai）
+
+## 早间脉搏（约 08:57 +08；雷达 06:42）
+
+来源：线上 requirement-trendradar data/meta.json + job_leads.json（published_at 2026-12-07 06:42:36 +08，every_4h；job_leads_run_id 20261207-064138-9a20efe7；last_run_id 20261207-064236-8f457554；opportunities_run_id 20261207-064236-85f440eb）。公开数据 only。相对 晚间 01:57 的 28/1：帖数 +1 → 29，推荐池 仍空；新进 21 / 淡出 20。
+
+| 指标 | 数值 |
+|---|---|
+| 帖子总数 | **29**（晚间 01:57 28） |
+| 推荐数量 | **0** |
+| Job ingest | OK |
+| Fiverr | 仍跳过（HTTP 403 login/bot wall at https://www.fiverr.com/buyer_requests） |
+| Trends | 仍 demo |
+| 周榜 | weekly_source=computed、weekly_demo_active=false（2026-W50）；关键词周榜仍空，apps_top 以 Product Hunt 为主，不作建站主线 |
+
+## 雷达推荐
+
+- 无（公开池推荐数 0）。
+
+## 关键词过关但仍不推荐（事实）
+
+| 帖 | 预算 | 标 | score | 备注 |
+|---|---|---|---|---|
+| **Build Gym WhatsApp AI Automation** | ₹2000–6000 | 98→**123** | 75 | 加固/命中tool: n8n, chatbot；一期未过；红海，不投 |
+| **WhatsApp Business Setup for Startup** | ₹600–1500 | **29** | 75 | 嵌入/命中tool: whatsapp business；一期未过，不投 |
+| **AI Chatbot Integration Needed** | $250–750 | **313** | 67 | 加固/命中phrase: chatbot；红海，不投 |
+| **AI Telegram Support Chatbot Build** | ₹750–1250/hr | 182→**196** | 67 | 加固/命中phrase: chatbot；一期未过；红海，不投 |
+
+关键词过关 4 张，都不投。
+
+## 相对 晚间 01:57 变化（事实）
+
+- 推荐池仍空；KW 主信号：Build Gym WhatsApp AI Automation 98→123；新进 WhatsApp Business Setup for Startup 29；新进 AI Chatbot Integration Needed 313；AI Telegram Support Chatbot Build 182→196。都不投。
+- **WKP WEB SITE**：342→**378** → +36，本刷最大涨幅；关键词未过；一期未过；红海，不投
+- **Build Gym WhatsApp AI Automation**：98→**123** → +25；一期未过；红海，不投
+- **AI Telegram Support Chatbot Build**：182→**196** → +14；一期未过；红海，不投
+- **AI Calling + WhatsApp Automation + CRM Software (Complete Solution) for loansathi.in**：167→**180** → +13；关键词未过；一期未过；红海，不投
+- **Rideshare Virtual Admin Assistant Needed**：116→**127** → +11；关键词未过；一期未过；红海，不投
+- **Proactive Virtual & Personal Assistant – Email, Research, Scheduling & Follow-Ups ($5/Week)**：22→**28** → +6；关键词未过；一期未过，不投
+- 其他在池涨幅：Rental Boyfriend Marketplace Platform 45→**46**（+1）。
+- 持平：Blender Technical Animator for TVET Videos **76**。
+- **淡出**（对比包在池、本刷不在池）：
+
+  | 帖 | 对比标 | 预算 | 备注 |
+  |---|---|---|---|
+  | **Move Your Clients' Apps from Vercel/Supabase to DODIL - Paid per Client** | 94 | $30–1000 | **本刷淡出**；不补投 |
+  | **Meta WhatsApp Embedded Signup Setup** | 69 | ₹1500–12500 | **本刷淡出**；一期未过，不补投 |
+  | **Appointment Booking Mobile App Build** | 159 | ₹12500–37500 | **本刷淡出**；一期未过；红海，不补投 |
+  | **AI Order Processing Automation** | 343 | €250–750 | **本刷淡出**；关键词未过；一期未过；红海，不补投 |
+  | **All-Rounder Digital Business Manager & Growth Specialist for LoanSathi.in** | 48 | ₹10000–50000 | **本刷淡出**；关键词未过；一期未过，不补投 |
+  | **B2B Promotional Calling Campaign** | 10 | $15–25/hr | **本刷淡出**；关键词未过；一期未过，不补投 |
+  | **Boutique Hotel Content Shoot in North Goa** | 2 | ₹1500–12500 | **本刷淡出**；关键词未过；一期未过，不补投 |
+  | **Create Informative Business Website** | 158 | ₹12500–37500 | **本刷淡出**；关键词未过；一期未过；红海，不补投 |
+  | **E-commerce QA Tester Needed** | 113 | ₹1500–12500 | **本刷淡出**；关键词未过；一期未过；红海，不补投 |
+  | **Local Service Booking App Development - 28/11/2026 16:31 EST** | 125 | $50 | **本刷淡出**；关键词未过；一期未过；红海，不补投 |
+  | **Local Service Booking App Development - 30/11/2026 13:53 EST** | 151 | $50 | **本刷淡出**；关键词未过；一期未过；红海，不补投 |
+  | **Luxury Trip Itinerary PDF Design (Beutify already made pdf)** | 44 | ₹600–1500 | **本刷淡出**；关键词未过；一期未过，不补投 |
+  | **Remote AI Automation Appointment Setter** | 17 | €20000–50000 | **本刷淡出**；关键词未过；一期未过；销售/电销岗，不补投 |
+  | **Sales-Focused Facebook Video Ads** | 25 | ₹600–1500 | **本刷淡出**；关键词未过；一期未过；销售/电销岗，不补投 |
+  | **Sales-Focused IG & TikTok Management** | 29 | $10–30 | **本刷淡出**；关键词未过；一期未过；销售/电销岗，不补投 |
+  | **SENIOR MACHINE LEARNING ENGINEER** | 140 | $15–25/hr | **本刷淡出**；关键词未过；一期未过；红海，不补投 |
+  | **Service Booking Website Development** | 275 | $25–50/hr | **本刷淡出**；关键词未过；一期未过；红海，不补投 |
+  | **Spain Email & Calendar Assistant** | 40 | $250–750 | **本刷淡出**；关键词未过；一期未过，不补投 |
+  | **UK Business Development Manager – B2B Sales, Partnership Negotiation & Healthcare Service Launch** | 25 | £250–750 | **本刷淡出**；关键词未过；一期未过；销售/电销岗，不补投 |
+  | **Complete MediBookHome Web and Flutter Apps** | 71 | ₹3000–10000 | **本刷淡出**；已排除；关键词未过；一期未过，不补投 |
+
+- **新进**：
+
+  | 帖 | 标 | 预算 | 备注 |
+  |---|---|---|---|
+  | **WhatsApp Business Setup for Startup** | **29** | ₹600–1500 | 本刷入池即 29 标；一期未过，不投 |
+  | **AI Chatbot Integration Needed** | **313** | $250–750 | 本刷入池即 313 标；入池即红海，不投 |
+  | **AI Marketing Chat Automation Setup** | **187** | $30–250 | 本刷入池即 187 标；关键词未过；一期未过；入池即红海，不投 |
+  | **AI Triage & Clinic Automation** | **218** | $1500–3000 | 本刷入池即 218 标；关键词未过；一期未过；入池即红海，不投 |
+  | **Android Vehicle Tracking Application** | **81** | ₹12500–37500 | 本刷入池即 81 标；关键词未过；一期未过，不投 |
+  | **Bilingual Receptionist for Patient Scheduling** | **6** | $3–4/hr | 本刷入池即 6 标；关键词未过；一期未过，不投 |
+  | **Build Booking Management Mobile App** | **37** | ₹600–1500 | 本刷入池即 37 标；关键词未过；一期未过，不投 |
+  | **Build Mobile Booking & Sales App** | **74** | ₹12500–37500 | 本刷入池即 74 标；关键词未过；一期未过；销售/电销岗，不投 |
+  | **Car Wash Booking Marketplace Development** | **286** | $8–15/hr | 本刷入池即 286 标；关键词未过；一期未过；入池即红海，不投 |
+  | **Cyprus Services Marketplace Platform Development** | **166** | €6–12/hr | 本刷入池即 166 标；关键词未过；一期未过；入池即红海，不投 |
+  | **Generate Travel Leads Through Instagram** | **20** | ₹12500–37500 | 本刷入池即 20 标；关键词未过；一期未过，不投 |
+  | **Ocean Freight Booking Coordinator** | **0** | $15–25/hr | 本刷入池即 0 标；关键词未过；一期未过，不投 |
+  | **Phone Callers: Confirm Dealership Software (DMS) for 21,000 Auto Dealers in US & Canada -- 2** | **25** | $250–750 | 本刷入池即 25 标；关键词未过；一期未过，不投 |
+  | **Remote Customer Support Agent - UK Console Repair Company (Long-term)** | **71** | $700–800 | 本刷入池即 71 标；关键词未过；一期未过，不投 |
+  | **Service Booking Mobile App** | **142** | ₹12500–37500 | 本刷入池即 142 标；关键词未过；一期未过；入池即红海，不投 |
+  | **UK Vehicle Marketplace MVP Development** | **183** | $1500–1800 | 本刷入池即 183 标；关键词未过；入池即红海，不投 |
+  | **US Sales & Marketing Partner for AI Voice Receptionist SaaS (Lifetime Recurring Commission)** | **5** | $5000–10000 | 本刷入池即 5 标；关键词未过；一期未过；销售/电销岗，不投 |
+  | **Virtual Assistant for Client Outreach** | **50** | $30–250 | 本刷入池即 50 标；关键词未过；一期未过，不投 |
+  | **Virtual Companion Booking Platform** | **56** | ₹12500–37500 | 本刷入池即 56 标；关键词未过；一期未过，不投 |
+  | **Build AI Review Copilot PWA** | **91** | ₹37500–75000 | 本刷入池即 91 标；已排除；关键词未过；一期未过，不投 |
+  | **Trekking Trip Website Development** | **98** | ₹1500–12500 | 本刷入池即 98 标；已排除；关键词未过；一期未过，不投 |
+
+- 机会卡包：145→**134**（opportunities_run_id 20261207-064236-85f440eb）。观察 13→**2**：新升/新进观察 **claude code local workflow**（本地 Agent 工作流，锚 2026 Year in Code）；淡出观察 **Move Your Clients' Apps from Vercel/Supabase to DODIL - Paid per Client**、**Reverbot**、**ai app launch health check**、**ai generated app security audit**、**browser automation agent playwright**、**hire freelance ai chatbot developer**、**n8n ai agent docker**、**n8n custom ai agent workflow**、**openai assistants api integration agent**、**telegram customer support bot developer**、**veterinary appointment website developer**、**web scraping gpt agent python**；仍在观察 **woocommerce rest api integration developer**（锚 HideTheRest）。观察卡付费意图分均为 0，不改 SEO 下一动作；PH 产品卡仍不作建站主线。雷达包内仍无 Go 卡。SEO 主线仍优先周边 Go 卡 HiddenRoles（ATS Careers Detector），不随观察名单改道。周榜 2026-W50，apps_top 前项：Ultramock、the kluc、TixSight、Rex by Superlogical、still.boom、Spyfolio、HideTheRest、musicrank；新进榜：无新进榜摘录。PH 周榜涨幅不作建站主线，不当 SEO 实盘信号。
+
+### 本地 intel 扫描（相对上次 hub 提交 12-02 09:01）
+
+- /workspace/freelancer/：仍无新于 10-26 晚分层短名单 / discover / templates；无新 demand_samples_*。
+- /workspace/upwork/：无今日新 checked/digest/screened。
+- /workspace/出海变现/：无新要点正文。
+- /workspace/demand-radar/：exports 仍无新可读岗位导出。
+- /workspace/notes/radar-daily/reminded-ids.json：若无新文件则仍停在上次记录；本轮无新二次扫描文件。
+- 接单短名单目录无新 md/txt；本轮实质增量若有，来自线上雷达包。
+
+动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 WKP WEB SITE（378） / AI Chatbot Integration Needed（313，新进） / Car Wash Booking Marketplace Development（286，新进） / AI Triage & Clinic Automation（218，新进） / AI Telegram Support Chatbot Build（196） / AI Marketing Chat Automation Setup（187，新进） / UK Vehicle Marketplace MVP Development（183，新进） / AI Calling + WhatsApp Automation + CRM Software (Complete Solution) for loansathi.in（180） / Cyprus Services Marketplace Platform Development（166，新进） / Service Booking Mobile App（142，新进） / Rideshare Virtual Admin Assistant Needed（127） / Build Gym WhatsApp AI Automation（123） / Trekking Trip Website Development（98，新进，已排除） / Build AI Review Copilot PWA（91，新进，已排除） / Android Vehicle Tracking Application（81，新进） / Blender Technical Animator for TVET Videos（76） / Build Mobile Booking & Sales App（74，新进） / Remote Customer Support Agent - UK Console Repair Company (Long-term)（71，新进） / Virtual Companion Booking Platform（56，新进） / Virtual Assistant for Client Outreach（50，新进） / Rental Boyfriend Marketplace Platform（46） / Build Booking Management Mobile App（37，新进） / WhatsApp Business Setup for Startup（29，新进） / Proactive Virtual & Personal Assistant – Email, Research, Scheduling & Follow-Ups ($5/Week)（28） / Phone Callers: Confirm Dealership Software (DMS) for 21,000 Auto Dealers in US & Canada -- 2（25，新进） / Generate Travel Leads Through Instagram（20，新进） / Bilingual Receptionist for Patient Scheduling（6，新进） / US Sales & Marketing Partner for AI Voice Receptionist SaaS (Lifetime Recurring Commission)（5，新进） / Ocean Freight Booking Coordinator（0，新进）。本刷淡出的 Move Your Clients' Apps from Vercel/Supabase to DODIL - Paid per Client（94）、Meta WhatsApp Embedded Signup Setup（69）、Appointment Booking Mobile App Build（159）、AI Order Processing Automation（343）、All-Rounder Digital Business Manager & Growth Specialist for LoanSathi.in（48）、B2B Promotional Calling Campaign（10）、Boutique Hotel Content Shoot in North Goa（2）、Create Informative Business Website（158）、E-commerce QA Tester Needed（113）、Local Service Booking App Development - 28/11/2026 16:31 EST（125）、Local Service Booking App Development - 30/11/2026 13:53 EST（151）、Luxury Trip Itinerary PDF Design (Beutify already made pdf)（44）、Remote AI Automation Appointment Setter（17）、Sales-Focused Facebook Video Ads（25）、Sales-Focused IG & TikTok Management（29）、SENIOR MACHINE LEARNING ENGINEER（140）、Service Booking Website Development（275）、Spain Email & Calendar Assistant（40）、UK Business Development Manager – B2B Sales, Partnership Negotiation & Healthcare Service Launch（25）、Complete MediBookHome Web and Flutter Apps（71），不补投。
+`},
 ]
 };
