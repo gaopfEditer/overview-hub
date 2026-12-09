@@ -14951,5 +14951,465 @@ MVP 功能范围：编码检测与转换、分隔符/引号修复、坏行报告
 
 动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 WKP WEB SITE（378） / Car Wash Booking Marketplace Development（313） / AI Triage & Clinic Automation（235） / Cyprus Services Marketplace Platform Development（203） / AI Telegram Support Chatbot Build（200） / UK Vehicle Marketplace MVP Development（190） / AI Marketing Chat Automation Setup（189） / AI Calling + WhatsApp Automation + CRM Software (Complete Solution) for loansathi.in（183） / Service Booking Mobile App（145） / Rideshare Virtual Admin Assistant Needed（128） / Build Gym WhatsApp AI Automation（125） / Build AI Review Copilot PWA（116，已排除） / Android Vehicle Tracking Application（91） / Virtual Companion Booking Platform（83） / Remote Clinic Administration Support（58） / Virtual Assistant for Client Outreach（50） / Rental Boyfriend Marketplace Platform（46） / Instagram Travel Ad Video Editing（32，新进） / Phone Callers: Confirm Dealership Software (DMS) for 21,000 Auto Dealers in US & Canada -- 2（25） / English-Speaking Client Acquisition Expert（16） / Remote Admin and Product Design Support（13） / Sales Partner for Booking Systems and Custom Software | 10% Commission ( US, UK, EU, Aus )（8，新进） / UK Cold Caller for Roofers（8，新进） / Cold Calling for Michigan Cleaning Leads（7，新进） / Bilingual Receptionist for Patient Scheduling（6） / US Sales & Marketing Partner for AI Voice Receptionist SaaS (Lifetime Recurring Commission)（6） / Ocean Freight Booking Coordinator（2）。本刷淡出的 Build Booking Management Mobile App（49）、Build Mobile Booking & Sales App（94）、Custom POS Billing Software Development（189），不补投。
 `},
+{"id": "doc-radar-pulse-1208", "title": "需求雷达脉搏 2026-12-08（05:32 早间 → 18:18 晚间）", "theme": "市场研究", "date": "2026-12-08 18:18", "summary": "晚间雷达 18:18：公开池 28/0→26/0（相对早间 05:32，新进7/淡出9）。推荐仍空。KW 2：Build Gym WhatsApp AI Automation 127→129、新进 Agentic AI Chatbot for Business Automation 53，都不投。本刷最大涨幅是 SaaS Marketing Lead 70→85。机会卡 129→144，观察 3→11；观察卡付费意图分均为 0，SEO 仍优先 HiddenRoles。", "tags": ["雷达", "Freelancer", "脉搏", "高客单", "SEO", "早间", "晚间", "26帖", "KW2", "BuildGymWhatsAppAIAutomation", "AgenticAIChatbotForBusiness"], "source": "", "path": "docs/notes/radar_pulse_2026-12-08.md", "related_docs": ["doc-radar-pulse-1112", "doc-radar-pulse-1113", "doc-radar-pulse-1116", "doc-radar-pulse-1117", "doc-radar-pulse-1118", "doc-radar-pulse-1119", "doc-radar-pulse-1120", "doc-radar-pulse-1124", "doc-radar-pulse-1201", "doc-radar-pulse-1207"], "content": `# 需求雷达脉搏 · 2026-12-08（Asia/Shanghai）
+
+## 早间脉搏（约 09:01 +08；雷达 05:32）
+
+来源：线上 requirement-trendradar data/meta.json + job_leads.json（published_at 2026-12-08 05:32:20 +08，every_4h；job_leads_run_id 20261208-053121-befad7d4；last_run_id 20261208-053219-6bfc48f4；opportunities_run_id 20261208-053219-c4d64f05）。公开数据 only。相对 下午 14:59 的 26/0：帖数 +2 → 28，推荐池 仍空；新进 9 / 淡出 7。
+
+| 指标 | 数值 |
+|---|---|
+| 帖子总数 | **28**（下午 14:59 26） |
+| 推荐数量 | **0** |
+| Job ingest | OK |
+| Fiverr | 仍跳过（HTTP 403 login/bot wall at https://www.fiverr.com/buyer_requests） |
+| Trends | 仍 demo |
+| 周榜 | weekly_source=computed、weekly_demo_active=false（2026-W50）；关键词周榜仍空，apps_top 以 Product Hunt 为主，不作建站主线 |
+
+## 雷达推荐
+
+- 无（公开池推荐数 0）。
+
+## 关键词过关但仍不推荐（事实）
+
+| 帖 | 预算 | 标 | score | 备注 |
+|---|---|---|---|---|
+| **Build Gym WhatsApp AI Automation** | ₹2000–6000 | 124→**127** | 75 | 加固/命中tool: n8n, chatbot；一期未过；红海，不投 |
+| **AI Telegram Support Chatbot Build** | ₹750–1250/hr | 199→**205** | 67 | 加固/命中phrase: chatbot；一期未过；红海，不投 |
+
+关键词过关 2 张，都不投。
+
+## 相对 下午 14:59 变化（事实）
+
+- 推荐池仍空；KW 主信号：Build Gym WhatsApp AI Automation 124→127；AI Telegram Support Chatbot Build 199→205。都不投。
+- **Remote Clinic Administration Support**：46→**79** → +33，本刷最大涨幅；关键词未过；一期未过，不投
+- **Car Wash Booking Marketplace Development**：303→**331** → +28；关键词未过；一期未过；红海，不投
+- **Cyprus Services Marketplace Platform Development**：195→**223** → +28；关键词未过；一期未过；红海，不投
+- **AI Triage & Clinic Automation**：230→**256** → +26；关键词未过；一期未过；红海，不投
+- **Build AI Review Copilot PWA**：112→**135** → +23；已排除；关键词未过；一期未过；红海，不投
+- **UK Vehicle Marketplace MVP Development**：189→**202** → +13；关键词未过；红海，不投
+- **Android Vehicle Tracking Application**：88→**97** → +9；关键词未过；一期未过，不投
+- **AI Telegram Support Chatbot Build**：199→**205** → +6；一期未过；红海，不投
+- **Build Gym WhatsApp AI Automation**：124→**127** → +3；一期未过；红海，不投
+- **AI Calling + WhatsApp Automation + CRM Software (Complete Solution) for loansathi.in**：183→**186** → +3；关键词未过；一期未过；红海，不投
+- 其他在池涨幅：AI Marketing Chat Automation Setup 189→**191**（+2）、Service Booking Mobile App 144→**146**（+2）、Rental Boyfriend Marketplace Platform 46→**47**（+1）、Rideshare Virtual Admin Assistant Needed 128→**129**（+1）、WKP WEB SITE 378→**379**（+1）。
+- 持平：Bilingual Receptionist for Patient Scheduling **6**、Phone Callers: Confirm Dealership Software (DMS) for 21,000 Auto Dealers in US & Canada -- 2 **25**、US Sales & Marketing Partner for AI Voice Receptionist SaaS (Lifetime Recurring Commission) **6**、Virtual Assistant for Client Outreach **50**。
+- **淡出**（对比包在池、本刷不在池）：
+
+  | 帖 | 对比标 | 预算 | 备注 |
+  |---|---|---|---|
+  | **Build Booking Management Mobile App** | 49 | ₹600–1500 | **本刷淡出**；关键词未过；一期未过，不补投 |
+  | **Build Mobile Booking & Sales App** | 94 | ₹12500–37500 | **本刷淡出**；关键词未过；一期未过；销售/电销岗，不补投 |
+  | **Custom POS Billing Software Development** | 189 | $30–250 | **本刷淡出**；关键词未过；一期未过；红海，不补投 |
+  | **English-Speaking Client Acquisition Expert** | 16 | $2–8/hr | **本刷淡出**；关键词未过；一期未过，不补投 |
+  | **Ocean Freight Booking Coordinator** | 2 | $15–25/hr | **本刷淡出**；关键词未过；一期未过，不补投 |
+  | **Remote Admin and Product Design Support** | 11 | ₹12500–37500 | **本刷淡出**；关键词未过；一期未过，不补投 |
+  | **Virtual Companion Booking Platform** | 78 | ₹12500–37500 | **本刷淡出**；关键词未过；一期未过，不补投 |
+
+- **新进**：
+
+  | 帖 | 标 | 预算 | 备注 |
+  |---|---|---|---|
+  | **Agritourism Website Redesign & Booking** | **426** | $750–1500 | 本刷入池即 426 标；关键词未过；一期未过；入池即红海，不投 |
+  | **Build My Local Auto Shop Presence** | **79** | $15–25/hr | 本刷入池即 79 标；关键词未过；一期未过，不投 |
+  | **Cold Calling for Michigan Cleaning Leads** | **25** | $2–8/hr | 本刷入池即 25 标；关键词未过；一期未过，不投 |
+  | **Convert Wedding Leads Into Bookings** | **6** | ₹12500–37500 | 本刷入池即 6 标；关键词未过；一期未过，不投 |
+  | **Independent B2B Sales Partner – 40–55% Uncapped Commission** | **5** | $250–750 | 本刷入池即 5 标；关键词未过；一期未过；销售/电销岗，不投 |
+  | **Optimize Google Ads for Emergency Tyre Calls** | **68** | €30–250 | 本刷入池即 68 标；关键词未过；一期未过，不投 |
+  | **SaaS Marketing Lead** | **70** | $10–100 | 本刷入池即 70 标；关键词未过；一期未过，不投 |
+  | **Business Website with Online Booking** | **122** | ₹12500–37500 | 本刷入池即 122 标；已排除；关键词未过；一期未过；入池即红海，不投 |
+  | **Law Firm Website Development** | **229** | ₹12500–37500 | 本刷入池即 229 标；已排除；关键词未过；一期未过；入池即红海，不投 |
+
+- 机会卡包：131→**129**（opportunities_run_id 20261208-053219-c4d64f05）。观察 2→**3**：新升/新进观察 **ai app launch health check**（AI 上线加固，锚 Morrow - Company Brain / Company OS）、**ai generated app security audit**（AI 上线加固，锚 Morrow - Company Brain / Company OS）；淡出观察 **claude code local workflow**；仍在观察 **woocommerce rest api integration developer**（锚 Prestream）。观察卡付费意图分均为 0，不改 SEO 下一动作；PH 产品卡仍不作建站主线。雷达包内仍无 Go 卡。SEO 主线仍优先周边 Go 卡 HiddenRoles（ATS Careers Detector），不随观察名单改道。周榜 2026-W50，apps_top 前项：numen、Refgrow 3.0、Miga、Index for Mac、Cruise、Prestream、axel.md、HippO；新进榜：无新进榜摘录。PH 周榜涨幅不作建站主线，不当 SEO 实盘信号。
+
+### 本地 intel 扫描（相对上次 hub 提交 12-07 08:57）
+
+- /workspace/freelancer/：仍无新于 10-26 晚分层短名单 / discover / templates；无新 demand_samples_*。
+- /workspace/upwork/：无今日新 checked/digest/screened。
+- /workspace/出海变现/：无新要点正文。
+- /workspace/demand-radar/：exports 仍无新可读岗位导出。
+- /workspace/notes/radar-daily/reminded-ids.json：若无新文件则仍停在上次记录；本轮无新二次扫描文件。
+- 接单短名单目录无新 md/txt；本轮实质增量若有，来自线上雷达包。
+
+动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 Agritourism Website Redesign & Booking（426，新进） / WKP WEB SITE（379） / Car Wash Booking Marketplace Development（331） / AI Triage & Clinic Automation（256） / Law Firm Website Development（229，新进，已排除） / Cyprus Services Marketplace Platform Development（223） / AI Telegram Support Chatbot Build（205） / UK Vehicle Marketplace MVP Development（202） / AI Marketing Chat Automation Setup（191） / AI Calling + WhatsApp Automation + CRM Software (Complete Solution) for loansathi.in（186） / Service Booking Mobile App（146） / Build AI Review Copilot PWA（135，已排除） / Rideshare Virtual Admin Assistant Needed（129） / Build Gym WhatsApp AI Automation（127） / Business Website with Online Booking（122，新进，已排除） / Android Vehicle Tracking Application（97） / Build My Local Auto Shop Presence（79，新进） / Remote Clinic Administration Support（79） / SaaS Marketing Lead（70，新进） / Optimize Google Ads for Emergency Tyre Calls（68，新进） / Virtual Assistant for Client Outreach（50） / Rental Boyfriend Marketplace Platform（47） / Cold Calling for Michigan Cleaning Leads（25，新进） / Phone Callers: Confirm Dealership Software (DMS) for 21,000 Auto Dealers in US & Canada -- 2（25） / Bilingual Receptionist for Patient Scheduling（6） / Convert Wedding Leads Into Bookings（6，新进） / US Sales & Marketing Partner for AI Voice Receptionist SaaS (Lifetime Recurring Commission)（6） / Independent B2B Sales Partner – 40–55% Uncapped Commission（5，新进）。本刷淡出的 Build Booking Management Mobile App（49）、Build Mobile Booking & Sales App（94）、Custom POS Billing Software Development（189）、English-Speaking Client Acquisition Expert（16）、Ocean Freight Booking Coordinator（2）、Remote Admin and Product Design Support（11）、Virtual Companion Booking Platform（78），不补投。
+
+## 晚间脉搏（约 19:01 +08；雷达 18:18）
+
+来源：线上 requirement-trendradar data/meta.json + job_leads.json（published_at 2026-12-08 18:18:17 +08，every_4h；job_leads_run_id 20261208-181720-af217e39；last_run_id 20261208-181817-60a63c7c；opportunities_run_id 20261208-181817-7ed791ad）。公开数据 only。相对 早间 05:32 的 28/0：帖数 -2 → 26，推荐池 仍空；新进 7 / 淡出 9。
+
+| 指标 | 数值 |
+|---|---|
+| 帖子总数 | **26**（早间 05:32 28） |
+| 推荐数量 | **0** |
+| Job ingest | OK |
+| Fiverr | 仍跳过（HTTP 403 login/bot wall at https://www.fiverr.com/buyer_requests） |
+| Trends | 仍 demo |
+| 周榜 | weekly_source=fixture、weekly_demo_active=true（2026-W50）；关键词周榜有数据，apps_top 以 Product Hunt 为主，不作建站主线 |
+
+## 雷达推荐
+
+- 无（公开池推荐数 0）。
+
+## 关键词过关但仍不推荐（事实）
+
+| 帖 | 预算 | 标 | score | 备注 |
+|---|---|---|---|---|
+| **Build Gym WhatsApp AI Automation** | ₹2000–6000 | 127→**129** | 75 | 加固/命中tool: n8n, chatbot；一期未过；红海，不投 |
+| **Agentic AI Chatbot for Business Automation** | ₹600–1500 | **53** | 67 | 加固/命中phrase: chatbot；一期未过，不投 |
+
+关键词过关 2 张，都不投。
+
+## 相对 早间 05:32 变化（事实）
+
+- 推荐池仍空；KW 主信号：Build Gym WhatsApp AI Automation 127→129；新进 Agentic AI Chatbot for Business Automation 53。都不投。
+- **SaaS Marketing Lead**：70→**85** → +15，本刷最大涨幅；关键词未过；一期未过，不投
+- **Car Wash Booking Marketplace Development**：331→**337** → +6；关键词未过；一期未过；红海，不投
+- **Build AI Review Copilot PWA**：135→**140** → +5；已排除；关键词未过；一期未过；红海，不投
+- **AI Triage & Clinic Automation**：256→**260** → +4；关键词未过；一期未过；红海，不投
+- **Cold Calling for Michigan Cleaning Leads**：25→**28** → +3；关键词未过；一期未过，不投
+- **Cyprus Services Marketplace Platform Development**：223→**226** → +3；关键词未过；一期未过；红海，不投
+- 其他在池涨幅：Build Gym WhatsApp AI Automation 127→**129**（+2）、Android Vehicle Tracking Application 97→**99**（+2）、Service Booking Mobile App 146→**148**（+2）、UK Vehicle Marketplace MVP Development 202→**204**（+2）、Remote Clinic Administration Support 79→**80**（+1）、Rideshare Virtual Admin Assistant Needed 129→**130**（+1）、US Sales & Marketing Partner for AI Voice Receptionist SaaS (Lifetime Recurring Commission) 6→**7**（+1）。
+- 持平：Bilingual Receptionist for Patient Scheduling **6**、Phone Callers: Confirm Dealership Software (DMS) for 21,000 Auto Dealers in US & Canada -- 2 **25**、Rental Boyfriend Marketplace Platform **47**、Virtual Assistant for Client Outreach **50**。
+- 小降：**AI Calling + WhatsApp Automation + CRM Software (Complete Solution) for loansathi.in** 186→**185**（-1）；关键词未过；一期未过；红海，不投
+- 小降：**AI Marketing Chat Automation Setup** 191→**190**（-1）；关键词未过；一期未过；红海，不投
+- **淡出**（对比包在池、本刷不在池）：
+
+  | 帖 | 对比标 | 预算 | 备注 |
+  |---|---|---|---|
+  | **AI Telegram Support Chatbot Build** | 205 | ₹750–1250/hr | **本刷淡出**；一期未过；红海，不补投 |
+  | **Agritourism Website Redesign & Booking** | 426 | $750–1500 | **本刷淡出**；关键词未过；一期未过；红海，不补投 |
+  | **Build My Local Auto Shop Presence** | 79 | $15–25/hr | **本刷淡出**；关键词未过；一期未过，不补投 |
+  | **Convert Wedding Leads Into Bookings** | 6 | ₹12500–37500 | **本刷淡出**；关键词未过；一期未过，不补投 |
+  | **Independent B2B Sales Partner – 40–55% Uncapped Commission** | 5 | $250–750 | **本刷淡出**；关键词未过；一期未过；销售/电销岗，不补投 |
+  | **Optimize Google Ads for Emergency Tyre Calls** | 68 | €30–250 | **本刷淡出**；关键词未过；一期未过，不补投 |
+  | **WKP WEB SITE** | 379 | $30–250 | **本刷淡出**；关键词未过；一期未过；红海，不补投 |
+  | **Business Website with Online Booking** | 122 | ₹12500–37500 | **本刷淡出**；已排除；关键词未过；一期未过；红海，不补投 |
+  | **Law Firm Website Development** | 229 | ₹12500–37500 | **本刷淡出**；已排除；关键词未过；一期未过；红海，不补投 |
+
+- **新进**：
+
+  | 帖 | 标 | 预算 | 备注 |
+  |---|---|---|---|
+  | **Agentic AI Chatbot for Business Automation** | **53** | ₹600–1500 | 本刷入池即 53 标；一期未过，不投 |
+  | **Android Booking App Development** | **62** | ₹600–1500 | 本刷入池即 62 标；关键词未过；一期未过，不投 |
+  | **Build Rental Boyfriend Platform** | **98** | ₹12500–37500 | 本刷入池即 98 标；关键词未过；一期未过，不投 |
+  | **Custom Next.js Website for Alignx** | **114** | ₹1500–12500 | 本刷入池即 114 标；关键词未过；一期未过；入池即红海，不投 |
+  | **IRCTC Tatkal Booking Software Like Gaddar, OceanPro Etc.** | **45** | ₹12500–37500 | 本刷入池即 45 标；关键词未过；一期未过，不投 |
+  | **Jobs Marketplace App** | **229** | $2–8/hr | 本刷入池即 229 标；关键词未过；一期未过；入池即红海，不投 |
+  | **Wanted: SEO, AI Search, Google Ads & OTA Specialist** | **226** | €250–750 | 本刷入池即 226 标；关键词未过；一期未过；入池即红海，不投 |
+
+- 机会卡包：129→**144**（opportunities_run_id 20261208-181817-7ed791ad）。观察 3→**11**：新升/新进观察 **Reflex Workflows**（Product Hunt，锚 Reflex Workflows）、**browser automation agent playwright**（AI Agent，锚 Trigger.dev: Agent observability）、**claude code local workflow**（本地 Agent 工作流，锚 Reflex Workflows）、**intercom ai chatbot custom workflow**（AI 客服，锚 Reflex Workflows）、**n8n ai agent docker**（本地 Agent 工作流，锚 Trigger.dev: Agent observability）、**n8n custom ai agent workflow**（AI Agent，锚 Reflex Workflows）、**openai assistants api integration agent**（AI Agent，锚 Trigger.dev: Agent observability）、**playwright form filling bot automation**（AI Agent，锚 Enform）、**web scraping gpt agent python**（AI Agent，锚 Trigger.dev: Agent observability）；淡出观察 **woocommerce rest api integration developer**；仍在观察 **ai app launch health check**（锚 Evals by Agnost AI）、**ai generated app security audit**（锚 Evals by Agnost AI）。观察卡付费意图分均为 0，不改 SEO 下一动作；PH 产品卡仍不作建站主线。雷达包内仍无 Go 卡。SEO 主线仍优先周边 Go 卡 HiddenRoles（ATS Careers Detector），不随观察名单改道。周榜 2026-W50，apps_top 前项：Lovable、n8n；新进榜：无新进榜摘录。PH 周榜涨幅不作建站主线，不当 SEO 实盘信号。
+
+### 本地 intel 扫描（相对上次 hub 提交 12-07 08:57）
+
+- /workspace/freelancer/：仍无新于 10-26 晚分层短名单 / discover / templates；无新 demand_samples_*。
+- /workspace/upwork/：无今日新 checked/digest/screened。
+- /workspace/出海变现/：无新要点正文。
+- /workspace/demand-radar/：exports 仍无新可读岗位导出。
+- /workspace/notes/radar-daily/reminded-ids.json：若无新文件则仍停在上次记录；本轮无新二次扫描文件。
+- 接单短名单目录无新 md/txt；本轮实质增量若有，来自线上雷达包。
+
+动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 Car Wash Booking Marketplace Development（337） / AI Triage & Clinic Automation（260） / Jobs Marketplace App（229，新进） / Cyprus Services Marketplace Platform Development（226） / Wanted: SEO, AI Search, Google Ads & OTA Specialist（226，新进） / UK Vehicle Marketplace MVP Development（204） / AI Marketing Chat Automation Setup（190） / AI Calling + WhatsApp Automation + CRM Software (Complete Solution) for loansathi.in（185） / Service Booking Mobile App（148） / Build AI Review Copilot PWA（140，已排除） / Rideshare Virtual Admin Assistant Needed（130） / Build Gym WhatsApp AI Automation（129） / Custom Next.js Website for Alignx（114，新进） / Android Vehicle Tracking Application（99） / Build Rental Boyfriend Platform（98，新进） / SaaS Marketing Lead（85） / Remote Clinic Administration Support（80） / Android Booking App Development（62，新进） / Agentic AI Chatbot for Business Automation（53，新进） / Virtual Assistant for Client Outreach（50） / Rental Boyfriend Marketplace Platform（47） / IRCTC Tatkal Booking Software Like Gaddar, OceanPro Etc.（45，新进） / Cold Calling for Michigan Cleaning Leads（28） / Phone Callers: Confirm Dealership Software (DMS) for 21,000 Auto Dealers in US & Canada -- 2（25） / US Sales & Marketing Partner for AI Voice Receptionist SaaS (Lifetime Recurring Commission)（7） / Bilingual Receptionist for Patient Scheduling（6）。本刷淡出的 AI Telegram Support Chatbot Build（205）、Agritourism Website Redesign & Booking（426）、Build My Local Auto Shop Presence（79）、Convert Wedding Leads Into Bookings（6）、Independent B2B Sales Partner – 40–55% Uncapped Commission（5）、Optimize Google Ads for Emergency Tyre Calls（68）、WKP WEB SITE（379）、Business Website with Online Booking（122）、Law Firm Website Development（229），不补投。
+`},
+{"id": "doc-radar-pulse-1209", "title": "需求雷达脉搏 2026-12-09（07:18 早间）", "theme": "市场研究", "date": "2026-12-09 07:18", "summary": "早间雷达 07:18：公开池 28/0→25/0（笔记相对 12-08 早间 05:32，新进8/淡出11）。推荐仍空。KW 1：Build Gym WhatsApp AI Automation 127→132，不投。本刷最大涨幅是 Phone Callers: Confirm Dealership Software (DMS) 25→41 与 SaaS Marketing Lead 70→86。新进 Squarespace Redesign for More Leads（430）、Ongoing Elementor 8 pages（284）等均为红海或关键词未过，不投。机会卡 129→138，观察 3→9。无今日新 Upwork checked/digest/screened。", "tags": ["雷达", "Freelancer", "脉搏", "高客单", "SEO", "早间", "25帖", "KW1", "BuildGymWhatsAppAIAutomation"], "source": "", "path": "docs/notes/radar_pulse_2026-12-09.md", "related_docs": ["doc-radar-pulse-1113", "doc-radar-pulse-1116", "doc-radar-pulse-1117", "doc-radar-pulse-1118", "doc-radar-pulse-1119", "doc-radar-pulse-1120", "doc-radar-pulse-1124", "doc-radar-pulse-1201", "doc-radar-pulse-1207", "doc-radar-pulse-1208"], "content": `# 需求雷达脉搏 · 2026-12-09（Asia/Shanghai）
+
+## 早间脉搏（约 09:02 +08；雷达 07:18）
+
+来源：线上 requirement-trendradar data/meta.json + job_leads.json（published_at 2026-12-09 07:18:17 +08，every_4h；job_leads_run_id 20261209-071717-9051b94a；last_run_id 20261209-071817-80e6f700；opportunities_run_id 20261209-071817-3aada2fe）。公开数据 only。相对 早间 05:32 的 28/0：帖数 -3 → 25，推荐池 仍空；新进 8 / 淡出 11。
+
+| 指标 | 数值 |
+|---|---|
+| 帖子总数 | **25**（早间 05:32 28） |
+| 推荐数量 | **0** |
+| Job ingest | OK |
+| Fiverr | 仍跳过（HTTP 403 login/bot wall at https://www.fiverr.com/buyer_requests） |
+| Trends | 仍 demo |
+| 周榜 | weekly_source=computed、weekly_demo_active=false（2026-W50）；关键词周榜仍空，apps_top 以 Product Hunt 为主，不作建站主线 |
+
+## 雷达推荐
+
+- 无（公开池推荐数 0）。
+
+## 关键词过关但仍不推荐（事实）
+
+| 帖 | 预算 | 标 | score | 备注 |
+|---|---|---|---|---|
+| **Build Gym WhatsApp AI Automation** | ₹2000–6000 | 127→**132** | 75 | 加固/命中tool: n8n, chatbot；一期未过；红海，不投 |
+
+关键词过关 1 张，都不投。
+
+## 相对 早间 05:32 变化（事实）
+
+- 推荐池仍空；KW 主信号：Build Gym WhatsApp AI Automation 127→132。都不投。
+- **Phone Callers: Confirm Dealership Software (DMS) for 21,000 Auto Dealers in US & Canada -- 2**：25→**41** → +16，本刷最大涨幅；关键词未过；一期未过，不投
+- **SaaS Marketing Lead**：70→**86** → +16；关键词未过；一期未过，不投
+- **Car Wash Booking Marketplace Development**：331→**342** → +11；关键词未过；一期未过；红海，不投
+- **Build AI Review Copilot PWA**：135→**145** → +10；已排除；关键词未过；一期未过；红海，不投
+- **AI Triage & Clinic Automation**：256→**263** → +7；关键词未过；一期未过；红海，不投
+- **UK Vehicle Marketplace MVP Development**：202→**208** → +6；关键词未过；红海，不投
+- **Build Gym WhatsApp AI Automation**：127→**132** → +5；一期未过；红海，不投
+- **Cyprus Services Marketplace Platform Development**：223→**228** → +5；关键词未过；一期未过；红海，不投
+- **Android Vehicle Tracking Application**：97→**101** → +4；关键词未过；一期未过；红海，不投
+- **Service Booking Mobile App**：146→**150** → +4；关键词未过；一期未过；红海，不投
+- **Cold Calling for Michigan Cleaning Leads**：25→**28** → +3；关键词未过；一期未过，不投
+- **Remote Clinic Administration Support**：79→**82** → +3；关键词未过；一期未过，不投
+- 其他在池涨幅：Rideshare Virtual Admin Assistant Needed 129→**131**（+2）、AI Calling + WhatsApp Automation + CRM Software (Complete Solution) for loansathi.in 186→**187**（+1）。
+- 持平：Bilingual Receptionist for Patient Scheduling **6**、US Sales & Marketing Partner for AI Voice Receptionist SaaS (Lifetime Recurring Commission) **6**。
+- 小降：**AI Marketing Chat Automation Setup** 191→**190**（-1）；关键词未过；一期未过；红海，不投
+- **淡出**（对比包在池、本刷不在池）：
+
+  | 帖 | 对比标 | 预算 | 备注 |
+  |---|---|---|---|
+  | **AI Telegram Support Chatbot Build** | 205 | ₹750–1250/hr | **本刷淡出**；一期未过；红海，不补投 |
+  | **Agritourism Website Redesign & Booking** | 426 | $750–1500 | **本刷淡出**；关键词未过；一期未过；红海，不补投 |
+  | **Build My Local Auto Shop Presence** | 79 | $15–25/hr | **本刷淡出**；关键词未过；一期未过，不补投 |
+  | **Convert Wedding Leads Into Bookings** | 6 | ₹12500–37500 | **本刷淡出**；关键词未过；一期未过，不补投 |
+  | **Independent B2B Sales Partner – 40–55% Uncapped Commission** | 5 | $250–750 | **本刷淡出**；关键词未过；一期未过；销售/电销岗，不补投 |
+  | **Optimize Google Ads for Emergency Tyre Calls** | 68 | €30–250 | **本刷淡出**；关键词未过；一期未过，不补投 |
+  | **Rental Boyfriend Marketplace Platform** | 47 | ₹100–400/hr | **本刷淡出**；关键词未过；一期未过，不补投 |
+  | **Virtual Assistant for Client Outreach** | 50 | $30–250 | **本刷淡出**；关键词未过；一期未过，不补投 |
+  | **WKP WEB SITE** | 379 | $30–250 | **本刷淡出**；关键词未过；一期未过；红海，不补投 |
+  | **Business Website with Online Booking** | 122 | ₹12500–37500 | **本刷淡出**；已排除；关键词未过；一期未过；红海，不补投 |
+  | **Law Firm Website Development** | 229 | ₹12500–37500 | **本刷淡出**；已排除；关键词未过；一期未过；红海，不补投 |
+
+- **新进**：
+
+  | 帖 | 标 | 预算 | 备注 |
+  |---|---|---|---|
+  | **Build Autonomous AI Lead Agent** | **120** | €250–750 | 本刷入池即 120 标；关键词未过；一期未过；入池即红海，不投 |
+  | **Complete Rideshare Booking & Stripe Payments** | **102** | $10–30 | 本刷入池即 102 标；关键词未过；入池即红海，不投 |
+  | **Custom Next.js Website for Alignx** | **125** | ₹1500–12500 | 本刷入池即 125 标；关键词未过；一期未过；入池即红海，不投 |
+  | **Lead Generation Data Scraping** | **84** | €30–250 | 本刷入池即 84 标；关键词未过；一期未过，不投 |
+  | **Ongoing Elementor developer: build 8 pages for a client site from supplied designs** | **284** | £20–250 | 本刷入池即 284 标；关键词未过；一期未过；入池即红海，不投 |
+  | **React Native Travel App Takeover** | **80** | $10–11 | 本刷入池即 80 标；关键词未过；一期未过，不投 |
+  | **Squarespace Redesign for More Leads** | **430** | £250–750 | 本刷入池即 430 标；关键词未过；一期未过；入池即红海，不投 |
+  | **US Trucking Dispatch BPO Agency Needed** | **38** | £250–750 | 本刷入池即 38 标；关键词未过；一期未过，不投 |
+
+- 机会卡包：129→**138**（opportunities_run_id 20261209-071817-3aada2fe）。观察 3→**9**：新升/新进观察 **Supermux Applets**（Product Hunt，锚 Supermux Applets）、**browser automation agent playwright**（AI Agent，锚 Suncly for Agent Tool Assurance）、**claude code local workflow**（本地 Agent 工作流，锚 Weave Code Max）、**n8n ai agent docker**（本地 Agent 工作流，锚 Suncly for Agent Tool Assurance）、**n8n custom ai agent workflow**（AI Agent，锚 Suncly for Agent Tool Assurance）、**openai assistants api integration agent**（AI Agent，锚 Suncly for Agent Tool Assurance）、**web scraping gpt agent python**（AI Agent，锚 Suncly for Agent Tool Assurance）；淡出观察 **woocommerce rest api integration developer**；仍在观察 **ai app launch health check**（锚 Mito Health）、**ai generated app security audit**（锚 Evals by Agnost AI）。观察卡付费意图分均为 0，不改 SEO 下一动作；PH 产品卡仍不作建站主线。雷达包内仍无 Go 卡。SEO 主线仍优先周边 Go 卡 HiddenRoles（ATS Careers Detector），不随观察名单改道。周榜 2026-W50，apps_top 前项：Postatron、Mito Health、Zo Cloud、Loopback Inbox、Evals by Agnost AI、Shotik；新进榜：无新进榜摘录。PH 周榜涨幅不作建站主线，不当 SEO 实盘信号。
+
+### 本地 intel 扫描（相对上次 hub 提交 12-07 08:57）
+
+- /workspace/freelancer/：仍无新于 10-26 晚分层短名单 / discover / templates；无新 demand_samples_*。
+- /workspace/upwork/：无今日新 checked/digest/screened。
+- /workspace/出海变现/：无新要点正文。
+- /workspace/demand-radar/：exports 仍无新可读岗位导出。
+- /workspace/notes/radar-daily/reminded-ids.json：若无新文件则仍停在上次记录；本轮无新二次扫描文件。
+- 接单短名单目录无新 md/txt；本轮实质增量若有，来自线上雷达包。
+
+动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 Squarespace Redesign for More Leads（430，新进） / Car Wash Booking Marketplace Development（342） / Ongoing Elementor developer: build 8 pages for a client site from supplied designs（284，新进） / AI Triage & Clinic Automation（263） / Cyprus Services Marketplace Platform Development（228） / UK Vehicle Marketplace MVP Development（208） / AI Marketing Chat Automation Setup（190） / AI Calling + WhatsApp Automation + CRM Software (Complete Solution) for loansathi.in（187） / Service Booking Mobile App（150） / Build AI Review Copilot PWA（145，已排除） / Build Gym WhatsApp AI Automation（132） / Rideshare Virtual Admin Assistant Needed（131） / Custom Next.js Website for Alignx（125，新进） / Build Autonomous AI Lead Agent（120，新进） / Complete Rideshare Booking & Stripe Payments（102，新进） / Android Vehicle Tracking Application（101） / SaaS Marketing Lead（86） / Lead Generation Data Scraping（84，新进） / Remote Clinic Administration Support（82） / React Native Travel App Takeover（80，新进） / Phone Callers: Confirm Dealership Software (DMS) for 21,000 Auto Dealers in US & Canada -- 2（41） / US Trucking Dispatch BPO Agency Needed（38，新进） / Cold Calling for Michigan Cleaning Leads（28） / Bilingual Receptionist for Patient Scheduling（6） / US Sales & Marketing Partner for AI Voice Receptionist SaaS (Lifetime Recurring Commission)（6）。本刷淡出的 AI Telegram Support Chatbot Build（205）、Agritourism Website Redesign & Booking（426）、Build My Local Auto Shop Presence（79）、Convert Wedding Leads Into Bookings（6）、Independent B2B Sales Partner – 40–55% Uncapped Commission（5）、Optimize Google Ads for Emergency Tyre Calls（68）、Rental Boyfriend Marketplace Platform（47）、Virtual Assistant for Client Outreach（50）、WKP WEB SITE（379）、Business Website with Online Booking（122）、Law Firm Website Development（229），不补投。
+
+## 本地 intel 补记（11:01 +08）
+
+### 本地 intel 扫描（相对上次 hub 提交 12-07 08:57）
+
+- /workspace/freelancer/：发现新文件：
+  - 2026-12-09 11:00 /workspace/fl/api-playwright.json
+  - 2026-12-09 11:00 /workspace/fl/api/jobs-ce.json
+  - 2026-12-09 11:00 /workspace/fl/api/jobs-pw.json
+  - 2026-12-09 11:00 /workspace/fl/api/q-bauto.json
+  - 2026-12-09 11:00 /workspace/fl/api/q-cext.json
+  - 2026-12-09 11:00 /workspace/fl/api/q-mv3.json
+  - 2026-12-09 11:00 /workspace/fl/api/q-nestjs.json
+  - 2026-12-09 11:00 /workspace/fl/api/q-pipe.json
+  - 2026-12-09 11:00 /workspace/fl/api/q-saas.json
+  - 2026-12-09 11:00 /workspace/freelancer/acquisition_plan_30d_2026-10-21.md
+  - 2026-12-09 11:00 /workspace/freelancer/api_raw/LLM.json
+  - 2026-12-09 11:00 /workspace/freelancer/api_raw/RAG.json
+  - 2026-12-09 11:00 /workspace/freelancer/api_raw/_curated_sample_only.json
+  - 2026-12-09 11:00 /workspace/freelancer/api_raw/_stats_2026-10-23.json
+  - 2026-12-09 11:00 /workspace/freelancer/api_raw/_stats_2026-10-26.json
+  - 2026-12-09 11:00 /workspace/freelancer/api_raw/bug_fix_python.json
+  - 2026-12-09 11:00 /workspace/freelancer/api_raw/crm_integration.json
+  - 2026-12-09 11:00 /workspace/freelancer/api_raw/n8n.json
+  - 2026-12-09 11:00 /workspace/freelancer/api_raw/next.js.json
+  - 2026-12-09 11:00 /workspace/freelancer/api_raw/playwright.json
+  - 2026-12-09 11:00 /workspace/freelancer/booking_content_requirements_map_2026-10-21.md
+  - 2026-12-09 11:00 /workspace/freelancer/booking_demand_and_entry_map_2026-10-21.md
+  - 2026-12-09 11:00 /workspace/freelancer/booking_keywords_daily_2026-10-21.md
+  - 2026-12-09 11:00 /workspace/freelancer/demand_samples_2026-10-21.md
+  - 2026-12-09 11:00 /workspace/freelancer/demand_samples_2026-10-23.md
+  - 2026-12-09 11:00 /workspace/freelancer/demand_samples_2026-10-26.md
+  - 2026-12-09 11:00 /workspace/freelancer/fiverr_gig_skeleton_booking_2026-10-21.md
+  - 2026-12-09 11:00 /workspace/freelancer/requirement_radar_seeds_booking_2026-10-21.md
+  - 2026-12-09 11:00 /workspace/freelancer/templates.md
+  - 2026-12-09 11:00 /workspace/出海变现/freelancer-竞标观察.md
+  - 2026-12-09 11:01 /workspace/fl/api/q-playwright.json
+  - 2026-12-09 11:01 /workspace/fl/api/q-pw2.json
+  - 2026-12-09 11:01 /workspace/fl/samples.json
+  - 2026-12-09 11:01 /workspace/freelancer/api_raw/AI_agent.json
+  - 2026-12-09 11:01 /workspace/freelancer/api_raw/_curated_strong.json
+  - 2026-12-09 11:01 /workspace/freelancer/api_raw/_fitted_evening.json
+  - 2026-12-09 11:01 /workspace/freelancer/api_raw/_lite_new.json
+  - 2026-12-09 11:01 /workspace/freelancer/api_raw/_matched.json
+  - 2026-12-09 11:01 /workspace/freelancer/api_raw/_new_candidates.json
+  - 2026-12-09 11:01 /workspace/freelancer/api_raw/_prev_seo_urls.json
+  - 2026-12-09 11:01 /workspace/freelancer/api_raw/_recent36.json
+  - 2026-12-09 11:01 /workspace/freelancer/api_raw/_refresh_2026-10-26_evening.json
+  - 2026-12-09 11:01 /workspace/freelancer/api_raw/_scan_smoke.json
+  - 2026-12-09 11:01 /workspace/freelancer/api_raw/_stats_2026-10-22.json
+  - 2026-12-09 11:01 /workspace/freelancer/api_raw/api_integration.json
+  - 2026-12-09 11:01 /workspace/freelancer/api_raw/automation_workflow.json
+  - 2026-12-09 11:01 /workspace/freelancer/api_raw/browser_automation.json
+  - 2026-12-09 11:01 /workspace/freelancer/api_raw/chatbot.json
+  - 2026-12-09 11:01 /workspace/freelancer/api_raw/fastapi.json
+  - 2026-12-09 11:01 /workspace/freelancer/api_raw/make_zapier.json
+  - 2026-12-09 11:01 /workspace/freelancer/api_raw/openai.json
+  - 2026-12-09 11:01 /workspace/freelancer/api_raw/selenium.json
+  - 2026-12-09 11:01 /workspace/freelancer/api_raw/web_scraping.json
+  - 2026-12-09 11:01 /workspace/freelancer/api_raw/whatsapp_bot.json
+  - 2026-12-09 11:01 /workspace/freelancer/booking_content_access_list_2026-10-21.md
+  - 2026-12-09 11:01 /workspace/freelancer/booking_reject_rules_daily.md
+  - 2026-12-09 11:01 /workspace/freelancer/budget_compare_landing_booking_2026-10-21.md
+  - 2026-12-09 11:01 /workspace/freelancer/demand_classification_frameworks_ref_2026-10-21.md
+  - 2026-12-09 11:01 /workspace/freelancer/demand_samples_2026-10-19.md
+  - 2026-12-09 11:01 /workspace/freelancer/demand_samples_2026-10-20.md
+  - 2026-12-09 11:01 /workspace/freelancer/demand_samples_2026-10-22.md
+  - 2026-12-09 11:01 /workspace/freelancer/multi_platform_demand_layered_2026-10-26.md
+  - 2026-12-09 11:01 /workspace/freelancer/one_pager_bz_smart_demo_2026-10-21.md
+  - 2026-12-09 11:01 /workspace/freelancer/proposal_draft_one_page_dashboard_2026-10-24.md
+  - 2026-12-09 11:01 /workspace/freelancer/proposal_template_booking_demo.md
+  - 2026-12-09 11:01 /workspace/freelancer/screen_mode.md
+- /workspace/upwork/：新文件：
+  - 2026-12-09 11:00 /workspace/upwork/checked_2026-10-10.txt
+  - 2026-12-09 11:00 /workspace/upwork/checked_2026-10-15.txt
+  - 2026-12-09 11:00 /workspace/upwork/checked_2026-10-16_morning_note.txt
+  - 2026-12-09 11:00 /workspace/upwork/checked_2026-10-17_afternoon_note.txt
+  - 2026-12-09 11:00 /workspace/upwork/checked_2026-10-18_afternoon_note.txt
+  - 2026-12-09 11:00 /workspace/upwork/checked_2026-10-18_midday_note.txt
+  - 2026-12-09 11:00 /workspace/upwork/notes_raw.md
+  - 2026-12-09 11:00 /workspace/upwork/profile_draft_scraping_v1.md
+  - 2026-12-09 11:00 /workspace/upwork/proposal_unbounce.txt
+  - 2026-12-09 11:00 /workspace/upwork/raw/fba.json
+  - 2026-12-09 11:01 /workspace/upwork/checked_2026-10-07.txt
+  - 2026-12-09 11:01 /workspace/upwork/checked_2026-10-08.txt
+  - 2026-12-09 11:01 /workspace/upwork/checked_2026-10-09.txt
+  - 2026-12-09 11:01 /workspace/upwork/checked_2026-10-11.txt
+  - 2026-12-09 11:01 /workspace/upwork/checked_2026-10-12.txt
+  - 2026-12-09 11:01 /workspace/upwork/checked_2026-10-13.txt
+  - 2026-12-09 11:01 /workspace/upwork/checked_2026-10-14.txt
+  - 2026-12-09 11:01 /workspace/upwork/checked_2026-10-16.txt
+  - 2026-12-09 11:01 /workspace/upwork/checked_2026-10-16_evening_note.txt
+  - 2026-12-09 11:01 /workspace/upwork/checked_2026-10-16_midday_note.txt
+  - 2026-12-09 11:01 /workspace/upwork/checked_2026-10-17_late_morning_note.txt
+  - 2026-12-09 11:01 /workspace/upwork/checked_2026-10-17_midday_note.txt
+  - 2026-12-09 11:01 /workspace/upwork/checked_2026-10-17_midmorning_note.txt
+  - 2026-12-09 11:01 /workspace/upwork/checked_2026-10-17_morning_note.txt
+  - 2026-12-09 11:01 /workspace/upwork/checked_2026-10-19_morning.txt
+  - 2026-12-09 11:01 /workspace/upwork/demo_requirements_scraper_leadgen.md
+  - 2026-12-09 11:01 /workspace/upwork/digest_2026-10-15.md
+  - 2026-12-09 11:01 /workspace/upwork/digest_2026-10-16.md
+  - 2026-12-09 11:01 /workspace/upwork/jobs.md
+  - 2026-12-09 11:01 /workspace/upwork/niche_research.md
+  - 2026-12-09 11:01 /workspace/upwork/overview.txt
+  - 2026-12-09 11:01 /workspace/upwork/overview_scraping_v1.txt
+  - 2026-12-09 11:01 /workspace/upwork/portfolio_entries.md
+  - 2026-12-09 11:01 /workspace/upwork/profile_draft.md
+  - 2026-12-09 11:01 /workspace/upwork/raw/r_Amazonsellercentral_comments_1vrpjd2.json
+  - 2026-12-09 11:01 /workspace/upwork/raw/r_FulfillmentByAmazon_comments_1t3v0md.json
+  - 2026-12-09 11:01 /workspace/upwork/requirements_backlog.md
+  - 2026-12-09 11:01 /workspace/upwork/screened_2026-10-14_evening.md
+  - 2026-12-09 11:01 /workspace/upwork/screened_2026-10-19_evening.md
+  - 2026-12-09 11:01 /workspace/upwork/sent_jobs.txt
+  - 2026-12-09 11:01 /workspace/upwork/smb_demand_clusters.md
+  - 2026-12-09 11:01 /workspace/upwork/templates_plan.md
+  - 2026-12-09 11:01 /workspace/upwork/upwork_titles_budgets.md
+- /workspace/出海变现/：新文件：
+  - 2026-12-09 11:00 /workspace/出海变现/freelancer-竞标观察.md
+  - 2026-12-09 11:00 /workspace/出海变现/market-intelligence/competitors/competitors-2026-11-11.json
+  - 2026-12-09 11:00 /workspace/出海变现/market-intelligence/opportunities/O01.json
+  - 2026-12-09 11:00 /workspace/出海变现/market-intelligence/opportunities/O02.json
+  - 2026-12-09 11:00 /workspace/出海变现/market-intelligence/opportunities/O03.json
+  - 2026-12-09 11:00 /workspace/出海变现/market-intelligence/opportunities/O04.json
+  - 2026-12-09 11:00 /workspace/出海变现/market-intelligence/opportunities/O05.json
+  - 2026-12-09 11:00 /workspace/出海变现/market-intelligence/opportunities/O06.json
+  - 2026-12-09 11:00 /workspace/出海变现/market-intelligence/opportunities/O07.json
+  - 2026-12-09 11:00 /workspace/出海变现/market-intelligence/opportunities/O08.json
+  - 2026-12-09 11:00 /workspace/出海变现/market-intelligence/opportunities/O09.json
+  - 2026-12-09 11:00 /workspace/出海变现/market-intelligence/opportunities/O10.json
+  - 2026-12-09 11:00 /workspace/出海变现/market-intelligence/opportunities/O11.json
+  - 2026-12-09 11:00 /workspace/出海变现/market-intelligence/opportunities/O12.json
+  - 2026-12-09 11:00 /workspace/出海变现/market-intelligence/opportunities/O13.json
+  - 2026-12-09 11:00 /workspace/出海变现/market-intelligence/opportunities/O14.json
+  - 2026-12-09 11:00 /workspace/出海变现/market-intelligence/opportunities/O15.json
+  - 2026-12-09 11:00 /workspace/出海变现/market-intelligence/opportunities/O16.json
+  - 2026-12-09 11:00 /workspace/出海变现/market-intelligence/opportunities/O17.json
+  - 2026-12-09 11:00 /workspace/出海变现/market-intelligence/opportunities/O18.json
+  - 2026-12-09 11:00 /workspace/出海变现/market-intelligence/opportunities/O19.json
+  - 2026-12-09 11:00 /workspace/出海变现/market-intelligence/opportunities/O20.json
+  - 2026-12-09 11:00 /workspace/出海变现/market-intelligence/opportunities/pool-2026-11-11.json
+  - 2026-12-09 11:00 /workspace/出海变现/market-intelligence/reports/第一轮机会验证-2026-11-11.md
+  - 2026-12-09 11:00 /workspace/出海变现/market-intelligence/sources/source-limitations-2026-11-11.json
+  - 2026-12-09 11:00 /workspace/出海变现/peripheral-opportunity-cards-2026-11-04.md
+  - 2026-12-09 11:00 /workspace/出海变现/profile-intro.md
+  - 2026-12-09 11:00 /workspace/出海变现/revenue-scrapers/README.md
+  - 2026-12-09 11:00 /workspace/出海变现/revenue-scrapers/requirements.txt
+  - 2026-12-09 11:00 /workspace/出海变现/出海案例-接单产品化与免费切入.md
+  - 2026-12-09 11:00 /workspace/出海变现/平台建号指南.md
+  - 2026-12-09 11:00 /workspace/出海变现/需求热度与作品集方向.md
+  - 2026-12-09 11:01 /workspace/出海变现/30天获客计划.md
+  - 2026-12-09 11:01 /workspace/出海变现/demand-radar/decision-card-schema.md
+  - 2026-12-09 11:01 /workspace/出海变现/demand-radar/week-decision-cards-2026-10-28.md
+  - 2026-12-09 11:01 /workspace/出海变现/fiverr-reddit-copy.md
+  - 2026-12-09 11:01 /workspace/出海变现/market-intelligence/evidence/evidence-log-2026-11-11.json
+  - 2026-12-09 11:01 /workspace/出海变现/peripheral-opportunity-cards-2026-11-04.json
+  - 2026-12-09 11:01 /workspace/出海变现/profile-fullstack-enhanced.md
+  - 2026-12-09 11:01 /workspace/出海变现/profile-intro-zh.md
+  - 2026-12-09 11:01 /workspace/出海变现/信息完善与发布计划.md
+  - 2026-12-09 11:01 /workspace/出海变现/出海变现要点-通话整理.md
+  - 2026-12-09 11:01 /workspace/出海变现/出海定位与规划.md
+  - 2026-12-09 11:01 /workspace/出海变现/展示站拓展-场景矩阵-2026-10-26.md
+  - 2026-12-09 11:01 /workspace/出海变现/本周并行清单.md
+- /workspace/demand-radar/：新文件：
+  - 2026-12-09 11:01 /workspace/demand-radar/README.md
+  - 2026-12-09 11:01 /workspace/demand-radar/exports/dev_site_demand.json
+  - 2026-12-09 11:01 /workspace/demand-radar/exports/reports/screening_stub.json
+  - 2026-12-09 11:01 /workspace/demand-radar/prompts/opportunity_screening.md
+  - 2026-12-09 11:01 /workspace/demand-radar/prompts/project_plan.md
+  - 2026-12-09 11:01 /workspace/demand-radar/requirements.txt
+  - 2026-12-09 11:01 /workspace/demand-radar/schemas/opportunity_report.json
+  - 2026-12-09 11:01 /workspace/出海变现/demand-radar/decision-card-schema.md
+  - 2026-12-09 11:01 /workspace/出海变现/demand-radar/week-decision-cards-2026-10-28.md
+- /workspace/notes/：新文件：
+  - 2026-12-09 11:00 /workspace/notes/2026-10-18-技术难点实现清单.md
+  - 2026-12-09 11:00 /workspace/notes/assets/vpn_guard.md
+  - 2026-12-09 11:00 /workspace/notes/bot-evals/daily/2026-10-20.md
+  - 2026-12-09 11:00 /workspace/notes/bot-evals/daily/2026-10-26.md
+  - 2026-12-09 11:00 /workspace/notes/bot-evals/daily/2026-11-02.md
+  - 2026-12-09 11:00 /workspace/notes/bot-evals/daily/2026-11-03.md
+  - 2026-12-09 11:00 /workspace/notes/bot-evals/daily/2026-11-05.md
+  - 2026-12-09 11:00 /workspace/notes/bot-evals/daily/2026-11-10.md
+  - 2026-12-09 11:00 /workspace/notes/bot-evals/daily/2026-11-12.md
+  - 2026-12-09 11:00 /workspace/notes/bot-evals/weekly/2026-W43.md
+  - 2026-12-09 11:00 /workspace/notes/bot-evals/weekly/2026-W45.md
+  - 2026-12-09 11:00 /workspace/notes/bot-evals/weekly/2026-W46.md
+  - 2026-12-09 11:00 /workspace/notes/hermes-roles/starters/01-币圈运营.md
+  - 2026-12-09 11:00 /workspace/notes/hermes-roles/starters/02-接单执行.md
+  - 2026-12-09 11:00 /workspace/notes/hermes-roles/starters/README.md
+  - 2026-12-09 11:01 /workspace/notes/2026-10-18-通话笔记-需求雷达与口径.md
+  - 2026-12-09 11:01 /workspace/notes/2026-10-18-长尾方向与横切能力-另辟蹊径.md
+  - 2026-12-09 11:01 /workspace/notes/assets/README.md
+  - 2026-12-09 11:01 /workspace/notes/bot-evals/daily/2026-10-19.md
+  - 2026-12-09 11:01 /workspace/notes/bot-evals/daily/2026-10-21.md
+  - 2026-12-09 11:01 /workspace/notes/bot-evals/daily/2026-10-22.md
+  - 2026-12-09 11:01 /workspace/notes/bot-evals/daily/2026-10-23.md
+  - 2026-12-09 11:01 /workspace/notes/bot-evals/daily/2026-10-27.md
+  - 2026-12-09 11:01 /workspace/notes/bot-evals/daily/2026-10-28.md
+  - 2026-12-09 11:01 /workspace/notes/bot-evals/daily/2026-10-29.md
+  - 2026-12-09 11:01 /workspace/notes/bot-evals/daily/2026-10-30.md
+  - 2026-12-09 11:01 /workspace/notes/bot-evals/daily/2026-11-04.md
+  - 2026-12-09 11:01 /workspace/notes/bot-evals/daily/2026-11-06.md
+  - 2026-12-09 11:01 /workspace/notes/bot-evals/daily/2026-11-09.md
+  - 2026-12-09 11:01 /workspace/notes/bot-evals/daily/2026-11-11.md
+  - 2026-12-09 11:01 /workspace/notes/bot-evals/daily/2026-11-13.md
+  - 2026-12-09 11:01 /workspace/notes/evening-2026-10-26/parse-agenda.md
+  - 2026-12-09 11:01 /workspace/notes/evening-2026-10-26/运营大纲.md
+  - 2026-12-09 11:01 /workspace/notes/evening-2026-10-26/需求大纲.md
+  - 2026-12-09 11:01 /workspace/notes/hermes-roles/starters/03-服务器运维.md
+  - 2026-12-09 11:01 /workspace/notes/hermes-roles/领域拆分-2026-10-27.md
+  - 2026-12-09 11:01 /workspace/notes/hermes-roles/额度不足时派工.md
+  - 2026-12-09 11:01 /workspace/notes/ops/2026-11-16-fetch-and-cdp-publish.md
+  - 2026-12-09 11:01 /workspace/notes/radar-daily/reminded-ids.json
+- 本轮本地短名单/要点有新文件，已记入上表。
+`},
 ]
 };

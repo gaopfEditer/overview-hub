@@ -2636,6 +2636,70 @@
         "doc-radar-pulse-1029",
         "doc-radar-pulse-1030"
       ]
+    },
+    {
+      "id": "doc-radar-pulse-1208",
+      "title": "需求雷达脉搏 2026-12-08（05:32 早间 → 18:18 晚间）",
+      "path": "docs/notes/radar_pulse_2026-12-08.md",
+      "theme": "市场研究",
+      "date": "2026-12-08 18:18",
+      "tags": [
+        "雷达",
+        "Freelancer",
+        "脉搏",
+        "高客单",
+        "SEO",
+        "早间",
+        "晚间",
+        "26帖",
+        "KW2",
+        "BuildGymWhatsAppAIAutomation",
+        "AgenticAIChatbotForBusiness"
+      ],
+      "summary": "晚间雷达 18:18：公开池 28/0→26/0（相对早间 05:32，新进7/淡出9）。推荐仍空。KW 2：Build Gym WhatsApp AI Automation 127→129、新进 Agentic AI Chatbot for Business Automation 53，都不投。本刷最大涨幅是 SaaS Marketing Lead 70→85。机会卡 129→144，观察 3→11；观察卡付费意图分均为 0，SEO 仍优先 HiddenRoles。",
+      "related_docs": [
+        "doc-radar-pulse-1112",
+        "doc-radar-pulse-1113",
+        "doc-radar-pulse-1116",
+        "doc-radar-pulse-1117",
+        "doc-radar-pulse-1118",
+        "doc-radar-pulse-1119",
+        "doc-radar-pulse-1120",
+        "doc-radar-pulse-1124",
+        "doc-radar-pulse-1201",
+        "doc-radar-pulse-1207"
+      ]
+    },
+    {
+      "id": "doc-radar-pulse-1209",
+      "title": "需求雷达脉搏 2026-12-09（07:18 早间）",
+      "path": "docs/notes/radar_pulse_2026-12-09.md",
+      "theme": "市场研究",
+      "date": "2026-12-09 07:18",
+      "tags": [
+        "雷达",
+        "Freelancer",
+        "脉搏",
+        "高客单",
+        "SEO",
+        "早间",
+        "25帖",
+        "KW1",
+        "BuildGymWhatsAppAIAutomation"
+      ],
+      "summary": "早间雷达 07:18：公开池 28/0→25/0（笔记相对 12-08 早间 05:32，新进8/淡出11）。推荐仍空。KW 1：Build Gym WhatsApp AI Automation 127→132，不投。本刷最大涨幅是 Phone Callers: Confirm Dealership Software (DMS) 25→41 与 SaaS Marketing Lead 70→86。新进 Squarespace Redesign for More Leads（430）、Ongoing Elementor 8 pages（284）等均为红海或关键词未过，不投。机会卡 129→138，观察 3→9。无今日新 Upwork checked/digest/screened。",
+      "related_docs": [
+        "doc-radar-pulse-1113",
+        "doc-radar-pulse-1116",
+        "doc-radar-pulse-1117",
+        "doc-radar-pulse-1118",
+        "doc-radar-pulse-1119",
+        "doc-radar-pulse-1120",
+        "doc-radar-pulse-1124",
+        "doc-radar-pulse-1201",
+        "doc-radar-pulse-1207",
+        "doc-radar-pulse-1208"
+      ]
     }
   ]
 }
