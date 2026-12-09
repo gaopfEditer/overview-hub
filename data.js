@@ -15111,7 +15111,7 @@ MVP 功能范围：编码检测与转换、分隔符/引号修复、坏行报告
 
 动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 Car Wash Booking Marketplace Development（337） / AI Triage & Clinic Automation（260） / Jobs Marketplace App（229，新进） / Cyprus Services Marketplace Platform Development（226） / Wanted: SEO, AI Search, Google Ads & OTA Specialist（226，新进） / UK Vehicle Marketplace MVP Development（204） / AI Marketing Chat Automation Setup（190） / AI Calling + WhatsApp Automation + CRM Software (Complete Solution) for loansathi.in（185） / Service Booking Mobile App（148） / Build AI Review Copilot PWA（140，已排除） / Rideshare Virtual Admin Assistant Needed（130） / Build Gym WhatsApp AI Automation（129） / Custom Next.js Website for Alignx（114，新进） / Android Vehicle Tracking Application（99） / Build Rental Boyfriend Platform（98，新进） / SaaS Marketing Lead（85） / Remote Clinic Administration Support（80） / Android Booking App Development（62，新进） / Agentic AI Chatbot for Business Automation（53，新进） / Virtual Assistant for Client Outreach（50） / Rental Boyfriend Marketplace Platform（47） / IRCTC Tatkal Booking Software Like Gaddar, OceanPro Etc.（45，新进） / Cold Calling for Michigan Cleaning Leads（28） / Phone Callers: Confirm Dealership Software (DMS) for 21,000 Auto Dealers in US & Canada -- 2（25） / US Sales & Marketing Partner for AI Voice Receptionist SaaS (Lifetime Recurring Commission)（7） / Bilingual Receptionist for Patient Scheduling（6）。本刷淡出的 AI Telegram Support Chatbot Build（205）、Agritourism Website Redesign & Booking（426）、Build My Local Auto Shop Presence（79）、Convert Wedding Leads Into Bookings（6）、Independent B2B Sales Partner – 40–55% Uncapped Commission（5）、Optimize Google Ads for Emergency Tyre Calls（68）、WKP WEB SITE（379）、Business Website with Online Booking（122）、Law Firm Website Development（229），不补投。
 `},
-{"id": "doc-radar-pulse-1209", "title": "需求雷达脉搏 2026-12-09（07:18 早间）", "theme": "市场研究", "date": "2026-12-09 07:18", "summary": "早间雷达 07:18：公开池 28/0→25/0（笔记相对 12-08 早间 05:32，新进8/淡出11）。推荐仍空。KW 1：Build Gym WhatsApp AI Automation 127→132，不投。本刷最大涨幅是 Phone Callers: Confirm Dealership Software (DMS) 25→41 与 SaaS Marketing Lead 70→86。新进 Squarespace Redesign for More Leads（430）、Ongoing Elementor 8 pages（284）等均为红海或关键词未过，不投。机会卡 129→138，观察 3→9。无今日新 Upwork checked/digest/screened。", "tags": ["雷达", "Freelancer", "脉搏", "高客单", "SEO", "早间", "25帖", "KW1", "BuildGymWhatsAppAIAutomation"], "source": "", "path": "docs/notes/radar_pulse_2026-12-09.md", "related_docs": ["doc-radar-pulse-1113", "doc-radar-pulse-1116", "doc-radar-pulse-1117", "doc-radar-pulse-1118", "doc-radar-pulse-1119", "doc-radar-pulse-1120", "doc-radar-pulse-1124", "doc-radar-pulse-1201", "doc-radar-pulse-1207", "doc-radar-pulse-1208"], "content": `# 需求雷达脉搏 · 2026-12-09（Asia/Shanghai）
+{"id": "doc-radar-pulse-1209", "title": "需求雷达脉搏 2026-12-09（07:18 早间 → 16:39 下午）", "theme": "市场研究", "date": "2026-12-09 16:39", "summary": "下午雷达 16:39：公开池 25/0→30/0（相对早间 07:18，新进9/淡出4）。推荐仍空。KW 2：Build Gym WhatsApp AI Automation 132→134、新进 Taxi Dispatcher for Booking Calls Billingual Spanish 18，都不投。本刷最大涨幅是 Ongoing Elementor developer 284→385。新进多为电销/低价/红海或已排除，不投。机会卡 138，观察 9，仍无 Go 卡。本地短名单无新文件。", "tags": ["雷达", "Freelancer", "脉搏", "高客单", "SEO", "早间", "25帖", "KW1", "BuildGymWhatsAppAIAutomation", "下午", "30帖", "KW2", "TaxiDispatcherForBooking", "BookRealEstatePropertyViewings", "CommissionOnlyAppointmentSetter", "DeveloperWantedToBuild", "DriveDirectBookingsFor", "FindAndCloseClients", "ModernRealEstatePlatform", "RedesignWebsite", "PhotographyPortfolioAnd", "淡出BuildAutonomousAILead", "淡出LeadGenerationDataScraping", "淡出ReactNativeTravelApp", "淡出USTruckingDispatchBPO"], "source": "", "path": "docs/notes/radar_pulse_2026-12-09.md", "related_docs": ["doc-radar-pulse-1113", "doc-radar-pulse-1116", "doc-radar-pulse-1117", "doc-radar-pulse-1118", "doc-radar-pulse-1119", "doc-radar-pulse-1120", "doc-radar-pulse-1124", "doc-radar-pulse-1201", "doc-radar-pulse-1207", "doc-radar-pulse-1208"], "content": `# 需求雷达脉搏 · 2026-12-09（Asia/Shanghai）
 
 ## 早间脉搏（约 09:02 +08；雷达 07:18）
 
@@ -15410,6 +15410,77 @@ MVP 功能范围：编码检测与转换、分隔符/引号修复、坏行报告
   - 2026-12-09 11:01 /workspace/notes/ops/2026-11-16-fetch-and-cdp-publish.md
   - 2026-12-09 11:01 /workspace/notes/radar-daily/reminded-ids.json
 - 本轮本地短名单/要点有新文件，已记入上表。
+
+## 下午脉搏（约 17:03 +08；雷达 16:39）
+
+来源：线上 requirement-trendradar data/meta.json + job_leads.json（published_at 2026-12-09 16:39:03 +08，every_4h；job_leads_run_id 20261209-163806-7a1ad5ea；last_run_id 20261209-163903-8d1c35ea；opportunities_run_id 20261209-071817-3aada2fe）。公开数据 only。相对 早间 07:18 的 25/0：帖数 +5 → 30，推荐池 仍空；新进 9 / 淡出 4。
+
+| 指标 | 数值 |
+|---|---|
+| 帖子总数 | **30**（早间 07:18 25） |
+| 推荐数量 | **0** |
+| Job ingest | OK |
+| Fiverr | 仍跳过（HTTP 403 login/bot wall at https://www.fiverr.com/buyer_requests） |
+| Trends | 仍 demo |
+| 周榜 | weekly_source=computed、weekly_demo_active=false（2026-W50）；关键词周榜仍空，apps_top 以 Product Hunt 为主，不作建站主线 |
+
+## 雷达推荐
+
+- 无（公开池推荐数 0）。
+
+## 关键词过关但仍不推荐（事实）
+
+| 帖 | 预算 | 标 | score | 备注 |
+|---|---|---|---|---|
+| **Build Gym WhatsApp AI Automation** | ₹2000–6000 | 132→**134** | 75 | 加固/命中tool: n8n, chatbot；一期未过；红海，不投 |
+| **Taxi Dispatcher for Booking Calls Billingual Spanish** | $2–8/hr | **18** | 67 | 嵌入/命中phrase: appointment booking；一期未过，不投 |
+
+关键词过关 2 张，都不投。
+
+## 相对 早间 07:18 变化（事实）
+
+- 推荐池仍空；KW 主信号：Build Gym WhatsApp AI Automation 132→134；新进 Taxi Dispatcher for Booking Calls Billingual Spanish 18。都不投。
+- **Ongoing Elementor developer: build 8 pages for a client site from supplied designs**：284→**385** → +101，本刷最大涨幅；关键词未过；一期未过；红海，不投
+- **Complete Rideshare Booking & Stripe Payments**：102→**137** → +35；关键词未过；红海，不投
+- **Squarespace Redesign for More Leads**：430→**462** → +32；关键词未过；一期未过；红海，不投
+- **Car Wash Booking Marketplace Development**：342→**345** → +3；关键词未过；一期未过；红海，不投
+- 其他在池涨幅：Build Gym WhatsApp AI Automation 132→**134**（+2）、Custom Next.js Website for Alignx 125→**127**（+2）、Phone Callers: Confirm Dealership Software (DMS) for 21,000 Auto Dealers in US & Canada -- 2 41→**43**（+2）、Build AI Review Copilot PWA 145→**147**（+2）、Bilingual Receptionist for Patient Scheduling 6→**7**（+1）、Cyprus Services Marketplace Platform Development 228→**229**（+1）、Remote Clinic Administration Support 82→**83**（+1）、SaaS Marketing Lead 86→**87**（+1）、UK Vehicle Marketplace MVP Development 208→**209**（+1）。
+- 持平：AI Calling + WhatsApp Automation + CRM Software (Complete Solution) for loansathi.in **187**、AI Marketing Chat Automation Setup **190**、AI Triage & Clinic Automation **263**、Android Vehicle Tracking Application **101**、Cold Calling for Michigan Cleaning Leads **28**、Rideshare Virtual Admin Assistant Needed **131**、Service Booking Mobile App **150**、US Sales & Marketing Partner for AI Voice Receptionist SaaS (Lifetime Recurring Commission) **6**。
+- **淡出**（对比包在池、本刷不在池）：
+
+  | 帖 | 对比标 | 预算 | 备注 |
+  |---|---|---|---|
+  | **Build Autonomous AI Lead Agent** | 120 | €250–750 | **本刷淡出**；关键词未过；一期未过；红海，不补投 |
+  | **Lead Generation Data Scraping** | 84 | €30–250 | **本刷淡出**；关键词未过；一期未过，不补投 |
+  | **React Native Travel App Takeover** | 80 | $10–11 | **本刷淡出**；关键词未过；一期未过，不补投 |
+  | **US Trucking Dispatch BPO Agency Needed** | 38 | £250–750 | **本刷淡出**；关键词未过；一期未过，不补投 |
+
+- **新进**：
+
+  | 帖 | 标 | 预算 | 备注 |
+  |---|---|---|---|
+  | **Taxi Dispatcher for Booking Calls Billingual Spanish** | **18** | $2–8/hr | 本刷入池即 18 标；一期未过，不投 |
+  | **Book Real Estate Property Viewings** | **6** | ₹750–1250/hr | 本刷入池即 6 标；关键词未过；一期未过，不投 |
+  | **Commission Only Appointment Setter, Call Orange County Small Businesses** | **2** | $10–30 | 本刷入池即 2 标；关键词未过；一期未过；销售/电销岗，不投 |
+  | **Developer Wanted to Build a Secure AI Broking Assistant (Australian-Hosted)** | **193** | $8–15/hr | 本刷入池即 193 标；关键词未过；一期未过；入池即红海，不投 |
+  | **Drive Direct Bookings for Avadale -- 2** | **34** | ₹12500–37500 | 本刷入池即 34 标；关键词未过；一期未过，不投 |
+  | **Find and Close Clients for Booking Systems and Custom Software | 10% Commission (US, UK, EU, Aus, Middle East)** | **10** | $250–750 | 本刷入池即 10 标；关键词未过；一期未过；销售/电销岗，不投 |
+  | **Modern Real Estate Platform UI/UX** | **146** | $15–25/hr | 本刷入池即 146 标；关键词未过；一期未过；入池即红海，不投 |
+  | **Redesign website** | **102** | $10–30 | 本刷入池即 102 标；关键词未过；一期未过；入池即红海，不投 |
+  | **Photography Portfolio and Booking Site** | **257** | $10–100 | 本刷入池即 257 标；已排除；关键词未过；一期未过；入池即红海，不投 |
+
+- 机会卡包：**138**（opportunities_run_id 20261209-071817-3aada2fe）。观察 **9**：仍在观察 **Supermux Applets**（锚 Supermux Applets）、**ai app launch health check**（锚 Mito Health）、**ai generated app security audit**（锚 Evals by Agnost AI）、**browser automation agent playwright**（锚 Suncly for Agent Tool Assurance）、**claude code local workflow**（锚 Weave Code Max）、**n8n ai agent docker**（锚 Suncly for Agent Tool Assurance）、**n8n custom ai agent workflow**（锚 Suncly for Agent Tool Assurance）、**openai assistants api integration agent**（锚 Suncly for Agent Tool Assurance）、**web scraping gpt agent python**（锚 Suncly for Agent Tool Assurance）。观察卡付费意图分均为 0，不改 SEO 下一动作；PH 产品卡仍不作建站主线。雷达包内仍无 Go 卡。SEO 主线仍优先周边 Go 卡 HiddenRoles（ATS Careers Detector），不随观察名单改道。周榜 2026-W50，apps_top 前项：Postatron、Mito Health、Zo Cloud、Loopback Inbox、Evals by Agnost AI、Shotik；新进榜：无新进榜摘录。PH 周榜涨幅不作建站主线，不当 SEO 实盘信号。
+
+### 本地 intel 扫描（相对上次 hub 提交 12-09 13:10）
+
+- /workspace/freelancer/：仍无新于 10-26 晚分层短名单 / discover / templates；无新 demand_samples_*。
+- /workspace/upwork/：无今日新 checked/digest/screened。
+- /workspace/出海变现/：无新要点正文。
+- /workspace/demand-radar/：exports 仍无新可读岗位导出。
+- /workspace/notes/radar-daily/reminded-ids.json：若无新文件则仍停在上次记录；本轮无新二次扫描文件。
+- 接单短名单目录无新 md/txt；本轮实质增量若有，来自线上雷达包。
+
+动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 Squarespace Redesign for More Leads（462） / Ongoing Elementor developer: build 8 pages for a client site from supplied designs（385） / Car Wash Booking Marketplace Development（345） / AI Triage & Clinic Automation（263） / Photography Portfolio and Booking Site（257，新进，已排除） / Cyprus Services Marketplace Platform Development（229） / UK Vehicle Marketplace MVP Development（209） / Developer Wanted to Build a Secure AI Broking Assistant (Australian-Hosted)（193，新进） / AI Marketing Chat Automation Setup（190） / AI Calling + WhatsApp Automation + CRM Software (Complete Solution) for loansathi.in（187） / Service Booking Mobile App（150） / Build AI Review Copilot PWA（147，已排除） / Modern Real Estate Platform UI/UX（146，新进） / Complete Rideshare Booking & Stripe Payments（137） / Build Gym WhatsApp AI Automation（134） / Rideshare Virtual Admin Assistant Needed（131） / Custom Next.js Website for Alignx（127） / Redesign website（102，新进） / Android Vehicle Tracking Application（101） / SaaS Marketing Lead（87） / Remote Clinic Administration Support（83） / Phone Callers: Confirm Dealership Software (DMS) for 21,000 Auto Dealers in US & Canada -- 2（43） / Drive Direct Bookings for Avadale -- 2（34，新进） / Cold Calling for Michigan Cleaning Leads（28） / Taxi Dispatcher for Booking Calls Billingual Spanish（18，新进） / Find and Close Clients for Booking Systems and Custom Software | 10% Commission (US, UK, EU, Aus, Middle East)（10，新进） / Bilingual Receptionist for Patient Scheduling（7） / Book Real Estate Property Viewings（6，新进） / US Sales & Marketing Partner for AI Voice Receptionist SaaS (Lifetime Recurring Commission)（6） / Commission Only Appointment Setter, Call Orange County Small Businesses（2，新进）。本刷淡出的 Build Autonomous AI Lead Agent（120）、Lead Generation Data Scraping（84）、React Native Travel App Takeover（80）、US Trucking Dispatch BPO Agency Needed（38），不补投。
 `},
 ]
 };
