@@ -15627,7 +15627,7 @@ MVP 功能范围：编码检测与转换、分隔符/引号修复、坏行报告
 
 动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 Service Booking Website With Stripe（489，新进） / Squarespace Redesign for More Leads（468） / Car Wash Booking Marketplace Development（346） / Developer Wanted to Build a Secure AI Broking Assistant (Australian-Hosted)（272） / AI Triage & Clinic Automation（268） / Cyprus Services Marketplace Platform Development（232） / Sponsorship Referral Management Web App（226，新进） / UK Vehicle Marketplace MVP Development（212） / AI Calling + WhatsApp Automation + CRM Software (Complete Solution) for loansathi.in（192） / AI Marketing Chat Automation Setup（190） / Complete Rideshare Booking & Stripe Payments（151） / Service Booking Mobile App（150） / Build AI Review Copilot PWA（150，已排除） / Secure Document Renewal Management App（137，新进） / VFS Global Appointment Booking Bot（132，新进） / Custom Next.js Website for Alignx（132） / Senior WordPress Engineer | Technical SEO | AI Agent Integration | Complete Website Remediation & Automation（108，新进，已排除） / Android Vehicle Tracking Application（101） / Add Online Appointment Booking, Payment Gateway & Automated Email Invoices to My Existing Website (PHP/WordPress)（96，新进） / SaaS Marketing Lead（88） / Remote Clinic Administration Support（83） / UK Bicycle Courier Terms Drafting（31，新进） / Cold Calling for Michigan Cleaning Leads（29） / Bilingual Receptionist for Patient Scheduling（7） / US Sales & Marketing Partner for AI Voice Receptionist SaaS (Lifetime Recurring Commission)（6） / Field Marketer for Venue Onboarding（1）。本刷淡出的 Build Gym WhatsApp AI Automation（134）、Book Real Estate Property Viewings（6）、Commission Only Appointment Setter, Call Orange County Small Businesses（2）、Drive Direct Bookings for Avadale -- 2（40）、Find and Close Clients for Booking Systems and Custom Software | 10% Commission (US, UK, EU, Aus, Middle East)（10）、Modern Real Estate Platform UI/UX（215）、Ongoing Elementor developer: build 8 pages for a client site from supplied designs（404）、Phone Callers: Confirm Dealership Software (DMS) for 21,000 Auto Dealers in US & Canada -- 2（43）、Redesign website（108）、Rideshare Virtual Admin Assistant Needed（131）、Photography Portfolio and Booking Site（265），不补投。
 `},
-{"id": "doc-radar-pulse-1211", "title": "需求雷达脉搏 2026-12-11（03:22 晚间）", "theme": "市场研究", "date": "2026-12-11 03:22", "summary": "公开池 26/0→27/0 @03:22（相对午间 10:39，新进10/淡出9）。推荐仍空。KW 1：Virtual Assistant for Appointment Booking 99，都不投。本刷最大涨幅是 Service Booking Website With Stripe 489→546。新进 Virtual Assistant for Appointment Booking（99）、Germany-Based Appointment Support Assistant（5）、Hire Local Photographers Across India（2）、India-Wide Freelance Photo & Video Network（2）、Pabbly Automation for EdTech Funnel（44）、Sales Partner to Close Booking System and Software Clients | 10% Commission ( US, UK, EU, Aus, Middle East )（4）、Secure Booking Website With Full Ownership（144）、Senior AI Automation Engineer Needed（206）、Psychology Therapy Booking Website（76）、Psychology Therapy Booking Website -- 2（48），不投。淡出 Add Online Appointment Booking, Payment Gateway & Automated Email Invoices to My Existing Website (PHP/WordPress)（96）、VFS Global Appointment Booking Bot（132）、AI Calling + WhatsApp Automation + CRM Software (Complete Solution) for loansathi.in（192）、Bilingual Receptionist for Patient Scheduling（7）、Developer Wanted to Build a Secure AI Broking Assistant (Australian-Hosted)（272）、Field Marketer for Venue Onboarding（1）、Secure Document Renewal Management App（137）、Sponsorship Referral Management Web App（226）、UK Bicycle Courier Terms Drafting（31），不补投。机会卡 133→144，观察 7→5。", "tags": ["雷达", "Freelancer", "脉搏", "预约", "高客单", "SEO", "晚间", "27帖", "KW1", "VirtualAssistantForAppointme", "GermanyBasedAppointmentSuppo", "HireLocalPhotographersAcross", "IndiaWideFreelancePhotoVideo", "PabblyAutomationForEdTechFun", "SalesPartnerToCloseBooking", "SecureBookingWebsiteWithFull", "SeniorAIAutomationEngineerNe", "PsychologyTherapyBookingWebs", "淡出AddOnlineAppointmentBook", "淡出VFSGlobalAppointmentBook", "淡出AICallingWhatsAppAutomat", "淡出BilingualReceptionistFor", "淡出DeveloperWantedToBuildA", "淡出FieldMarketerForVenueOnb", "淡出SecureDocumentRenewalMan", "淡出SponsorshipReferralManag", "淡出UKBicycleCourierTermsDra", "观察收窄至5", "机会卡刷新"], "source": "", "path": "docs/notes/radar_pulse_2026-12-11.md", "related_docs": ["doc-radar-pulse-1019", "doc-radar-pulse-1020", "doc-radar-pulse-1021", "doc-radar-pulse-1022", "doc-radar-pulse-1023", "doc-radar-pulse-1026", "doc-radar-pulse-1027", "doc-radar-pulse-1028", "doc-radar-pulse-1029", "doc-radar-pulse-1030"], "content": `# 需求雷达脉搏 · 2026-12-11（Asia/Shanghai）
+{"id": "doc-radar-pulse-1211", "title": "需求雷达脉搏 2026-12-11（03:22 晚间 → 18:01 晚间）", "theme": "市场研究", "date": "2026-12-11 18:01", "summary": "公开池 27/0→25/0 @18:01（相对晚间 03:22，新进5/淡出7）。推荐仍空。KW 2：Appointment Booking Website Development 123、Virtual Assistant for Appointment Booking 99→107，都不投。本刷最大涨幅是 Virtual Assistant for Appointment Booking 99→107。新进 Appointment Booking Website Development（123）、[1–2 Spots Only] Elite B2B Cold Caller – 100% Costs Covered + 15%–20% Per Closed UAE Client（3）、Professional E-commerce Website Design（84）、Rental Boyfriend Video Call Platform（50）、VIP Transportation Management App（414），不投。淡出 Hire Local Photographers Across India（2）、Pabbly Automation for EdTech Funnel（44）、Sales Partner to Close Booking System and Software Clients | 10% Commission ( US, UK, EU, Aus, Middle East )（4）、Secure Booking Website With Full Ownership（144）、Service Booking Mobile App（154）、Psychology Therapy Booking Website（76）、Psychology Therapy Booking Website -- 2（48），不补投。机会卡 144→144，观察 5→4。", "tags": ["雷达", "Freelancer", "脉搏", "预约", "高客单", "SEO", "晚间", "27帖", "KW1", "VirtualAssistantForAppointme", "GermanyBasedAppointmentSuppo", "HireLocalPhotographersAcross", "IndiaWideFreelancePhotoVideo", "PabblyAutomationForEdTechFun", "SalesPartnerToCloseBooking", "SecureBookingWebsiteWithFull", "SeniorAIAutomationEngineerNe", "PsychologyTherapyBookingWebs", "淡出AddOnlineAppointmentBook", "淡出VFSGlobalAppointmentBook", "淡出AICallingWhatsAppAutomat", "淡出BilingualReceptionistFor", "淡出DeveloperWantedToBuildA", "淡出FieldMarketerForVenueOnb", "淡出SecureDocumentRenewalMan", "淡出SponsorshipReferralManag", "淡出UKBicycleCourierTermsDra", "观察收窄至5", "机会卡刷新", "25帖", "KW2", "AppointmentBookingWebsiteDev", "12SpotsOnlyElite", "ProfessionalECommerceWebsite", "RentalBoyfriendVideoCallPlat", "VIPTransportationManagementA", "淡出HireLocalPhotographersAc", "淡出PabblyAutomationForEdTec", "淡出SalesPartnerToCloseBooki", "淡出SecureBookingWebsiteWith", "淡出ServiceBookingMobileApp", "淡出PsychologyTherapyBooking", "观察收窄至4"], "source": "", "path": "docs/notes/radar_pulse_2026-12-11.md", "related_docs": ["doc-radar-pulse-1019", "doc-radar-pulse-1020", "doc-radar-pulse-1021", "doc-radar-pulse-1022", "doc-radar-pulse-1023", "doc-radar-pulse-1026", "doc-radar-pulse-1027", "doc-radar-pulse-1028", "doc-radar-pulse-1029", "doc-radar-pulse-1030"], "content": `# 需求雷达脉搏 · 2026-12-11（Asia/Shanghai）
 
 ## 晚间脉搏（约 08:57 +08；雷达 03:22）
 
@@ -15706,6 +15706,78 @@ MVP 功能范围：编码检测与转换、分隔符/引号修复、坏行报告
 - 接单短名单目录无新 md/txt；本轮实质增量若有，来自线上雷达包。
 
 动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 Service Booking Website With Stripe（546） / Squarespace Redesign for More Leads（470） / Car Wash Booking Marketplace Development（349） / AI Triage & Clinic Automation（269） / Cyprus Services Marketplace Platform Development（232） / UK Vehicle Marketplace MVP Development（213） / Senior AI Automation Engineer Needed（206，新进） / AI Marketing Chat Automation Setup（191） / Service Booking Mobile App（154） / Build AI Review Copilot PWA（154，已排除） / Complete Rideshare Booking & Stripe Payments（153） / Senior WordPress Engineer | Technical SEO | AI Agent Integration | Complete Website Remediation & Automation（148，已排除） / Secure Booking Website With Full Ownership（144，新进） / Custom Next.js Website for Alignx（134） / Android Vehicle Tracking Application（104） / Virtual Assistant for Appointment Booking（99，新进） / SaaS Marketing Lead（88） / Remote Clinic Administration Support（83） / Psychology Therapy Booking Website（76，新进，已排除） / Psychology Therapy Booking Website -- 2（48，新进，已排除） / Pabbly Automation for EdTech Funnel（44，新进） / Cold Calling for Michigan Cleaning Leads（29） / US Sales & Marketing Partner for AI Voice Receptionist SaaS (Lifetime Recurring Commission)（6） / Germany-Based Appointment Support Assistant（5，新进） / Sales Partner to Close Booking System and Software Clients | 10% Commission ( US, UK, EU, Aus, Middle East )（4，新进） / Hire Local Photographers Across India（2，新进） / India-Wide Freelance Photo & Video Network（2，新进）。本刷淡出的 Add Online Appointment Booking, Payment Gateway & Automated Email Invoices to My Existing Website (PHP/WordPress)（96）、VFS Global Appointment Booking Bot（132）、AI Calling + WhatsApp Automation + CRM Software (Complete Solution) for loansathi.in（192）、Bilingual Receptionist for Patient Scheduling（7）、Developer Wanted to Build a Secure AI Broking Assistant (Australian-Hosted)（272）、Field Marketer for Venue Onboarding（1）、Secure Document Renewal Management App（137）、Sponsorship Referral Management Web App（226）、UK Bicycle Courier Terms Drafting（31），不补投。
+
+## 晚间脉搏（约 19:03 +08；雷达 18:01）
+
+来源：线上 requirement-trendradar data/meta.json + job_leads.json（published_at 2026-12-11 18:01:39 +08，every_4h；job_leads_run_id 20261211-180042-a7f29f5d；last_run_id 20261211-180139-6b96fe17；opportunities_run_id 20261211-180139-573b9f3e）。公开数据 only。相对 晚间 03:22 的 27/0：帖数 -2 → 25，推荐池 仍空；新进 5 / 淡出 7。
+
+| 指标 | 数值 |
+|---|---|
+| 帖子总数 | **25**（晚间 03:22 27） |
+| 推荐数量 | **0** |
+| Job ingest | OK |
+| Fiverr | 仍跳过（HTTP 403 login/bot wall at https://www.fiverr.com/buyer_requests） |
+| Trends | 仍 demo |
+| 周榜 | weekly_source=fixture、weekly_demo_active=true（2026-W50）；关键词周榜有数据，apps_top 以 Product Hunt 为主，不作建站主线 |
+
+## 雷达推荐
+
+- 无（公开池推荐数 0）。
+
+## 关键词过关但仍不推荐（事实）
+
+| 帖 | 预算 | 标 | score | 备注 |
+|---|---|---|---|---|
+| **Appointment Booking Website Development** | ₹12500–37500 | **123** | 67 | 嵌入/命中phrase: appointment booking；一期未过；红海，不投 |
+| **Virtual Assistant for Appointment Booking** | $30–250 | 99→**107** | 67 | 嵌入/命中phrase: appointment booking；一期未过；红海，不投 |
+
+关键词过关 2 张，都不投。
+
+## 相对 晚间 03:22 变化（事实）
+
+- 推荐池仍空；KW 主信号：新进 Appointment Booking Website Development 123；Virtual Assistant for Appointment Booking 99→107。都不投。
+- **Virtual Assistant for Appointment Booking**：99→**107** → +8，本刷最大涨幅；一期未过；红海，不投
+- **Senior AI Automation Engineer Needed**：206→**214** → +8；关键词未过；一期未过；红海，不投
+- **Germany-Based Appointment Support Assistant**：5→**12** → +7；关键词未过；一期未过，不投
+- **Service Booking Website With Stripe**：546→**552** → +6；关键词未过；红海，不投
+- **India-Wide Freelance Photo & Video Network**：2→**5** → +3；关键词未过；一期未过，不投
+- **Squarespace Redesign for More Leads**：470→**473** → +3；关键词未过；一期未过；红海，不投
+- 其他在池涨幅：Car Wash Booking Marketplace Development 349→**351**（+2）、Build AI Review Copilot PWA 154→**156**（+2）、Senior WordPress Engineer | Technical SEO | AI Agent Integration | Complete Website Remediation & Automation 148→**150**（+2）、AI Triage & Clinic Automation 269→**270**（+1）、Cold Calling for Michigan Cleaning Leads 29→**30**（+1）、Complete Rideshare Booking & Stripe Payments 153→**154**（+1）、Remote Clinic Administration Support 83→**84**（+1）。
+- 持平：AI Marketing Chat Automation Setup **191**、Android Vehicle Tracking Application **104**、Custom Next.js Website for Alignx **134**、Cyprus Services Marketplace Platform Development **232**、SaaS Marketing Lead **88**、UK Vehicle Marketplace MVP Development **213**、US Sales & Marketing Partner for AI Voice Receptionist SaaS (Lifetime Recurring Commission) **6**。
+- **淡出**（对比包在池、本刷不在池）：
+
+  | 帖 | 对比标 | 预算 | 备注 |
+  |---|---|---|---|
+  | **Hire Local Photographers Across India** | 2 | ₹12500–37500 | **本刷淡出**；关键词未过；一期未过，不补投 |
+  | **Pabbly Automation for EdTech Funnel** | 44 | ₹12500–37500 | **本刷淡出**；关键词未过；一期未过，不补投 |
+  | **Sales Partner to Close Booking System and Software Clients | 10% Commission ( US, UK, EU, Aus, Middle East )** | 4 | $250–750 | **本刷淡出**；关键词未过；一期未过；销售/电销岗，不补投 |
+  | **Secure Booking Website With Full Ownership** | 144 | ₹12500–37500 | **本刷淡出**；关键词未过；一期未过；红海，不补投 |
+  | **Service Booking Mobile App** | 154 | ₹12500–37500 | **本刷淡出**；关键词未过；一期未过；红海，不补投 |
+  | **Psychology Therapy Booking Website** | 76 | ₹1500–12500 | **本刷淡出**；已排除；关键词未过；一期未过，不补投 |
+  | **Psychology Therapy Booking Website -- 2** | 48 | ₹1500–12500 | **本刷淡出**；已排除；关键词未过；一期未过，不补投 |
+
+- **新进**：
+
+  | 帖 | 标 | 预算 | 备注 |
+  |---|---|---|---|
+  | **Appointment Booking Website Development** | **123** | ₹12500–37500 | 本刷入池即 123 标；一期未过；入池即红海，不投 |
+  | **[1–2 Spots Only] Elite B2B Cold Caller – 100% Costs Covered + 15%–20% Per Closed UAE Client** | **3** | ₹150000–250000 | 本刷入池即 3 标；关键词未过；一期未过；销售/电销岗，不投 |
+  | **Professional E-commerce Website Design** | **84** | ₹400–750/hr | 本刷入池即 84 标；关键词未过；一期未过，不投 |
+  | **Rental Boyfriend Video Call Platform** | **50** | ₹12500–37500 | 本刷入池即 50 标；关键词未过；一期未过，不投 |
+  | **VIP Transportation Management App** | **414** | $250–750 | 本刷入池即 414 标；关键词未过；一期未过；入池即红海，不投 |
+
+- 机会卡包：**144**（opportunities_run_id 20261211-180139-573b9f3e）。观察 5→**4**：新升/新进观察 **productionize vibe coded app**（AI 上线加固，锚 Vibe Kids）；淡出观察 **openai assistants api integration agent**、**zendesk chatbot openai integration**；仍在观察 **ai app launch health check**（锚 Altertable.ai）、**ai generated app security audit**（锚 Altertable.ai）、**claude code local workflow**（锚 Claude Explore）。观察卡付费意图分均为 0，不改 SEO 下一动作；PH 产品卡仍不作建站主线。雷达包内仍无 Go 卡。SEO 主线仍优先周边 Go 卡 HiddenRoles（ATS Careers Detector），不随观察名单改道。周榜 2026-W50，apps_top 前项：Lovable、n8n；新进榜：无新进榜摘录。PH 周榜涨幅不作建站主线，不当 SEO 实盘信号。
+
+### 本地 intel 扫描（相对上次 hub 提交 12-11 08:58）
+
+- /workspace/freelancer/：仍无新于 10-26 晚分层短名单 / discover / templates；无新 demand_samples_*。
+- /workspace/upwork/：无今日新 checked/digest/screened。
+- /workspace/出海变现/：无新要点正文。
+- /workspace/demand-radar/：exports 仍无新可读岗位导出。
+- /workspace/notes/radar-daily/reminded-ids.json：若无新文件则仍停在上次记录；本轮无新二次扫描文件。
+- 接单短名单目录无新 md/txt；本轮实质增量若有，来自线上雷达包。
+
+动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 Service Booking Website With Stripe（552） / Squarespace Redesign for More Leads（473） / VIP Transportation Management App（414，新进） / Car Wash Booking Marketplace Development（351） / AI Triage & Clinic Automation（270） / Cyprus Services Marketplace Platform Development（232） / Senior AI Automation Engineer Needed（214） / UK Vehicle Marketplace MVP Development（213） / AI Marketing Chat Automation Setup（191） / Build AI Review Copilot PWA（156，已排除） / Complete Rideshare Booking & Stripe Payments（154） / Senior WordPress Engineer | Technical SEO | AI Agent Integration | Complete Website Remediation & Automation（150，已排除） / Custom Next.js Website for Alignx（134） / Appointment Booking Website Development（123，新进） / Virtual Assistant for Appointment Booking（107） / Android Vehicle Tracking Application（104） / SaaS Marketing Lead（88） / Professional E-commerce Website Design（84，新进） / Remote Clinic Administration Support（84） / Rental Boyfriend Video Call Platform（50，新进） / Cold Calling for Michigan Cleaning Leads（30） / Germany-Based Appointment Support Assistant（12） / US Sales & Marketing Partner for AI Voice Receptionist SaaS (Lifetime Recurring Commission)（6） / India-Wide Freelance Photo & Video Network（5） / [1–2 Spots Only] Elite B2B Cold Caller – 100% Costs Covered + 15%–20% Per Closed UAE Client（3，新进）。本刷淡出的 Hire Local Photographers Across India（2）、Pabbly Automation for EdTech Funnel（44）、Sales Partner to Close Booking System and Software Clients | 10% Commission ( US, UK, EU, Aus, Middle East )（4）、Secure Booking Website With Full Ownership（144）、Service Booking Mobile App（154）、Psychology Therapy Booking Website（76）、Psychology Therapy Booking Website -- 2（48），不补投。
 `},
 ]
 };
