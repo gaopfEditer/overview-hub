@@ -2950,10 +2950,10 @@
     },
     {
       "id": "doc-radar-pulse-1215",
-      "title": "需求雷达脉搏 2026-12-15（04:14 晚间）",
+      "title": "需求雷达脉搏 2026-12-15（04:14 晚间 → 12:41 午间）",
       "path": "docs/notes/radar_pulse_2026-12-15.md",
       "theme": "市场研究",
-      "date": "2026-12-15 04:14",
+      "date": "2026-12-15 12:41",
       "tags": [
         "雷达",
         "Freelancer",
@@ -2987,9 +2987,19 @@
         "淡出SalesCloserUSUKEU",
         "淡出TaxiEnquiryManagementSys",
         "观察升至15",
-        "机会卡刷新"
+        "机会卡刷新",
+        "午间",
+        "24帖",
+        "ColdCallerForDailyAppointmen",
+        "TeamOperationsManagementMobi",
+        "USOutboundSalesLeadFollow",
+        "YachtCharterBookingWebsite",
+        "淡出BuildAppAndWebsiteFor",
+        "淡出CustomNextJsWebsiteFor",
+        "淡出BuildAirbnbStyleBookingP",
+        "观察收窄至13"
       ],
-      "summary": "公开池 24/0→23/0 @04:14（相对下午 14:12，新进8/淡出9）。推荐仍空。KW 5：Lovable + Claude + WordPress Expert: Build a Repeatable Workflow to Deploy Lovable Builds 235→301、Connect MCP to AI Chatbot 96→117、Connect MCP to OpenAI Chatbot 190→255、Self-Hosted Kilo AI Linux Setup 150→163、Virtual Assistant for Appointment Booking 112→113，都不投。本刷最大涨幅是 Lovable + Claude + WordPress Expert: Build a Repeatable Workflow to Deploy Lovable Builds 235→301。新进 Appointment Setter for Sales Calls（15）、Build App and Website for Services（150）、Emergency Support for Booking Website（208）、Manual QA tester for a WhatsApp logistics bot and web console (Hindi, phone),1 hour a day, 2–3 months（19）、Pranshudhi Hindi Telesales - Warm Leads - Rs70/Booking + Bonus（2）、Sales Partner for Booking Systems and Custom Software | US, UK, EU, Australia, Middle East | 10% Commission（2）、WordPress Real Estate Portal Development（307）、Build Airbnb-Style Booking Platform（174），不投。淡出 AI WhatsApp & Instagram Sales Agent for a Fashion Store (with MCP)（97）、Build Virtual Date Booking Platform（47）、Cold Calling for Michigan Cleaning Leads（30）、Construction Equipment Booking Marketplace App（71）、GoHighLevel Follow-Up Automation Setup（135）、Holiday Marketplace With Secure Escrow（271）、SaaS Marketing Lead（88）、Sales Closer | US, UK, EU, Australia, Middle East | 10% Commission（2）、Taxi Enquiry Management System（68），不补投。机会卡 130→140，观察 6→15。",
+      "summary": "公开池 23/0→24/0 @12:41（相对晚间 04:14，新进4/淡出3）。推荐仍空。KW 5：Lovable + Claude + WordPress Expert: Build a Repeatable Workflow to Deploy Lovable Builds 301→306、Connect MCP to AI Chatbot 117 持平、Connect MCP to OpenAI Chatbot 255→260、Self-Hosted Kilo AI Linux Setup 163→168、Virtual Assistant for Appointment Booking 113 持平，都不投。本刷最大涨幅是 WordPress Real Estate Portal Development 307→318。新进 Cold Caller for Daily Appointments（8）、Team Operations Management Mobile App（65）、US Outbound Sales & Lead Follow-Up **Need someone to Start Monday** Will Train Saturday -- 2（18）、Yacht Charter Booking Website（276），不投。淡出 Build App and Website for Services（150）、Custom Next.js Website for Alignx（138）、Build Airbnb-Style Booking Platform（174），不补投。机会卡 140→131，观察 15→13。",
       "related_docs": [
         "doc-radar-pulse-1019",
         "doc-radar-pulse-1020",
