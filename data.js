@@ -16404,7 +16404,7 @@ MVP 功能范围：编码检测与转换、分隔符/引号修复、坏行报告
 
 动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 WordPress Real Estate Portal Development（359，已排除） / Lovable + Claude + WordPress Expert: Build a Repeatable Workflow to Deploy Lovable Builds（323） / Connect MCP to OpenAI Chatbot（292） / Build AI WhatsApp Salon Booking SaaS（251，新进） / Senior MCP and Agentic Commerce Developer (Claude, ChatGPT, Gemini)（250） / Emergency Support for Booking Website（237） / Senior AI Automation Engineer Needed（234） / Self-Hosted Kilo AI Linux Setup（169） / Senior WordPress Engineer | Technical SEO | AI Agent Integration | Complete Website Remediation & Automation（168，已排除） / CRM + AI Automation Build for Realtor/Mortgage Broker and E-commerce Brand（147） / Build Modular White-Label SaaS ERP Platform（145） / Connect MCP to AI Chatbot（124） / Appointment Booking Mobile App Development（100，新进） / Appointment Booking Mobile App Development -- 2（85，新进） / AI Lead Automation & Reporting Expert（70，新进） / NZ Short-Form Video Publishing Partner（49） / Low-Cost Hydraulic Pilot Manifold Kit – Design & Manufacture（46） / Legal Review for Stripe Booking App（38） / US Outbound Sales & Lead Follow-Up **Need someone to Start Monday** Will Train Saturday -- 2（34） / Multi-Channel Immigration Ads Strategy（31，新进） / UK Legal Review for Transport Marketplace（28） / Appointment Setter for Sales Calls（27） / Cold Caller for Daily Appointments（12） / Remote Commercial Property Operations Manager（9，新进） / Generate Fee Software Demo Leads（6，新进） / US Sales & Marketing Partner for AI Voice Receptionist SaaS (Lifetime Recurring Commission)（5） / UK Cold Caller for Roofers (Results-Only Pay).（4）。本刷淡出的 Virtual Assistant for Appointment Booking（114）、B2B Sales Closer for Transfer Companies（5）、B2B Sales Closer for Travel Agency API Partnerships（4）、B2B Sales Partner — Gulf — Website Sales — 25% Commission（11）、Medical Tourism Website for Knee Replacement（84）、Multi-Hotel Booking Website Development（90），不补投。
 `},
-{"id": "doc-radar-pulse-1217", "title": "需求雷达脉搏 2026-12-17（06:58 早间 → 11:57 午间 → 13:05 下午）", "theme": "市场研究", "date": "2026-12-17 13:05", "summary": "公开池 24/0→24/0 @13:05（相对早间 06:58，新进0/淡出0）。推荐仍空。KW 5：Lovable + Claude + WordPress Expert: Build a Repeatable Workflow to Deploy Lovable Builds 329 持平、Build Modular White-Label SaaS ERP Platform 162 持平、Connect MCP to AI Chatbot 130 持平、Connect MCP to OpenAI Chatbot 312 持平、Self-Hosted Kilo AI Linux Setup 173 持平，都不投。本刷最大涨幅是 Newborn and family Photography Ads Campaign with landing page (landing page is already created) 74→80。机会卡 132→129，观察 5→5。", "tags": ["雷达", "Freelancer", "脉搏", "预约", "高客单", "SEO", "早间", "24帖", "KW5", "LovableClaudeWordPressExpert", "BuildModularWhiteLabelSaaS", "ConnectMCPToAIChatbot", "ConnectMCPToOpenAIChatbot", "SelfHostedKiloAILinux", "BuildOnlineFlightBookingSyst", "IntegratedGroupBookingCRMPla", "LegalReviewAndSignedStripe", "NewbornAndFamilyPhotographyA", "RideBookingAppUIUX", "SaaSBookingPlatformProductRe", "淡出AILeadAutomationReportin", "淡出AppointmentBookingMobile", "淡出MultiChannelImmigrationA", "淡出EmergencySupportForBooki", "淡出GenerateFeeSoftwareDemoL", "淡出RemoteCommercialProperty", "淡出UKColdCallerForRoofers", "淡出SeniorWordPressEngineerT", "观察收窄至5", "机会卡刷新", "午间", "CinematicDarkLuxury3DWebsit", "淡出IntegratedGroupBookingCR", "下午"], "source": "", "path": "docs/notes/radar_pulse_2026-12-17.md", "related_docs": ["doc-radar-pulse-1019", "doc-radar-pulse-1020", "doc-radar-pulse-1021", "doc-radar-pulse-1022", "doc-radar-pulse-1023", "doc-radar-pulse-1026", "doc-radar-pulse-1027", "doc-radar-pulse-1028", "doc-radar-pulse-1029", "doc-radar-pulse-1030"], "content": `# 需求雷达脉搏 · 2026-12-17（Asia/Shanghai）
+{"id": "doc-radar-pulse-1217", "title": "需求雷达脉搏 2026-12-17（06:58 早间 → 11:57 午间 → 13:05 下午 → 18:44 晚间）", "theme": "市场研究", "date": "2026-12-17 18:44", "summary": "公开池 24/0→24/0 @18:44（相对下午 13:05，新进2/淡出2）。推荐仍空。KW 5：Lovable + Claude + WordPress Expert: Build a Repeatable Workflow to Deploy Lovable Builds 329→331、Build Modular White-Label SaaS ERP Platform 162→161、Connect MCP to AI Chatbot 130→129、Connect MCP to OpenAI Chatbot 312→314、Self-Hosted Kilo AI Linux Setup 173→174，都不投。本刷最大涨幅是 Cinematic Dark Luxury 3D Website 94→113。新进 Build a 90-agent AI team for an online tech store (local AI + Claude) - fixed price, max 3,000（212）、Healthcare Website Chat Prompt Design（113），不投。淡出 Cold Caller for Daily Appointments（14）、Senior AI Automation Engineer Needed（235），不补投。机会卡 129→129，观察 5→5。", "tags": ["雷达", "Freelancer", "脉搏", "预约", "高客单", "SEO", "早间", "24帖", "KW5", "LovableClaudeWordPressExpert", "BuildModularWhiteLabelSaaS", "ConnectMCPToAIChatbot", "ConnectMCPToOpenAIChatbot", "SelfHostedKiloAILinux", "BuildOnlineFlightBookingSyst", "IntegratedGroupBookingCRMPla", "LegalReviewAndSignedStripe", "NewbornAndFamilyPhotographyA", "RideBookingAppUIUX", "SaaSBookingPlatformProductRe", "淡出AILeadAutomationReportin", "淡出AppointmentBookingMobile", "淡出MultiChannelImmigrationA", "淡出EmergencySupportForBooki", "淡出GenerateFeeSoftwareDemoL", "淡出RemoteCommercialProperty", "淡出UKColdCallerForRoofers", "淡出SeniorWordPressEngineerT", "观察收窄至5", "机会卡刷新", "午间", "CinematicDarkLuxury3DWebsit", "淡出IntegratedGroupBookingCR", "下午", "晚间", "BuildA90AgentAI", "HealthcareWebsiteChatPromptD", "淡出ColdCallerForDailyAppoin", "淡出SeniorAIAutomationEngine"], "source": "", "path": "docs/notes/radar_pulse_2026-12-17.md", "related_docs": ["doc-radar-pulse-1019", "doc-radar-pulse-1020", "doc-radar-pulse-1021", "doc-radar-pulse-1022", "doc-radar-pulse-1023", "doc-radar-pulse-1026", "doc-radar-pulse-1027", "doc-radar-pulse-1028", "doc-radar-pulse-1029", "doc-radar-pulse-1030"], "content": `# 需求雷达脉搏 · 2026-12-17（Asia/Shanghai）
 
 ## 早间脉搏（约 09:05 +08；雷达 06:58）
 
@@ -16601,6 +16601,76 @@ MVP 功能范围：编码检测与转换、分隔符/引号修复、坏行报告
 - 接单短名单目录无新 md/txt；本轮实质增量若有，来自线上雷达包。
 
 动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 Ride Booking App UI/UX Design（365） / WordPress Real Estate Portal Development（362，已排除） / Lovable + Claude + WordPress Expert: Build a Repeatable Workflow to Deploy Lovable Builds（329） / Connect MCP to OpenAI Chatbot（312） / Build AI WhatsApp Salon Booking SaaS（303） / Senior MCP and Agentic Commerce Developer (Claude, ChatGPT, Gemini)（258） / Senior AI Automation Engineer Needed（235） / Self-Hosted Kilo AI Linux Setup（173） / Build Modular White-Label SaaS ERP Platform（162） / CRM + AI Automation Build for Realtor/Mortgage Broker and E-commerce Brand（150） / Connect MCP to AI Chatbot（130） / Build Online Flight Booking System（100） / Cinematic Dark Luxury 3D Website（94） / Newborn and family Photography Ads Campaign with landing page (landing page is already created)（80） / SaaS Booking Platform Product Review（62） / NZ Short-Form Video Publishing Partner（56） / Low-Cost Hydraulic Pilot Manifold Kit – Design & Manufacture（46） / Legal Review for Stripe Booking App（42） / US Outbound Sales & Lead Follow-Up **Need someone to Start Monday** Will Train Saturday -- 2（35） / UK Legal Review for Transport Marketplace（31） / Appointment Setter for Sales Calls（27） / Legal review and signed Stripe opinion（15） / Cold Caller for Daily Appointments（14） / US Sales & Marketing Partner for AI Voice Receptionist SaaS (Lifetime Recurring Commission)（5）。
+
+## 晚间脉搏（约 19:00 +08；雷达 18:44）
+
+来源：线上 requirement-trendradar data/meta.json + job_leads.json（published_at 2026-12-17 18:44:43 +08，every_4h；job_leads_run_id 20261217-184346-566d1e72；last_run_id 20261217-184443-f5be1687；opportunities_run_id 20261217-130555-46324abe）。公开数据 only。相对 下午 13:05 的 24/0：帖数 0 → 24，推荐池 仍空；新进 2 / 淡出 2。
+
+| 指标 | 数值 |
+|---|---|
+| 帖子总数 | **24**（下午 13:05 24） |
+| 推荐数量 | **0** |
+| Job ingest | OK |
+| Fiverr | 仍跳过（HTTP 403 login/bot wall at https://www.fiverr.com/buyer_requests） |
+| Trends | 仍 demo |
+| 周榜 | weekly_source=computed、weekly_demo_active=false（2026-W51）；关键词周榜仍空，apps_top 以 Product Hunt 为主，不作建站主线 |
+
+## 雷达推荐
+
+- 无（公开池推荐数 0）。
+
+## 关键词过关但仍不推荐（事实）
+
+| 帖 | 预算 | 标 | score | 备注 |
+|---|---|---|---|---|
+| **Lovable + Claude + WordPress Expert: Build a Repeatable Workflow to Deploy Lovable Builds** | $25–50/hr | 329→**331** | 75 | 加固/命中tool: lovable, deploy；红海，不投 |
+| **Build Modular White-Label SaaS ERP Platform** | $10–30 | 162→**161** | 67 | 加固/命中phrase: self-hosted；一期未过；红海，不投 |
+| **Connect MCP to AI Chatbot** | $250–750 | 130→**129** | 67 | 加固/命中phrase: chatbot, mcp server；一期未过；红海，不投 |
+| **Connect MCP to OpenAI Chatbot** | $250–750 | 312→**314** | 67 | 加固/命中phrase: chatbot, mcp server；一期未过；红海，不投 |
+| **Self-Hosted Kilo AI Linux Setup** | $30–250 | 173→**174** | 67 | 加固/命中phrase: self-hosted；一期未过；红海，不投 |
+
+关键词过关 5 张，都不投。
+
+## 相对 下午 13:05 变化（事实）
+
+- 推荐池仍空；KW 主信号：Lovable + Claude + WordPress Expert: Build a Repeatable Workflow to Deploy Lovable Builds 329→331；Build Modular White-Label SaaS ERP Platform 162→161；Connect MCP to AI Chatbot 130→129；Connect MCP to OpenAI Chatbot 312→314；Self-Hosted Kilo AI Linux Setup 173→174。都不投。
+- **Cinematic Dark Luxury 3D Website**：94→**113** → +19，本刷最大涨幅；关键词未过；一期未过；红海，不投
+- **Newborn and family Photography Ads Campaign with landing page (landing page is already created)**：80→**99** → +19；关键词未过；一期未过；竞争未过，不投
+- **Build Online Flight Booking System**：100→**112** → +12；关键词未过；一期未过；红海，不投
+- **Ride Booking App UI/UX Design**：365→**372** → +7；关键词未过；一期未过；红海，不投
+- **Build AI WhatsApp Salon Booking SaaS**：303→**308** → +5；关键词未过；一期未过；红海，不投
+- **SaaS Booking Platform Product Review**：62→**67** → +5；关键词未过；一期未过，不投
+- 其他在池涨幅：Lovable + Claude + WordPress Expert: Build a Repeatable Workflow to Deploy Lovable Builds 329→**331**（+2）、Connect MCP to OpenAI Chatbot 312→**314**（+2）、WordPress Real Estate Portal Development 362→**364**（+2）、Self-Hosted Kilo AI Linux Setup 173→**174**（+1）、US Outbound Sales & Lead Follow-Up **Need someone to Start Monday** Will Train Saturday -- 2 35→**36**（+1）。
+- 持平：Appointment Setter for Sales Calls **27**、Legal review and signed Stripe opinion **15**、Legal Review for Stripe Booking App **42**、Low-Cost Hydraulic Pilot Manifold Kit – Design & Manufacture **46**、NZ Short-Form Video Publishing Partner **56**、Senior MCP and Agentic Commerce Developer (Claude, ChatGPT, Gemini) **258**、UK Legal Review for Transport Marketplace **31**、US Sales & Marketing Partner for AI Voice Receptionist SaaS (Lifetime Recurring Commission) **5**。
+- 小降：**Build Modular White-Label SaaS ERP Platform** 162→**161**（-1）；一期未过；红海，不投
+- 小降：**Connect MCP to AI Chatbot** 130→**129**（-1）；一期未过；红海，不投
+- 小降：**CRM + AI Automation Build for Realtor/Mortgage Broker and E-commerce Brand** 150→**149**（-1）；关键词未过；一期未过；红海，不投
+- **淡出**（对比包在池、本刷不在池）：
+
+  | 帖 | 对比标 | 预算 | 备注 |
+  |---|---|---|---|
+  | **Cold Caller for Daily Appointments** | 14 | $2–8/hr | **本刷淡出**；关键词未过；一期未过；销售/电销岗，不补投 |
+  | **Senior AI Automation Engineer Needed** | 235 | $750–1500 | **本刷淡出**；关键词未过；一期未过；红海，不补投 |
+
+- **新进**：
+
+  | 帖 | 标 | 预算 | 备注 |
+  |---|---|---|---|
+  | **Build a 90-agent AI team for an online tech store (local AI + Claude) - fixed price, max 3,000** | **212** | €1500–3000 | 本刷入池即 212 标；关键词未过；一期未过；入池即红海，不投 |
+  | **Healthcare Website Chat Prompt Design** | **113** | $10–30 | 本刷入池即 113 标；关键词未过；一期未过；入池即红海，不投 |
+
+- 机会卡包：**129**（opportunities_run_id 20261217-130555-46324abe）。观察 **5**：仍在观察 **Geekflare Crawl API**（锚 Geekflare Crawl API）、**ai app launch health check**（锚 Blip AI for Linux）、**ai generated app security audit**（锚 Blip AI for Linux）、**google appointment schedules website**（锚 Google Lyria 4）、**google sheets crm integration freelance**（锚 Google Lyria 4）。观察卡付费意图分均为 0，不改 SEO 下一动作；PH 产品卡仍不作建站主线。雷达包内仍无 Go 卡。SEO 主线仍优先周边 Go 卡 HiddenRoles（ATS Careers Detector），不随观察名单改道。周榜 2026-W51，apps_top 前项：SparrowCRM、Anime.js Editor、RideMyPark、Blip AI for Linux、Solid Labs、viewtower.ai、Geekflare Crawl API、AWS Amplify；新进榜：无新进榜摘录。PH 周榜涨幅不作建站主线，不当 SEO 实盘信号。
+
+### 本地 intel 扫描（相对上次 hub 提交 12-17 14:59）
+
+- /workspace/freelancer/：仍无新于 10-26 晚分层短名单 / discover / templates；无新 demand_samples_*。
+- /workspace/upwork/：无今日新 checked/digest/screened。
+- /workspace/出海变现/：无新要点正文。
+- /workspace/demand-radar/：exports 仍无新可读岗位导出。
+- /workspace/notes/radar-daily/reminded-ids.json：若无新文件则仍停在上次记录；本轮无新二次扫描文件。
+- 接单短名单目录无新 md/txt；本轮实质增量若有，来自线上雷达包。
+
+动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 Ride Booking App UI/UX Design（372） / WordPress Real Estate Portal Development（364，已排除） / Lovable + Claude + WordPress Expert: Build a Repeatable Workflow to Deploy Lovable Builds（331） / Connect MCP to OpenAI Chatbot（314） / Build AI WhatsApp Salon Booking SaaS（308） / Senior MCP and Agentic Commerce Developer (Claude, ChatGPT, Gemini)（258） / Build a 90-agent AI team for an online tech store (local AI + Claude) - fixed price, max 3,000（212，新进） / Self-Hosted Kilo AI Linux Setup（174） / Build Modular White-Label SaaS ERP Platform（161） / CRM + AI Automation Build for Realtor/Mortgage Broker and E-commerce Brand（149） / Connect MCP to AI Chatbot（129） / Cinematic Dark Luxury 3D Website（113） / Healthcare Website Chat Prompt Design（113，新进） / Build Online Flight Booking System（112） / Newborn and family Photography Ads Campaign with landing page (landing page is already created)（99） / SaaS Booking Platform Product Review（67） / NZ Short-Form Video Publishing Partner（56） / Low-Cost Hydraulic Pilot Manifold Kit – Design & Manufacture（46） / Legal Review for Stripe Booking App（42） / US Outbound Sales & Lead Follow-Up **Need someone to Start Monday** Will Train Saturday -- 2（36） / UK Legal Review for Transport Marketplace（31） / Appointment Setter for Sales Calls（27） / Legal review and signed Stripe opinion（15） / US Sales & Marketing Partner for AI Voice Receptionist SaaS (Lifetime Recurring Commission)（5）。本刷淡出的 Cold Caller for Daily Appointments（14）、Senior AI Automation Engineer Needed（235），不补投。
 `},
 ]
 };

@@ -3091,10 +3091,10 @@
     },
     {
       "id": "doc-radar-pulse-1217",
-      "title": "需求雷达脉搏 2026-12-17（06:58 早间 → 11:57 午间 → 13:05 下午）",
+      "title": "需求雷达脉搏 2026-12-17（06:58 早间 → 11:57 午间 → 13:05 下午 → 18:44 晚间）",
       "path": "docs/notes/radar_pulse_2026-12-17.md",
       "theme": "市场研究",
-      "date": "2026-12-17 13:05",
+      "date": "2026-12-17 18:44",
       "tags": [
         "雷达",
         "Freelancer",
@@ -3129,9 +3129,14 @@
         "午间",
         "CinematicDarkLuxury3DWebsit",
         "淡出IntegratedGroupBookingCR",
-        "下午"
+        "下午",
+        "晚间",
+        "BuildA90AgentAI",
+        "HealthcareWebsiteChatPromptD",
+        "淡出ColdCallerForDailyAppoin",
+        "淡出SeniorAIAutomationEngine"
       ],
-      "summary": "公开池 24/0→24/0 @13:05（相对早间 06:58，新进0/淡出0）。推荐仍空。KW 5：Lovable + Claude + WordPress Expert: Build a Repeatable Workflow to Deploy Lovable Builds 329 持平、Build Modular White-Label SaaS ERP Platform 162 持平、Connect MCP to AI Chatbot 130 持平、Connect MCP to OpenAI Chatbot 312 持平、Self-Hosted Kilo AI Linux Setup 173 持平，都不投。本刷最大涨幅是 Newborn and family Photography Ads Campaign with landing page (landing page is already created) 74→80。机会卡 132→129，观察 5→5。",
+      "summary": "公开池 24/0→24/0 @18:44（相对下午 13:05，新进2/淡出2）。推荐仍空。KW 5：Lovable + Claude + WordPress Expert: Build a Repeatable Workflow to Deploy Lovable Builds 329→331、Build Modular White-Label SaaS ERP Platform 162→161、Connect MCP to AI Chatbot 130→129、Connect MCP to OpenAI Chatbot 312→314、Self-Hosted Kilo AI Linux Setup 173→174，都不投。本刷最大涨幅是 Cinematic Dark Luxury 3D Website 94→113。新进 Build a 90-agent AI team for an online tech store (local AI + Claude) - fixed price, max 3,000（212）、Healthcare Website Chat Prompt Design（113），不投。淡出 Cold Caller for Daily Appointments（14）、Senior AI Automation Engineer Needed（235），不补投。机会卡 129→129，观察 5→5。",
       "related_docs": [
         "doc-radar-pulse-1019",
         "doc-radar-pulse-1020",
