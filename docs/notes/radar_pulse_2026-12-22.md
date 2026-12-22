@@ -74,3 +74,68 @@
 - 接单短名单目录无新 md/txt；本轮实质增量若有，来自线上雷达包。
 
 动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 Personal Brand Website Build（534，已排除） / Build AI WhatsApp Salon Booking SaaS（327） / Build a 90-agent AI team for an online tech store (local AI + Claude) - fixed price, max 3,000（240） / Grok Appointment Automation Training（170） / Build Modular White-Label SaaS ERP Platform（164） / E-LAW LEGAL（143，新进） / Build Online Healthcare Consultation Platform（129） / Digital Growth for Driving School Website（111，新进） / Customer Booking and Order Platform（104，新进） / Full-Service Airbnb Property Manager（77，新进） / Legal Review for Stripe Booking App（45） / US Outbound Sales & Lead Follow-Up **Need someone to Start Monday** Will Train Saturday -- 2（45） / UK Legal Review for Transport Marketplace（33） / Cold Calling VA for Appointments（31） / Grow AIRBNB Bookings Globally（31，新进） / Cold Calling Canadian Enterprises（20） / Cold Caller for Agency Appointments（19） / Multispeciality Hospital Operations Setup - 18/12/2026 05:23 EST（19） / Legal review and signed Stripe opinion（16） / Remote Travel Sales Conversion Executive（7，新进） / Japanese-English Executive Assistant KL（2，新进） / Sales Closer | US, UK, EU, Australia, Middle East | 10% Commission -- 2（1，新进） / Sales Development Representative, B2B outbound, India based（1，新进）。本刷淡出的 Build AI Lead Generation Assistants（109）、Commission-Only Appointment Setter Needed（6）、Custom Figma Homepage Redesign（119）、Customer Booking App With Messaging（113）、Dental AI Booking Prompt Copy（173）、Earn $50 per Completed Home Inspection + $100–$350 Sale Bonus（14）、Facebook and Instagram Ads Setup for Local Dental Clinic（31）、Professional Website for Local Service Business（113），不补投。
+
+## 午间脉搏（约 11:01 +08；雷达 10:00）
+
+来源：线上 requirement-trendradar data/meta.json + job_leads.json（published_at 2026-12-22 10:00:46 +08，every_4h；job_leads_run_id 20261222-095947-15426c6c；last_run_id 20261222-100046-5507eb73；opportunities_run_id 20261222-100045-34799f54）。公开数据 only。相对 晚间 04:37 的 23/0：帖数 0 → 23，推荐池 仍空；新进 3 / 淡出 3。
+
+| 指标 | 数值 |
+|---|---|
+| 帖子总数 | **23**（晚间 04:37 23） |
+| 推荐数量 | **0** |
+| Job ingest | OK |
+| Fiverr | 仍跳过（HTTP 403 login/bot wall at https://www.fiverr.com/buyer_requests） |
+| Trends | 仍 demo |
+| 周榜 | weekly_source=fixture、weekly_demo_active=true（2026-W52）；关键词周榜有数据，apps_top 以 Product Hunt 为主，不作建站主线 |
+
+## 雷达推荐
+
+- 无（公开池推荐数 0）。
+
+## 关键词过关但仍不推荐（事实）
+
+| 帖 | 预算 | 标 | score | 备注 |
+|---|---|---|---|---|
+| **Build Modular White-Label SaaS ERP Platform** | $10–30 | 164→**163** | 67 | 加固/命中phrase: self-hosted；一期未过；红海，不投 |
+
+关键词过关 1 张，都不投。
+
+## 相对 晚间 04:37 变化（事实）
+
+- 推荐池仍空；KW 主信号：Build Modular White-Label SaaS ERP Platform 164→163。都不投。
+- **Full-Service Airbnb Property Manager**：77→**87** → +10，本刷最大涨幅；关键词未过；一期未过，不投
+- **E-LAW LEGAL**：143→**150** → +7；关键词未过；一期未过；红海，不投
+- **Personal Brand Website Build**：534→**539** → +5；已排除；关键词未过；一期未过；红海，不投
+- **Digital Growth for Driving School Website**：111→**115** → +4；关键词未过；一期未过；红海，不投
+- **Grok Appointment Automation Training**：170→**173** → +3；关键词未过；一期未过；红海，不投
+- 其他在池涨幅：Cold Calling VA for Appointments 31→**32**（+1）、Grow AIRBNB Bookings Globally 31→**32**（+1）。
+- 持平：Build a 90-agent AI team for an online tech store (local AI + Claude) - fixed price, max 3,000 **240**、Build AI WhatsApp Salon Booking SaaS **327**、Build Online Healthcare Consultation Platform **129**、Cold Caller for Agency Appointments **19**、Cold Calling Canadian Enterprises **20**、Japanese-English Executive Assistant KL **2**、Legal review and signed Stripe opinion **16**、Legal Review for Stripe Booking App **45**、Multispeciality Hospital Operations Setup - 18/12/2026 05:23 EST **19**、Sales Closer | US, UK, EU, Australia, Middle East | 10% Commission -- 2 **1**、UK Legal Review for Transport Marketplace **33**、US Outbound Sales & Lead Follow-Up **Need someone to Start Monday** Will Train Saturday -- 2 **45**。
+- 小降：**Build Modular White-Label SaaS ERP Platform** 164→**163**（-1）；一期未过；红海，不投
+- **淡出**（对比包在池、本刷不在池）：
+
+  | 帖 | 对比标 | 预算 | 备注 |
+  |---|---|---|---|
+  | **Customer Booking and Order Platform** | 104 | ₹1500–12500 | **本刷淡出**；关键词未过；一期未过；红海，不补投 |
+  | **Remote Travel Sales Conversion Executive** | 7 | ₹12500–37500 | **本刷淡出**；关键词未过；一期未过；销售/电销岗，不补投 |
+  | **Sales Development Representative, B2B outbound, India based** | 1 | ₹400–750/hr | **本刷淡出**；关键词未过；一期未过；销售/电销岗，不补投 |
+
+- **新进**：
+
+  | 帖 | 标 | 预算 | 备注 |
+  |---|---|---|---|
+  | **Custom Tire and Auto Service Website Development** | **257** | $15–25/hr | 本刷入池即 257 标；关键词未过；一期未过；入池即红海，不投 |
+  | **Home Show Video Creation** | **97** | $250–750 | 本刷入池即 97 标；关键词未过；一期未过，不投 |
+  | **WordPress WooCommerce Salon Website Developer** | **365** | $250–750 | 本刷入池即 365 标；已排除；关键词未过；入池即红海，不投 |
+
+- 机会卡包：**137**（opportunities_run_id 20261222-100045-34799f54）。观察 **9**：仍在观察 **Tembo Bots**（锚 Tembo Bots）、**browser automation agent playwright**（锚 Lake Browser）、**claude code local workflow**（锚 CodeRabbit Secure）、**google sheets crm integration freelance**（锚 Add to Sheets for Chrome）、**n8n ai agent docker**（锚 AgentWeb）、**n8n custom ai agent workflow**（锚 AgentWeb）、**openai assistants api integration agent**（锚 AgentWeb）、**playwright form filling bot automation**（锚 A1152 Mouse Performance）、**web scraping gpt agent python**（锚 AgentWeb）。观察卡付费意图分均为 0，不改 SEO 下一动作；PH 产品卡仍不作建站主线。雷达包内仍无 Go 卡。SEO 主线仍优先周边 Go 卡 HiddenRoles（ATS Careers Detector），不随观察名单改道。周榜 2026-W52，apps_top 前项：Lovable、n8n；新进榜：无新进榜摘录。PH 周榜涨幅不作建站主线，不当 SEO 实盘信号。
+
+### 本地 intel 扫描（相对上次 hub 提交 12-22 09:02）
+
+- /workspace/freelancer/：仍无新于 10-26 晚分层短名单 / discover / templates；无新 demand_samples_*。
+- /workspace/upwork/：无今日新 checked/digest/screened。
+- /workspace/出海变现/：无新要点正文。
+- /workspace/demand-radar/：exports 仍无新可读岗位导出。
+- /workspace/notes/radar-daily/reminded-ids.json：若无新文件则仍停在上次记录；本轮无新二次扫描文件。
+- 接单短名单目录无新 md/txt；本轮实质增量若有，来自线上雷达包。
+
+动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 Personal Brand Website Build（539，已排除） / WordPress WooCommerce Salon Website Developer（365，新进，已排除） / Build AI WhatsApp Salon Booking SaaS（327） / Custom Tire and Auto Service Website Development（257，新进） / Build a 90-agent AI team for an online tech store (local AI + Claude) - fixed price, max 3,000（240） / Grok Appointment Automation Training（173） / Build Modular White-Label SaaS ERP Platform（163） / E-LAW LEGAL（150） / Build Online Healthcare Consultation Platform（129） / Digital Growth for Driving School Website（115） / Home Show Video Creation（97，新进） / Full-Service Airbnb Property Manager（87） / Legal Review for Stripe Booking App（45） / US Outbound Sales & Lead Follow-Up **Need someone to Start Monday** Will Train Saturday -- 2（45） / UK Legal Review for Transport Marketplace（33） / Cold Calling VA for Appointments（32） / Grow AIRBNB Bookings Globally（32） / Cold Calling Canadian Enterprises（20） / Cold Caller for Agency Appointments（19） / Multispeciality Hospital Operations Setup - 18/12/2026 05:23 EST（19） / Legal review and signed Stripe opinion（16） / Japanese-English Executive Assistant KL（2） / Sales Closer | US, UK, EU, Australia, Middle East | 10% Commission -- 2（1）。本刷淡出的 Customer Booking and Order Platform（104）、Remote Travel Sales Conversion Executive（7）、Sales Development Representative, B2B outbound, India based（1），不补投。
