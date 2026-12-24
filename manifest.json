@@ -3422,10 +3422,10 @@
     },
     {
       "id": "doc-radar-pulse-1224",
-      "title": "需求雷达脉搏 2026-12-24（08:01 早间）",
+      "title": "需求雷达脉搏 2026-12-24（08:01 早间 → 12:11 午间）",
       "path": "docs/notes/radar_pulse_2026-12-24.md",
       "theme": "市场研究",
-      "date": "2026-12-24 08:01",
+      "date": "2026-12-24 12:11",
       "tags": [
         "雷达",
         "Freelancer",
@@ -3453,9 +3453,18 @@
         "淡出ProfessionalServiceBooki",
         "淡出RedesignTravelWebsitesFo",
         "淡出OnlineTravelBookingPlatf",
-        "机会卡刷新"
+        "机会卡刷新",
+        "午间",
+        "23帖",
+        "LocalTravelPlatformFeedback",
+        "LuxuryRealEstateLeadGenerati",
+        "MobileBookingAndSalesApp",
+        "PremiumTravelReelsForAskSmar",
+        "RemotePhoneReceptionistSuppo",
+        "淡出CommissionSalesPartnerFo",
+        "淡出RecruitEVOwnersForMarket"
       ],
-      "summary": "公开池 19/0→20/0 @08:01（相对午间 12:04，新进9/淡出8）。推荐仍空。KW 0：无，都不投。本刷最大涨幅是 WhatsApp AI Automation for Clinic 131→256。新进 AI-Integrated Digital Marketing Curriculum Designer（58）、Budapest DJ Booking Promotion Campaign（35）、Build Multi-Agent B2B Outreach System（49）、Channex API Integration for Hotel Kiosk（64）、Commission Cold Caller / B2B Sales Partner — AI Receptionist for Small Businesses | 25% First Month + 15% for 6 Months（1）、Commission Sales Partner for Web Clients（9）、Native Booking and Task Management App（127）、Recruit EV Owners for Market Research in Madrid, Spain（12）、WordPress SEO / AEO / GEO Optimisation + Frappe TMS Integration (Singapore)（275），不投。淡出 Hipcamp Advertising and WordPress Booking Setup（154）、Build AI WhatsApp Salon Booking SaaS（329）、Build Interactive Language Learning Platform（238）、Complete Business Website Development（113）、Legal review and signed Stripe opinion（17）、Professional Service Booking Website Design（387）、Redesign Travel Websites for Bookings（182）、Online Travel Booking Platform Development（108），不补投。机会卡 132→125，观察 3→3。",
+      "summary": "公开池 20/0→23/0 @12:11（相对早间 08:01，新进5/淡出2）。推荐仍空。KW 0：无，都不投。本刷最大涨幅是 WordPress SEO / AEO / GEO Optimisation + Frappe TMS Integration (Singapore) 275→290。新进 Local Travel Platform Feedback（54）、Luxury Real Estate Lead Generation Platform（407）、Mobile Booking and Sales App（55）、Premium Travel Reels for AskSmaran（10）、Remote Phone Receptionist Support（8），不投。淡出 Commission Sales Partner for Web Clients（9）、Recruit EV Owners for Market Research in Madrid, Spain（12），不补投。机会卡 125→125，观察 3→3。",
       "related_docs": [
         "doc-radar-pulse-1019",
         "doc-radar-pulse-1020",
