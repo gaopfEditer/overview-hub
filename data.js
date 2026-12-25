@@ -17597,7 +17597,7 @@ MVP 功能范围：编码检测与转换、分隔符/引号修复、坏行报告
 
 动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 Personal Brand Website Build（570，已排除） / Luxury Real Estate Lead Generation Platform（407，新进） / WordPress SEO / AEO / GEO Optimisation + Frappe TMS Integration (Singapore)（290） / WhatsApp AI Automation for Clinic（257） / Build a 90-agent AI team for an online tech store (local AI + Claude) - fixed price, max 3,000（242） / Grok Appointment Automation Training（193） / Build Online Healthcare Consultation Platform（142） / Native Booking and Task Management App（127） / Channex API Integration for Hotel Kiosk（66） / AI-Integrated Digital Marketing Curriculum Designer（58） / Mobile Booking and Sales App（55，新进） / Local Travel Platform Feedback（54，新进） / Build Multi-Agent B2B Outreach System（52） / Budapest DJ Booking Promotion Campaign（40） / Cold Calling VA for Appointments（35） / Cold Calling Canadian Enterprises（23） / Cold Caller for Agency Appointments（20） / Multispeciality Hospital Operations Setup - 18/12/2026 05:23 EST（20） / Premium Travel Reels for AskSmaran（10，新进） / Remote Phone Receptionist Support（8，新进） / Healthcare Sales Executives & Paid Interns for Chennai & Bangalore（6） / Commission Cold Caller / B2B Sales Partner — AI Receptionist for Small Businesses | 25% First Month + 15% for 6 Months（3） / Japanese-English Executive Assistant KL（3）。本刷淡出的 Commission Sales Partner for Web Clients（9）、Recruit EV Owners for Market Research in Madrid, Spain（12），不补投。
 `},
-{"id": "doc-radar-pulse-1225", "title": "需求雷达脉搏 2026-12-25（07:59 早间 → 11:54 午间）", "theme": "市场研究", "date": "2026-12-25 11:54", "summary": "公开池 21/0→21/0 @11:54（相对早间 07:59，新进1/淡出1）。推荐仍空。KW 0：无，都不投。本刷最大涨幅是 Elegant A5 Clinic Booklet Design in Canva – 12 Pages 171→188。新进 Construction Admin Virtual Assistant（60），不投。淡出 Elegant Law Firm Website Design（206），不补投。机会卡 133→133，观察 8→8。", "tags": ["雷达", "Freelancer", "脉搏", "预约", "高客单", "SEO", "早间", "21帖", "KW0", "BuildAssetLibraryWebsite", "CounsellingPlatformWebsiteAn", "ElegantA5ClinicBookletDesign", "ElegantLawFirmWebsiteDesign", "MobileOrderingAppDevelopment", "ScalableHomestayBookingWebsi", "SellAgenticAIToAgencies", "TruckingDispatchSupportNeede", "淡出BudapestDJBookingPromoti", "淡出BuildA90AgentAI", "淡出ChannexAPIIntegrationFor", "淡出LocalTravelPlatformFeedb", "淡出LuxuryRealEstateLeadGene", "淡出MobileBookingAndSalesApp", "淡出MultispecialityHospitalO", "淡出NativeBookingAndTaskMana", "淡出PremiumTravelReelsForAsk", "淡出WordPressSEOAEOGEOOptimi", "观察升至8", "机会卡刷新", "午间", "ConstructionAdminVirtualAssi", "淡出ElegantLawFirmWebsiteDes"], "source": "", "path": "docs/notes/radar_pulse_2026-12-25.md", "related_docs": ["doc-radar-pulse-1019", "doc-radar-pulse-1020", "doc-radar-pulse-1021", "doc-radar-pulse-1022", "doc-radar-pulse-1023", "doc-radar-pulse-1026", "doc-radar-pulse-1027", "doc-radar-pulse-1028", "doc-radar-pulse-1029", "doc-radar-pulse-1030"], "content": `# 需求雷达脉搏 · 2026-12-25（Asia/Shanghai）
+{"id": "doc-radar-pulse-1225", "title": "需求雷达脉搏 2026-12-25（07:59 早间 → 11:54 午间 → 13:44 下午）", "theme": "市场研究", "date": "2026-12-25 13:44", "summary": "公开池 21/0→21/0 @13:44（相对午间 11:54，新进0/淡出0）。推荐仍空。KW 0：无，都不投。本刷最大涨幅是 Elegant A5 Clinic Booklet Design in Canva – 12 Pages 188→201。机会卡 133→132，观察 8→9。", "tags": ["雷达", "Freelancer", "脉搏", "预约", "高客单", "SEO", "早间", "21帖", "KW0", "BuildAssetLibraryWebsite", "CounsellingPlatformWebsiteAn", "ElegantA5ClinicBookletDesign", "ElegantLawFirmWebsiteDesign", "MobileOrderingAppDevelopment", "ScalableHomestayBookingWebsi", "SellAgenticAIToAgencies", "TruckingDispatchSupportNeede", "淡出BudapestDJBookingPromoti", "淡出BuildA90AgentAI", "淡出ChannexAPIIntegrationFor", "淡出LocalTravelPlatformFeedb", "淡出LuxuryRealEstateLeadGene", "淡出MobileBookingAndSalesApp", "淡出MultispecialityHospitalO", "淡出NativeBookingAndTaskMana", "淡出PremiumTravelReelsForAsk", "淡出WordPressSEOAEOGEOOptimi", "观察升至8", "机会卡刷新", "午间", "ConstructionAdminVirtualAssi", "淡出ElegantLawFirmWebsiteDes", "下午", "观察升至9"], "source": "", "path": "docs/notes/radar_pulse_2026-12-25.md", "related_docs": ["doc-radar-pulse-1019", "doc-radar-pulse-1020", "doc-radar-pulse-1021", "doc-radar-pulse-1022", "doc-radar-pulse-1023", "doc-radar-pulse-1026", "doc-radar-pulse-1027", "doc-radar-pulse-1028", "doc-radar-pulse-1029", "doc-radar-pulse-1030"], "content": `# 需求雷达脉搏 · 2026-12-25（Asia/Shanghai）
 
 ## 早间脉搏（约 09:01 +08；雷达 07:59）
 
@@ -17728,6 +17728,53 @@ MVP 功能范围：编码检测与转换、分隔符/引号修复、坏行报告
 - 接单短名单目录无新 md/txt；本轮实质增量若有，来自线上雷达包。
 
 动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 Personal Brand Website Build（575，已排除） / WhatsApp AI Automation for Clinic（275） / Build Asset Library Website（264） / Grok Appointment Automation Training（199） / Elegant A5 Clinic Booklet Design in Canva – 12 Pages（188） / Counselling Platform Website and App（162） / Build Online Healthcare Consultation Platform（142） / Scalable Homestay Booking Website -- 2（76） / Mobile Ordering App Development（71） / Build Multi-Agent B2B Outreach System（64） / Construction Admin Virtual Assistant（60，新进） / AI-Integrated Digital Marketing Curriculum Designer（58） / Cold Calling VA for Appointments（35） / Cold Calling Canadian Enterprises（23） / Remote Phone Receptionist Support（22） / Cold Caller for Agency Appointments（20） / Sell Agentic AI to Agencies（16） / Trucking Dispatch Support Needed（16） / Healthcare Sales Executives & Paid Interns for Chennai & Bangalore（6） / Commission Cold Caller / B2B Sales Partner — AI Receptionist for Small Businesses | 25% First Month + 15% for 6 Months（5） / Japanese-English Executive Assistant KL（3）。本刷淡出的 Elegant Law Firm Website Design（206），不补投。
+
+## 下午脉搏（约 14:59 +08；雷达 13:44）
+
+来源：线上 requirement-trendradar data/meta.json + job_leads.json（published_at 2026-12-25 13:44:25 +08，every_4h；job_leads_run_id 20261225-134326-c9d0d725；last_run_id 20261225-134425-cdaacd7c；opportunities_run_id 20261225-134425-70be030e）。公开数据 only。相对 午间 11:54 的 21/0：帖数 0 → 21，推荐池 仍空；新进 0 / 淡出 0。
+
+| 指标 | 数值 |
+|---|---|
+| 帖子总数 | **21**（午间 11:54 21） |
+| 推荐数量 | **0** |
+| Job ingest | OK |
+| Fiverr | 仍跳过（HTTP 403 login/bot wall at https://www.fiverr.com/buyer_requests） |
+| Trends | 仍 demo |
+| 周榜 | weekly_source=computed、weekly_demo_active=false（2026-W52）；关键词周榜仍空，apps_top 以 Product Hunt 为主，不作建站主线 |
+
+## 雷达推荐
+
+- 无（公开池推荐数 0）。
+
+## 关键词过关但仍不推荐（事实）
+
+| 帖 | 预算 | 标 | score | 备注 |
+|---|---|---|---|---|
+| （无） |  |  |  |  |
+
+## 相对 午间 11:54 变化（事实）
+
+- 推荐池仍空；KW 主信号：无过关帖。都不投。
+- **Elegant A5 Clinic Booklet Design in Canva – 12 Pages**：188→**201** → +13，本刷最大涨幅；关键词未过；一期未过；红海，不投
+- **Scalable Homestay Booking Website -- 2**：76→**88** → +12；关键词未过；一期未过，不投
+- **Mobile Ordering App Development**：71→**77** → +6；关键词未过；一期未过，不投
+- **Construction Admin Virtual Assistant**：60→**64** → +4；关键词未过；一期未过，不投
+- **Counselling Platform Website and App**：162→**165** → +3；关键词未过；一期未过；红海，不投
+- 其他在池涨幅：Build Asset Library Website 264→**265**（+1）。
+- 持平：AI-Integrated Digital Marketing Curriculum Designer **58**、Build Multi-Agent B2B Outreach System **64**、Build Online Healthcare Consultation Platform **142**、Cold Caller for Agency Appointments **20**、Cold Calling Canadian Enterprises **23**、Cold Calling VA for Appointments **35**、Commission Cold Caller / B2B Sales Partner — AI Receptionist for Small Businesses | 25% First Month + 15% for 6 Months **5**、Grok Appointment Automation Training **199**、Healthcare Sales Executives & Paid Interns for Chennai & Bangalore **6**、Japanese-English Executive Assistant KL **3**、Remote Phone Receptionist Support **22**、Sell Agentic AI to Agencies **16**、Trucking Dispatch Support Needed **16**、WhatsApp AI Automation for Clinic **275**。
+- 小降：**Personal Brand Website Build** 575→**574**（-1）；已排除；关键词未过；一期未过；红海，不投
+- 机会卡包：133→**132**（opportunities_run_id 20261225-134425-70be030e）。观察 8→**9**：新升/新进观察 **Perplexity Search API**（Product Hunt，锚 Perplexity Search API）、**Starship Tracker**（Product Hunt，锚 Starship Tracker）、**ship lovable app to clients**（AI 上线加固，锚 Starship Tracker）；淡出观察 **openai assistants api integration agent**、**web scraping gpt agent python**；仍在观察 **ai app launch health check**（锚 PlainReq）、**ai generated app security audit**（锚 PlainReq）、**browser automation agent playwright**（锚 Pulse Browser）、**n8n Werk**（锚 n8n Werk）、**n8n ai agent docker**（锚 n8n Werk）、**n8n custom ai agent workflow**（锚 n8n Werk）。观察卡付费意图分均为 0，不改 SEO 下一动作；PH 产品卡仍不作建站主线。雷达包内仍无 Go 卡。SEO 主线仍优先周边 Go 卡 HiddenRoles（ATS Careers Detector），不随观察名单改道。周榜 2026-W52，apps_top 前项：Devin for iPhone and iPad、PlainReq、Playyy、ChatGPT Dot for Meetings、OpenSurgery、Prismfold、Statefold、YoLearn Live Tutor；新进榜：无新进榜摘录。PH 周榜涨幅不作建站主线，不当 SEO 实盘信号。
+
+### 本地 intel 扫描（相对上次 hub 提交 12-25 12:57）
+
+- /workspace/freelancer/：仍无新于 10-26 晚分层短名单 / discover / templates；无新 demand_samples_*。
+- /workspace/upwork/：无今日新 checked/digest/screened。
+- /workspace/出海变现/：无新要点正文。
+- /workspace/demand-radar/：exports 仍无新可读岗位导出。
+- /workspace/notes/radar-daily/reminded-ids.json：若无新文件则仍停在上次记录；本轮无新二次扫描文件。
+- 接单短名单目录无新 md/txt；本轮实质增量若有，来自线上雷达包。
+
+动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 Personal Brand Website Build（574，已排除） / WhatsApp AI Automation for Clinic（275） / Build Asset Library Website（265） / Elegant A5 Clinic Booklet Design in Canva – 12 Pages（201） / Grok Appointment Automation Training（199） / Counselling Platform Website and App（165） / Build Online Healthcare Consultation Platform（142） / Scalable Homestay Booking Website -- 2（88） / Mobile Ordering App Development（77） / Build Multi-Agent B2B Outreach System（64） / Construction Admin Virtual Assistant（64） / AI-Integrated Digital Marketing Curriculum Designer（58） / Cold Calling VA for Appointments（35） / Cold Calling Canadian Enterprises（23） / Remote Phone Receptionist Support（22） / Cold Caller for Agency Appointments（20） / Sell Agentic AI to Agencies（16） / Trucking Dispatch Support Needed（16） / Healthcare Sales Executives & Paid Interns for Chennai & Bangalore（6） / Commission Cold Caller / B2B Sales Partner — AI Receptionist for Small Businesses | 25% First Month + 15% for 6 Months（5） / Japanese-English Executive Assistant KL（3）。
 `},
 ]
 };

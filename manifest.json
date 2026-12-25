@@ -3480,10 +3480,10 @@
     },
     {
       "id": "doc-radar-pulse-1225",
-      "title": "需求雷达脉搏 2026-12-25（07:59 早间 → 11:54 午间）",
+      "title": "需求雷达脉搏 2026-12-25（07:59 早间 → 11:54 午间 → 13:44 下午）",
       "path": "docs/notes/radar_pulse_2026-12-25.md",
       "theme": "市场研究",
-      "date": "2026-12-25 11:54",
+      "date": "2026-12-25 13:44",
       "tags": [
         "雷达",
         "Freelancer",
@@ -3516,9 +3516,11 @@
         "机会卡刷新",
         "午间",
         "ConstructionAdminVirtualAssi",
-        "淡出ElegantLawFirmWebsiteDes"
+        "淡出ElegantLawFirmWebsiteDes",
+        "下午",
+        "观察升至9"
       ],
-      "summary": "公开池 21/0→21/0 @11:54（相对早间 07:59，新进1/淡出1）。推荐仍空。KW 0：无，都不投。本刷最大涨幅是 Elegant A5 Clinic Booklet Design in Canva – 12 Pages 171→188。新进 Construction Admin Virtual Assistant（60），不投。淡出 Elegant Law Firm Website Design（206），不补投。机会卡 133→133，观察 8→8。",
+      "summary": "公开池 21/0→21/0 @13:44（相对午间 11:54，新进0/淡出0）。推荐仍空。KW 0：无，都不投。本刷最大涨幅是 Elegant A5 Clinic Booklet Design in Canva – 12 Pages 188→201。机会卡 133→132，观察 8→9。",
       "related_docs": [
         "doc-radar-pulse-1019",
         "doc-radar-pulse-1020",
