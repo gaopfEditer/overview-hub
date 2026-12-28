@@ -3536,10 +3536,10 @@
     },
     {
       "id": "doc-radar-pulse-1228",
-      "title": "需求雷达脉搏 2026-12-28（07:24 早间）",
+      "title": "需求雷达脉搏 2026-12-28（07:24 早间 → 11:57 午间）",
       "path": "docs/notes/radar_pulse_2026-12-28.md",
       "theme": "市场研究",
-      "date": "2026-12-28 07:24",
+      "date": "2026-12-28 11:57",
       "tags": [
         "雷达",
         "Freelancer",
@@ -3576,9 +3576,12 @@
         "淡出TruckingDispatchSupportN",
         "淡出WhatsAppAIAutomationForC",
         "观察收窄至5",
-        "机会卡刷新"
+        "机会卡刷新",
+        "午间",
+        "21帖",
+        "淡出ColdCallerForAgencyAppoi"
       ],
-      "summary": "公开池 21/0→22/0 @07:24（相对下午 13:44，新进13/淡出12）。推荐仍空。KW 2：Responsive Business Website with Mobile-Optimized Shop 201、AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation 334，都不投。本刷最大涨幅是 Counselling Platform Website and App 165→176。新进 Responsive Business Website with Mobile-Optimized Shop（201）、AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation（334）、Add Social Login and Accounts（101）、Build IU Management ERP Marketplace（73）、Build Multi-Portal Travel Booking Platform（59）、Commission-Only Closer + Referral Partners — $500 Per Closed Client（5）、Dance School Ads Setup（107）、English SEO for Tour Booking Pages/- SEO - SEO Auditing - Keyword Research - WordPress - Google Analytics / Google Tag Management and Yoast SEO（34）、Fast Service Booking Website（129）、Fix Python Appointment Bot Errors（97）、Flutter Shopping App Build（65）、Luxury Guest House Photography & 3D Tour（0）、Stripe Connect Payment Split Test（251），不投。淡出 Build Asset Library Website（265）、Build Online Healthcare Consultation Platform（142）、Cold Calling Canadian Enterprises（23）、Cold Calling VA for Appointments（35）、Construction Admin Virtual Assistant（64）、Elegant A5 Clinic Booklet Design in Canva – 12 Pages（201）、Grok Appointment Automation Training（199）、Mobile Ordering App Development（77）、Scalable Homestay Booking Website -- 2（88）、Sell Agentic AI to Agencies（16）、Trucking Dispatch Support Needed（16）、WhatsApp AI Automation for Clinic（275），不补投。机会卡 132→126，观察 9→5。",
+      "summary": "公开池 22/0→21/0 @11:57（相对早间 07:24，新进0/淡出1）。推荐仍空。KW 2：Responsive Business Website with Mobile-Optimized Shop 201→204、AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation 334→338，都不投。本刷最大涨幅是 Fix Python Appointment Bot Errors 97→127。淡出 Cold Caller for Agency Appointments（20），不补投。机会卡 126→126，观察 5→5。",
       "related_docs": [
         "doc-radar-pulse-1019",
         "doc-radar-pulse-1020",

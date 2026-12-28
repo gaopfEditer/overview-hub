@@ -17776,7 +17776,7 @@ MVP 功能范围：编码检测与转换、分隔符/引号修复、坏行报告
 
 动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 Personal Brand Website Build（574，已排除） / WhatsApp AI Automation for Clinic（275） / Build Asset Library Website（265） / Elegant A5 Clinic Booklet Design in Canva – 12 Pages（201） / Grok Appointment Automation Training（199） / Counselling Platform Website and App（165） / Build Online Healthcare Consultation Platform（142） / Scalable Homestay Booking Website -- 2（88） / Mobile Ordering App Development（77） / Build Multi-Agent B2B Outreach System（64） / Construction Admin Virtual Assistant（64） / AI-Integrated Digital Marketing Curriculum Designer（58） / Cold Calling VA for Appointments（35） / Cold Calling Canadian Enterprises（23） / Remote Phone Receptionist Support（22） / Cold Caller for Agency Appointments（20） / Sell Agentic AI to Agencies（16） / Trucking Dispatch Support Needed（16） / Healthcare Sales Executives & Paid Interns for Chennai & Bangalore（6） / Commission Cold Caller / B2B Sales Partner — AI Receptionist for Small Businesses | 25% First Month + 15% for 6 Months（5） / Japanese-English Executive Assistant KL（3）。
 `},
-{"id": "doc-radar-pulse-1228", "title": "需求雷达脉搏 2026-12-28（07:24 早间）", "theme": "市场研究", "date": "2026-12-28 07:24", "summary": "公开池 21/0→22/0 @07:24（相对下午 13:44，新进13/淡出12）。推荐仍空。KW 2：Responsive Business Website with Mobile-Optimized Shop 201、AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation 334，都不投。本刷最大涨幅是 Counselling Platform Website and App 165→176。新进 Responsive Business Website with Mobile-Optimized Shop（201）、AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation（334）、Add Social Login and Accounts（101）、Build IU Management ERP Marketplace（73）、Build Multi-Portal Travel Booking Platform（59）、Commission-Only Closer + Referral Partners — $500 Per Closed Client（5）、Dance School Ads Setup（107）、English SEO for Tour Booking Pages/- SEO - SEO Auditing - Keyword Research - WordPress - Google Analytics / Google Tag Management and Yoast SEO（34）、Fast Service Booking Website（129）、Fix Python Appointment Bot Errors（97）、Flutter Shopping App Build（65）、Luxury Guest House Photography & 3D Tour（0）、Stripe Connect Payment Split Test（251），不投。淡出 Build Asset Library Website（265）、Build Online Healthcare Consultation Platform（142）、Cold Calling Canadian Enterprises（23）、Cold Calling VA for Appointments（35）、Construction Admin Virtual Assistant（64）、Elegant A5 Clinic Booklet Design in Canva – 12 Pages（201）、Grok Appointment Automation Training（199）、Mobile Ordering App Development（77）、Scalable Homestay Booking Website -- 2（88）、Sell Agentic AI to Agencies（16）、Trucking Dispatch Support Needed（16）、WhatsApp AI Automation for Clinic（275），不补投。机会卡 132→126，观察 9→5。", "tags": ["雷达", "Freelancer", "脉搏", "预约", "高客单", "SEO", "早间", "22帖", "KW2", "ResponsiveBusinessWebsiteWit", "AIAgentsForAppointmentSchedu", "AddSocialLoginAndAccounts", "BuildIUManagementERPMarketpl", "BuildMultiPortalTravelBookin", "CommissionOnlyCloserReferral", "DanceSchoolAdsSetup", "EnglishSEOForTourBooking", "FastServiceBookingWebsite", "FixPythonAppointmentBotError", "FlutterShoppingAppBuild", "LuxuryGuestHousePhotography3", "StripeConnectPaymentSplitTes", "淡出BuildAssetLibraryWebsite", "淡出BuildOnlineHealthcareCon", "淡出ColdCallingCanadianEnter", "淡出ColdCallingVAForAppointm", "淡出ConstructionAdminVirtual", "淡出ElegantA5ClinicBookletDe", "淡出GrokAppointmentAutomatio", "淡出MobileOrderingAppDevelop", "淡出ScalableHomestayBookingW", "淡出SellAgenticAIToAgencies", "淡出TruckingDispatchSupportN", "淡出WhatsAppAIAutomationForC", "观察收窄至5", "机会卡刷新"], "source": "", "path": "docs/notes/radar_pulse_2026-12-28.md", "related_docs": ["doc-radar-pulse-1019", "doc-radar-pulse-1020", "doc-radar-pulse-1021", "doc-radar-pulse-1022", "doc-radar-pulse-1023", "doc-radar-pulse-1026", "doc-radar-pulse-1027", "doc-radar-pulse-1028", "doc-radar-pulse-1029", "doc-radar-pulse-1030"], "content": `# 需求雷达脉搏 · 2026-12-28（Asia/Shanghai）
+{"id": "doc-radar-pulse-1228", "title": "需求雷达脉搏 2026-12-28（07:24 早间 → 11:57 午间）", "theme": "市场研究", "date": "2026-12-28 11:57", "summary": "公开池 22/0→21/0 @11:57（相对早间 07:24，新进0/淡出1）。推荐仍空。KW 2：Responsive Business Website with Mobile-Optimized Shop 201→204、AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation 334→338，都不投。本刷最大涨幅是 Fix Python Appointment Bot Errors 97→127。淡出 Cold Caller for Agency Appointments（20），不补投。机会卡 126→126，观察 5→5。", "tags": ["雷达", "Freelancer", "脉搏", "预约", "高客单", "SEO", "早间", "22帖", "KW2", "ResponsiveBusinessWebsiteWit", "AIAgentsForAppointmentSchedu", "AddSocialLoginAndAccounts", "BuildIUManagementERPMarketpl", "BuildMultiPortalTravelBookin", "CommissionOnlyCloserReferral", "DanceSchoolAdsSetup", "EnglishSEOForTourBooking", "FastServiceBookingWebsite", "FixPythonAppointmentBotError", "FlutterShoppingAppBuild", "LuxuryGuestHousePhotography3", "StripeConnectPaymentSplitTes", "淡出BuildAssetLibraryWebsite", "淡出BuildOnlineHealthcareCon", "淡出ColdCallingCanadianEnter", "淡出ColdCallingVAForAppointm", "淡出ConstructionAdminVirtual", "淡出ElegantA5ClinicBookletDe", "淡出GrokAppointmentAutomatio", "淡出MobileOrderingAppDevelop", "淡出ScalableHomestayBookingW", "淡出SellAgenticAIToAgencies", "淡出TruckingDispatchSupportN", "淡出WhatsAppAIAutomationForC", "观察收窄至5", "机会卡刷新", "午间", "21帖", "淡出ColdCallerForAgencyAppoi"], "source": "", "path": "docs/notes/radar_pulse_2026-12-28.md", "related_docs": ["doc-radar-pulse-1019", "doc-radar-pulse-1020", "doc-radar-pulse-1021", "doc-radar-pulse-1022", "doc-radar-pulse-1023", "doc-radar-pulse-1026", "doc-radar-pulse-1027", "doc-radar-pulse-1028", "doc-radar-pulse-1029", "doc-radar-pulse-1030"], "content": `# 需求雷达脉搏 · 2026-12-28（Asia/Shanghai）
 
 ## 早间脉搏（约 08:59 +08；雷达 07:24）
 
@@ -17861,6 +17861,66 @@ MVP 功能范围：编码检测与转换、分隔符/引号修复、坏行报告
 - 接单短名单目录无新 md/txt；本轮实质增量若有，来自线上雷达包。
 
 动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 Personal Brand Website Build（580，已排除） / AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation（334，新进） / Stripe Connect Payment Split Test（251，新进） / Responsive Business Website with Mobile-Optimized Shop（201，新进） / Counselling Platform Website and App（176） / Fast Service Booking Website（129，新进） / Dance School Ads Setup（107，新进） / Add Social Login and Accounts（101，新进） / Fix Python Appointment Bot Errors（97，新进） / Build IU Management ERP Marketplace（73，新进） / Build Multi-Agent B2B Outreach System（72） / Flutter Shopping App Build（65，新进） / AI-Integrated Digital Marketing Curriculum Designer（61） / Build Multi-Portal Travel Booking Platform（59，新进） / English SEO for Tour Booking Pages/- SEO - SEO Auditing - Keyword Research - WordPress - Google Analytics / Google Tag Management and Yoast SEO（34，新进） / Remote Phone Receptionist Support（23） / Cold Caller for Agency Appointments（20） / Healthcare Sales Executives & Paid Interns for Chennai & Bangalore（6） / Commission-Only Closer + Referral Partners — $500 Per Closed Client（5，新进） / Commission Cold Caller / B2B Sales Partner — AI Receptionist for Small Businesses | 25% First Month + 15% for 6 Months（4） / Japanese-English Executive Assistant KL（3） / Luxury Guest House Photography & 3D Tour（0，新进）。本刷淡出的 Build Asset Library Website（265）、Build Online Healthcare Consultation Platform（142）、Cold Calling Canadian Enterprises（23）、Cold Calling VA for Appointments（35）、Construction Admin Virtual Assistant（64）、Elegant A5 Clinic Booklet Design in Canva – 12 Pages（201）、Grok Appointment Automation Training（199）、Mobile Ordering App Development（77）、Scalable Homestay Booking Website -- 2（88）、Sell Agentic AI to Agencies（16）、Trucking Dispatch Support Needed（16）、WhatsApp AI Automation for Clinic（275），不补投。
+
+## 午间脉搏（约 13:00 +08；雷达 11:57）
+
+来源：线上 requirement-trendradar data/meta.json + job_leads.json（published_at 2026-12-28 11:57:22 +08，every_4h；job_leads_run_id 20261228-115623-5dda73e3；last_run_id 20261228-115722-ef291be6；opportunities_run_id 20261228-042854-190eb322）。公开数据 only。相对 早间 07:24 的 22/0：帖数 -1 → 21，推荐池 仍空；新进 0 / 淡出 1。
+
+| 指标 | 数值 |
+|---|---|
+| 帖子总数 | **21**（早间 07:24 22） |
+| 推荐数量 | **0** |
+| Job ingest | OK |
+| Fiverr | 仍跳过（HTTP 403 login/bot wall at https://www.fiverr.com/buyer_requests） |
+| Trends | 仍 demo |
+| 周榜 | weekly_source=computed、weekly_demo_active=false（2026-W53）；关键词周榜仍空，apps_top 以 Product Hunt 为主，不作建站主线 |
+
+## 雷达推荐
+
+- 无（公开池推荐数 0）。
+
+## 关键词过关但仍不推荐（事实）
+
+| 帖 | 预算 | 标 | score | 备注 |
+|---|---|---|---|---|
+| **Responsive Business Website with Mobile-Optimized Shop** | $250–750 | 201→**204** | 75 | 加固/命中tool: lovable, cursor；一期未过；红海，不投 |
+| **AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation** | $375–750 | 334→**338** | 67 | 加固/命中phrase: ai agent；一期未过；红海，不投 |
+
+关键词过关 2 张，都不投。
+
+## 相对 早间 07:24 变化（事实）
+
+- 推荐池仍空；KW 主信号：Responsive Business Website with Mobile-Optimized Shop 201→204；AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation 334→338。都不投。
+- **Fix Python Appointment Bot Errors**：97→**127** → +30，本刷最大涨幅；关键词未过；红海，不投
+- **English SEO for Tour Booking Pages/- SEO - SEO Auditing - Keyword Research - WordPress - Google Analytics / Google Tag Management and Yoast SEO**：34→**58** → +24；关键词未过；一期未过，不投
+- **Add Social Login and Accounts**：101→**115** → +14；关键词未过；一期未过；红海，不投
+- **Build Multi-Portal Travel Booking Platform**：59→**72** → +13；关键词未过；一期未过，不投
+- **Stripe Connect Payment Split Test**：251→**261** → +10；关键词未过；红海，不投
+- **Dance School Ads Setup**：107→**112** → +5；关键词未过；一期未过；红海，不投
+- **AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation**：334→**338** → +4；一期未过；红海，不投
+- **Flutter Shopping App Build**：65→**69** → +4；关键词未过；一期未过，不投
+- **Responsive Business Website with Mobile-Optimized Shop**：201→**204** → +3；一期未过；红海，不投
+- **Fast Service Booking Website**：129→**132** → +3；关键词未过；一期未过；红海，不投
+- 其他在池涨幅：Build IU Management ERP Marketplace 73→**74**（+1）、Build Multi-Agent B2B Outreach System 72→**73**（+1）。
+- 持平：AI-Integrated Digital Marketing Curriculum Designer **61**、Commission Cold Caller / B2B Sales Partner — AI Receptionist for Small Businesses | 25% First Month + 15% for 6 Months **4**、Commission-Only Closer + Referral Partners — $500 Per Closed Client **5**、Counselling Platform Website and App **176**、Healthcare Sales Executives & Paid Interns for Chennai & Bangalore **6**、Japanese-English Executive Assistant KL **3**、Luxury Guest House Photography & 3D Tour **0**、Remote Phone Receptionist Support **23**、Personal Brand Website Build **580**。
+- **淡出**（对比包在池、本刷不在池）：
+
+  | 帖 | 对比标 | 预算 | 备注 |
+  |---|---|---|---|
+  | **Cold Caller for Agency Appointments** | 20 | $250–750 | **本刷淡出**；关键词未过；一期未过；销售/电销岗，不补投 |
+
+- 机会卡包：**126**（opportunities_run_id 20261228-042854-190eb322）。观察 **5**：仍在观察 **Apps in ElevenCreative**（锚 Apps in ElevenCreative）、**ai app launch health check**（锚 ThinkRail）、**ai generated app security audit**（锚 ThinkRail）、**browser automation agent playwright**（锚 Blood Browser）、**claude code local workflow**（锚 T3 Code v0.1.18）。观察卡付费意图分均为 0，不改 SEO 下一动作；PH 产品卡仍不作建站主线。雷达包内仍无 Go 卡。SEO 主线仍优先周边 Go 卡 HiddenRoles（ATS Careers Detector），不随观察名单改道。周榜 2026-W53，apps_top 前项：ThinkRail、T3 Code v0.1.18、Blood Browser、GPT-6.2 Cyber、Comilla、Apps in ElevenCreative、Tower of HN、Vercel Racing Club；新进榜：无新进榜摘录。PH 周榜涨幅不作建站主线，不当 SEO 实盘信号。
+
+### 本地 intel 扫描（相对上次 hub 提交 12-28 08:59）
+
+- /workspace/freelancer/：仍无新于 10-26 晚分层短名单 / discover / templates；无新 demand_samples_*。
+- /workspace/upwork/：无今日新 checked/digest/screened。
+- /workspace/出海变现/：无新要点正文。
+- /workspace/demand-radar/：exports 仍无新可读岗位导出。
+- /workspace/notes/radar-daily/reminded-ids.json：若无新文件则仍停在上次记录；本轮无新二次扫描文件。
+- 接单短名单目录无新 md/txt；本轮实质增量若有，来自线上雷达包。
+
+动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 Personal Brand Website Build（580，已排除） / AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation（338） / Stripe Connect Payment Split Test（261） / Responsive Business Website with Mobile-Optimized Shop（204） / Counselling Platform Website and App（176） / Fast Service Booking Website（132） / Fix Python Appointment Bot Errors（127） / Add Social Login and Accounts（115） / Dance School Ads Setup（112） / Build IU Management ERP Marketplace（74） / Build Multi-Agent B2B Outreach System（73） / Build Multi-Portal Travel Booking Platform（72） / Flutter Shopping App Build（69） / AI-Integrated Digital Marketing Curriculum Designer（61） / English SEO for Tour Booking Pages/- SEO - SEO Auditing - Keyword Research - WordPress - Google Analytics / Google Tag Management and Yoast SEO（58） / Remote Phone Receptionist Support（23） / Healthcare Sales Executives & Paid Interns for Chennai & Bangalore（6） / Commission-Only Closer + Referral Partners — $500 Per Closed Client（5） / Commission Cold Caller / B2B Sales Partner — AI Receptionist for Small Businesses | 25% First Month + 15% for 6 Months（4） / Japanese-English Executive Assistant KL（3） / Luxury Guest House Photography & 3D Tour（0）。本刷淡出的 Cold Caller for Agency Appointments（20），不补投。
 `},
 ]
 };
