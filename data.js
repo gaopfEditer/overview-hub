@@ -18194,7 +18194,7 @@ MVP 功能范围：编码检测与转换、分隔符/引号修复、坏行报告
 
 动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 Party Rental WordPress Booking Site（440） / AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation（364） / Restaurant & Lounge Booking Website（358） / Stripe Connect Payment Split Test（292） / Responsive Business Website with Mobile-Optimized Shop（237） / Fix Python Appointment Bot Errors（221） / Counselling Platform Website and App（178） / Full-Stack Service Booking Website（108，已排除） / Flutter Shopping App Build（100） / Build IU Management ERP Marketplace（93） / Build Multi-Agent B2B Outreach System（74） / Drive Salon App Bookings（70） / AI-Integrated Digital Marketing Curriculum Designer（61） / Zoho Real Estate Platform Revamp（53） / Social Media Manager for Udibawa（30） / Remote Phone Receptionist Support（23） / Buenos Aires Local Assistant（9） / Full-Cycle B2B Sales & Business Development Manager – IT & Software Services（8） / Healthcare Sales Executives & Paid Interns for Chennai & Bangalore（6） / Commission Cold Caller / B2B Sales Partner — AI Receptionist for Small Businesses | 25% First Month + 15% for 6 Months（4） / Australian Holiday Travel Lead Generation（3，新进） / Hiring commission-only sales reps in Mississauga and the GTA（2）。本刷淡出的 AI Automation for YouTube Growth（102）、Luxury Real Estate Lead Generation Platform（430）、Wix Designer for High-Converting Websites（293），不补投。
 `},
-{"id": "doc-radar-pulse-1230", "title": "需求雷达脉搏 2026-12-30（06:04 早间 → 09:01 午间）", "theme": "市场研究", "date": "2026-12-30 09:01", "summary": "公开池 22/0→23/0 @09:01（相对早间 06:04，新进2/淡出1）。推荐仍空。KW 4：Configure 3 AI Agents Using Claude Code, OpenAI & n8n 136、Responsive Business Website with Mobile-Optimized Shop 248 持平、AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation 372→373、todos contentos 227→228，都不投。本刷最大涨幅是 MCP Freelancer Project Management Integration 336→346。新进 Configure 3 AI Agents Using Claude Code, OpenAI & n8n（136）、Creative Architecture Firm Website（124），不投。淡出 UAE Market Research Appointment Setter（7），不补投。机会卡 130→130，观察 5→5。", "tags": ["雷达", "Freelancer", "脉搏", "预约", "高客单", "SEO", "早间", "22帖", "KW3", "ResponsiveBusinessWebsiteWit", "AIAgentsForAppointmentSchedu", "TodosContentos", "FootballClubLogisticsStrateg", "GoHighLevelCRMAutomationSetu", "MCPFreelancerProjectManageme", "PremiumMultiPageBookingWebsi", "RealEstateISAAppointmentSett", "TravelBookingUIUXAnd", "UAEMarketResearchAppointment", "WixRecurringServiceBookingSe", "淡出AustralianHolidayTravelL", "淡出BuenosAiresLocalAssistan", "淡出FixPythonAppointmentBotE", "淡出HealthcareSalesExecutive", "淡出HiringCommissionOnlySale", "淡出RestaurantLoungeBookingW", "淡出SocialMediaManagerForUdi", "淡出ZohoRealEstatePlatformRe", "淡出FullStackServiceBookingW", "观察收窄至5", "机会卡刷新", "午间", "23帖", "KW4", "Configure3AIAgentsUsing", "CreativeArchitectureFirmWebs", "淡出UAEMarketResearchAppoint"], "source": "", "path": "docs/notes/radar_pulse_2026-12-30.md", "related_docs": ["doc-radar-pulse-1019", "doc-radar-pulse-1020", "doc-radar-pulse-1021", "doc-radar-pulse-1022", "doc-radar-pulse-1023", "doc-radar-pulse-1026", "doc-radar-pulse-1027", "doc-radar-pulse-1028", "doc-radar-pulse-1029", "doc-radar-pulse-1030"], "content": `# 需求雷达脉搏 · 2026-12-30（Asia/Shanghai）
+{"id": "doc-radar-pulse-1230", "title": "需求雷达脉搏 2026-12-30（06:04 早间 → 09:01 午间 → 13:31 下午）", "theme": "市场研究", "date": "2026-12-30 13:31", "summary": "公开池 23/0→24/0 @13:31（相对午间 09:01，新进3/淡出2）。推荐仍空。KW 3：Responsive Business Website with Mobile-Optimized Shop 248→250、AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation 373→374、todos contentos 228→232，都不投。本刷最大涨幅是 Premium Multi-Page Booking Website 137→164。新进 AI Automation for YouTube Growth（107）、Drive Car Bookings With Google & Meta Ads（54）、Office Assistant for Admin Support（8），不投。淡出 Configure 3 AI Agents Using Claude Code, OpenAI & n8n（136）、Creative Architecture Firm Website（124），不补投。机会卡 130→130，观察 5→10。", "tags": ["雷达", "Freelancer", "脉搏", "预约", "高客单", "SEO", "早间", "22帖", "KW3", "ResponsiveBusinessWebsiteWit", "AIAgentsForAppointmentSchedu", "TodosContentos", "FootballClubLogisticsStrateg", "GoHighLevelCRMAutomationSetu", "MCPFreelancerProjectManageme", "PremiumMultiPageBookingWebsi", "RealEstateISAAppointmentSett", "TravelBookingUIUXAnd", "UAEMarketResearchAppointment", "WixRecurringServiceBookingSe", "淡出AustralianHolidayTravelL", "淡出BuenosAiresLocalAssistan", "淡出FixPythonAppointmentBotE", "淡出HealthcareSalesExecutive", "淡出HiringCommissionOnlySale", "淡出RestaurantLoungeBookingW", "淡出SocialMediaManagerForUdi", "淡出ZohoRealEstatePlatformRe", "淡出FullStackServiceBookingW", "观察收窄至5", "机会卡刷新", "午间", "23帖", "KW4", "Configure3AIAgentsUsing", "CreativeArchitectureFirmWebs", "淡出UAEMarketResearchAppoint", "下午", "24帖", "AIAutomationForYouTubeGrowth", "DriveCarBookingsWithGoogle", "OfficeAssistantForAdminSuppo", "淡出Configure3AIAgentsUsing", "淡出CreativeArchitectureFirm", "观察升至10"], "source": "", "path": "docs/notes/radar_pulse_2026-12-30.md", "related_docs": ["doc-radar-pulse-1019", "doc-radar-pulse-1020", "doc-radar-pulse-1021", "doc-radar-pulse-1022", "doc-radar-pulse-1023", "doc-radar-pulse-1026", "doc-radar-pulse-1027", "doc-radar-pulse-1028", "doc-radar-pulse-1029", "doc-radar-pulse-1030"], "content": `# 需求雷达脉搏 · 2026-12-30（Asia/Shanghai）
 
 ## 早间脉搏（约 08:56 +08；雷达 06:04）
 
@@ -18338,6 +18338,75 @@ MVP 功能范围：编码检测与转换、分隔符/引号修复、坏行报告
 - 接单短名单目录无新 md/txt；本轮实质增量若有，来自线上雷达包。
 
 动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 WordPress + WooCommerce + WPRently Party Rental Site — No Booqable（658） / AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation（373） / MCP Freelancer Project Management Integration（346） / Stripe Connect Payment Split Test（297） / Responsive Business Website with Mobile-Optimized Shop（248） / Wix Recurring Service Booking Setup - leading to ongoing maintainance of website（235） / todos contentos（228） / GoHighLevel CRM Automation Setup（215） / Counselling Platform Website and App（178） / Premium Multi-Page Booking Website（137） / Configure 3 AI Agents Using Claude Code, OpenAI & n8n（136，新进） / Creative Architecture Firm Website（124，新进） / Flutter Shopping App Build（105） / Build IU Management ERP Marketplace（94） / Build Multi-Agent B2B Outreach System（75） / Drive Salon App Bookings（74） / AI-Integrated Digital Marketing Curriculum Designer（62） / Travel Booking UI/UX and APK（48） / Football Club Logistics Strategy（32） / Remote Phone Receptionist Support（24） / Full-Cycle B2B Sales & Business Development Manager – IT & Software Services（13） / Real Estate ISA Appointment Setter（10） / Commission Cold Caller / B2B Sales Partner — AI Receptionist for Small Businesses | 25% First Month + 15% for 6 Months（4）。本刷淡出的 UAE Market Research Appointment Setter（7），不补投。
+
+## 下午脉搏（约 14:59 +08；雷达 13:31）
+
+来源：线上 requirement-trendradar data/meta.json + job_leads.json（published_at 2026-12-30 13:31:27 +08，every_4h；job_leads_run_id 20261230-133030-9a0155cb；last_run_id 20261230-133127-fc6c53de；opportunities_run_id 20261230-133127-6673410a）。公开数据 only。相对 午间 09:01 的 23/0：帖数 +1 → 24，推荐池 仍空；新进 3 / 淡出 2。
+
+| 指标 | 数值 |
+|---|---|
+| 帖子总数 | **24**（午间 09:01 23） |
+| 推荐数量 | **0** |
+| Job ingest | OK |
+| Fiverr | 仍跳过（HTTP 403 login/bot wall at https://www.fiverr.com/buyer_requests） |
+| Trends | 仍 demo |
+| 周榜 | weekly_source=computed、weekly_demo_active=false（2026-W53）；关键词周榜仍空，apps_top 以 Product Hunt 为主，不作建站主线 |
+
+## 雷达推荐
+
+- 无（公开池推荐数 0）。
+
+## 关键词过关但仍不推荐（事实）
+
+| 帖 | 预算 | 标 | score | 备注 |
+|---|---|---|---|---|
+| **Responsive Business Website with Mobile-Optimized Shop** | $250–750 | 248→**250** | 75 | 加固/命中tool: lovable, cursor；一期未过；红海，不投 |
+| **AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation** | $375–750 | 373→**374** | 67 | 加固/命中phrase: ai agent；一期未过；红海，不投 |
+| **todos contentos** | $250–750 | 228→**232** | 67 | 加固/命中phrase: mcp server；一期未过；红海，不投 |
+
+关键词过关 3 张，都不投。
+
+## 相对 午间 09:01 变化（事实）
+
+- 推荐池仍空；KW 主信号：Responsive Business Website with Mobile-Optimized Shop 248→250；AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation 373→374；todos contentos 228→232。都不投。
+- **Premium Multi-Page Booking Website**：137→**164** → +27，本刷最大涨幅；关键词未过；一期未过；红海，不投
+- **Travel Booking UI/UX and APK**：48→**70** → +22；关键词未过；一期未过，不投
+- **GoHighLevel CRM Automation Setup**：215→**234** → +19；关键词未过；一期未过；红海，不投
+- **Wix Recurring Service Booking Setup - leading to ongoing maintainance of website**：235→**249** → +14；关键词未过；一期未过；红海，不投
+- **MCP Freelancer Project Management Integration**：346→**359** → +13；关键词未过；红海，不投
+- **Football Club Logistics Strategy**：32→**39** → +7；关键词未过；一期未过，不投
+- **WordPress + WooCommerce + WPRently Party Rental Site — No Booqable**：658→**664** → +6；关键词未过；红海，不投
+- **todos contentos**：228→**232** → +4；一期未过；红海，不投
+- 其他在池涨幅：Responsive Business Website with Mobile-Optimized Shop 248→**250**（+2）、Stripe Connect Payment Split Test 297→**299**（+2）、AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation 373→**374**（+1）、Flutter Shopping App Build 105→**106**（+1）、Full-Cycle B2B Sales & Business Development Manager – IT & Software Services 13→**14**（+1）。
+- 持平：AI-Integrated Digital Marketing Curriculum Designer **62**、Build IU Management ERP Marketplace **94**、Build Multi-Agent B2B Outreach System **75**、Counselling Platform Website and App **178**、Drive Salon App Bookings **74**、Real Estate ISA Appointment Setter **10**、Remote Phone Receptionist Support **24**。
+- 小降：**Commission Cold Caller / B2B Sales Partner — AI Receptionist for Small Businesses | 25% First Month + 15% for 6 Months** 4→**3**（-1）；关键词未过；一期未过；销售/电销岗，不投
+- **淡出**（对比包在池、本刷不在池）：
+
+  | 帖 | 对比标 | 预算 | 备注 |
+  |---|---|---|---|
+  | **Configure 3 AI Agents Using Claude Code, OpenAI & n8n** | 136 | $30–250 | **本刷淡出**；红海，不补投 |
+  | **Creative Architecture Firm Website** | 124 | ₹100000–200000 | **本刷淡出**；关键词未过；一期未过；红海，不补投 |
+
+- **新进**：
+
+  | 帖 | 标 | 预算 | 备注 |
+  |---|---|---|---|
+  | **AI Automation for YouTube Growth** | **107** | $25–50/hr | 本刷入池即 107 标；关键词未过；一期未过；入池即红海，不投 |
+  | **Drive Car Bookings With Google & Meta Ads** | **54** | $30–250 | 本刷入池即 54 标；关键词未过；一期未过；投放/文案岗，不投 |
+  | **Office Assistant for Admin Support** | **8** | ₹37500–75000 | 本刷入池即 8 标；关键词未过；一期未过，不投 |
+
+- 机会卡包：**130**（opportunities_run_id 20261230-133127-6673410a）。观察 5→**10**：新升/新进观察 **browser automation agent playwright**（AI Agent，锚 Stint Browser）、**n8n ai agent docker**（本地 Agent 工作流，锚 World Model for Agentic Commerce）、**n8n custom ai agent workflow**（AI Agent，锚 World Model for Agentic Commerce）、**openai assistants api integration agent**（AI Agent，锚 World Model for Agentic Commerce）、**web scraping gpt agent python**（AI Agent，锚 World Model for Agentic Commerce）；仍在观察 **TinyASR by Telegram**（锚 TinyASR by Telegram）、**ai app launch health check**（锚 AIWriteBook）、**ai generated app security audit**（锚 AIWriteBook）、**claude code local workflow**（锚 Claude Cross-Project Messaging）、**telegram customer support bot developer**（锚 TinyASR by Telegram）。观察卡付费意图分均为 0，不改 SEO 下一动作；PH 产品卡仍不作建站主线。雷达包内仍无 Go 卡。SEO 主线仍优先周边 Go 卡 HiddenRoles（ATS Careers Detector），不随观察名单改道。周榜 2026-W53，apps_top 前项：Perplexity Guardian 1 Decider、Nuko、Andromedus、Cloudy、Mito Upload Your Existing Labs、Wee Woo、Rimlet、SwapCap；新进榜：无新进榜摘录。PH 周榜涨幅不作建站主线，不当 SEO 实盘信号。
+
+### 本地 intel 扫描（相对上次 hub 提交 12-30 10:59）
+
+- /workspace/freelancer/：仍无新于 10-26 晚分层短名单 / discover / templates；无新 demand_samples_*。
+- /workspace/upwork/：无今日新 checked/digest/screened。
+- /workspace/出海变现/：无新要点正文。
+- /workspace/demand-radar/：exports 仍无新可读岗位导出。
+- /workspace/notes/radar-daily/reminded-ids.json：若无新文件则仍停在上次记录；本轮无新二次扫描文件。
+- 接单短名单目录无新 md/txt；本轮实质增量若有，来自线上雷达包。
+
+动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 WordPress + WooCommerce + WPRently Party Rental Site — No Booqable（664） / AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation（374） / MCP Freelancer Project Management Integration（359） / Stripe Connect Payment Split Test（299） / Responsive Business Website with Mobile-Optimized Shop（250） / Wix Recurring Service Booking Setup - leading to ongoing maintainance of website（249） / GoHighLevel CRM Automation Setup（234） / todos contentos（232） / Counselling Platform Website and App（178） / Premium Multi-Page Booking Website（164） / AI Automation for YouTube Growth（107，新进） / Flutter Shopping App Build（106） / Build IU Management ERP Marketplace（94） / Build Multi-Agent B2B Outreach System（75） / Drive Salon App Bookings（74） / Travel Booking UI/UX and APK（70） / AI-Integrated Digital Marketing Curriculum Designer（62） / Drive Car Bookings With Google & Meta Ads（54，新进） / Football Club Logistics Strategy（39） / Remote Phone Receptionist Support（24） / Full-Cycle B2B Sales & Business Development Manager – IT & Software Services（14） / Real Estate ISA Appointment Setter（10） / Office Assistant for Admin Support（8，新进） / Commission Cold Caller / B2B Sales Partner — AI Receptionist for Small Businesses | 25% First Month + 15% for 6 Months（3）。本刷淡出的 Configure 3 AI Agents Using Claude Code, OpenAI & n8n（136）、Creative Architecture Firm Website（124），不补投。
 `},
 ]
 };
