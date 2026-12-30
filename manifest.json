@@ -3672,10 +3672,10 @@
     },
     {
       "id": "doc-radar-pulse-1230",
-      "title": "需求雷达脉搏 2026-12-30（06:04 早间）",
+      "title": "需求雷达脉搏 2026-12-30（06:04 早间 → 09:01 午间）",
       "path": "docs/notes/radar_pulse_2026-12-30.md",
       "theme": "市场研究",
-      "date": "2026-12-30 06:04",
+      "date": "2026-12-30 09:01",
       "tags": [
         "雷达",
         "Freelancer",
@@ -3707,9 +3707,15 @@
         "淡出ZohoRealEstatePlatformRe",
         "淡出FullStackServiceBookingW",
         "观察收窄至5",
-        "机会卡刷新"
+        "机会卡刷新",
+        "午间",
+        "23帖",
+        "KW4",
+        "Configure3AIAgentsUsing",
+        "CreativeArchitectureFirmWebs",
+        "淡出UAEMarketResearchAppoint"
       ],
-      "summary": "公开池 22/0→22/0 @06:04（相对午间 10:51，新进9/淡出9）。推荐仍空。KW 3：Responsive Business Website with Mobile-Optimized Shop 237→248、AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation 364→372、todos contentos 227，都不投。本刷最大涨幅是 WordPress + WooCommerce + WPRently Party Rental Site — No Booqable 440→657。新进 todos contentos（227）、Football Club Logistics Strategy（31）、GoHighLevel CRM Automation Setup（208）、MCP Freelancer Project Management Integration（336）、Premium Multi-Page Booking Website（130）、Real Estate ISA Appointment Setter（9）、Travel Booking UI/UX and APK（46）、UAE Market Research Appointment Setter（7）、Wix Recurring Service Booking Setup - leading to ongoing maintainance of website（227），不投。淡出 Australian Holiday Travel Lead Generation（3）、Buenos Aires Local Assistant（9）、Fix Python Appointment Bot Errors（221）、Healthcare Sales Executives & Paid Interns for Chennai & Bangalore（6）、Hiring commission-only sales reps in Mississauga and the GTA（2）、Restaurant & Lounge Booking Website（358）、Social Media Manager for Udibawa（30）、Zoho Real Estate Platform Revamp（53）、Full-Stack Service Booking Website（108），不补投。机会卡 125→130，观察 8→5。",
+      "summary": "公开池 22/0→23/0 @09:01（相对早间 06:04，新进2/淡出1）。推荐仍空。KW 4：Configure 3 AI Agents Using Claude Code, OpenAI & n8n 136、Responsive Business Website with Mobile-Optimized Shop 248 持平、AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation 372→373、todos contentos 227→228，都不投。本刷最大涨幅是 MCP Freelancer Project Management Integration 336→346。新进 Configure 3 AI Agents Using Claude Code, OpenAI & n8n（136）、Creative Architecture Firm Website（124），不投。淡出 UAE Market Research Appointment Setter（7），不补投。机会卡 130→130，观察 5→5。",
       "related_docs": [
         "doc-radar-pulse-1019",
         "doc-radar-pulse-1020",
