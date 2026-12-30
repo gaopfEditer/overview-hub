@@ -18194,5 +18194,87 @@ MVP 功能范围：编码检测与转换、分隔符/引号修复、坏行报告
 
 动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 Party Rental WordPress Booking Site（440） / AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation（364） / Restaurant & Lounge Booking Website（358） / Stripe Connect Payment Split Test（292） / Responsive Business Website with Mobile-Optimized Shop（237） / Fix Python Appointment Bot Errors（221） / Counselling Platform Website and App（178） / Full-Stack Service Booking Website（108，已排除） / Flutter Shopping App Build（100） / Build IU Management ERP Marketplace（93） / Build Multi-Agent B2B Outreach System（74） / Drive Salon App Bookings（70） / AI-Integrated Digital Marketing Curriculum Designer（61） / Zoho Real Estate Platform Revamp（53） / Social Media Manager for Udibawa（30） / Remote Phone Receptionist Support（23） / Buenos Aires Local Assistant（9） / Full-Cycle B2B Sales & Business Development Manager – IT & Software Services（8） / Healthcare Sales Executives & Paid Interns for Chennai & Bangalore（6） / Commission Cold Caller / B2B Sales Partner — AI Receptionist for Small Businesses | 25% First Month + 15% for 6 Months（4） / Australian Holiday Travel Lead Generation（3，新进） / Hiring commission-only sales reps in Mississauga and the GTA（2）。本刷淡出的 AI Automation for YouTube Growth（102）、Luxury Real Estate Lead Generation Platform（430）、Wix Designer for High-Converting Websites（293），不补投。
 `},
+{"id": "doc-radar-pulse-1230", "title": "需求雷达脉搏 2026-12-30（06:04 早间）", "theme": "市场研究", "date": "2026-12-30 06:04", "summary": "公开池 22/0→22/0 @06:04（相对午间 10:51，新进9/淡出9）。推荐仍空。KW 3：Responsive Business Website with Mobile-Optimized Shop 237→248、AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation 364→372、todos contentos 227，都不投。本刷最大涨幅是 WordPress + WooCommerce + WPRently Party Rental Site — No Booqable 440→657。新进 todos contentos（227）、Football Club Logistics Strategy（31）、GoHighLevel CRM Automation Setup（208）、MCP Freelancer Project Management Integration（336）、Premium Multi-Page Booking Website（130）、Real Estate ISA Appointment Setter（9）、Travel Booking UI/UX and APK（46）、UAE Market Research Appointment Setter（7）、Wix Recurring Service Booking Setup - leading to ongoing maintainance of website（227），不投。淡出 Australian Holiday Travel Lead Generation（3）、Buenos Aires Local Assistant（9）、Fix Python Appointment Bot Errors（221）、Healthcare Sales Executives & Paid Interns for Chennai & Bangalore（6）、Hiring commission-only sales reps in Mississauga and the GTA（2）、Restaurant & Lounge Booking Website（358）、Social Media Manager for Udibawa（30）、Zoho Real Estate Platform Revamp（53）、Full-Stack Service Booking Website（108），不补投。机会卡 125→130，观察 8→5。", "tags": ["雷达", "Freelancer", "脉搏", "预约", "高客单", "SEO", "早间", "22帖", "KW3", "ResponsiveBusinessWebsiteWit", "AIAgentsForAppointmentSchedu", "TodosContentos", "FootballClubLogisticsStrateg", "GoHighLevelCRMAutomationSetu", "MCPFreelancerProjectManageme", "PremiumMultiPageBookingWebsi", "RealEstateISAAppointmentSett", "TravelBookingUIUXAnd", "UAEMarketResearchAppointment", "WixRecurringServiceBookingSe", "淡出AustralianHolidayTravelL", "淡出BuenosAiresLocalAssistan", "淡出FixPythonAppointmentBotE", "淡出HealthcareSalesExecutive", "淡出HiringCommissionOnlySale", "淡出RestaurantLoungeBookingW", "淡出SocialMediaManagerForUdi", "淡出ZohoRealEstatePlatformRe", "淡出FullStackServiceBookingW", "观察收窄至5", "机会卡刷新"], "source": "", "path": "docs/notes/radar_pulse_2026-12-30.md", "related_docs": ["doc-radar-pulse-1019", "doc-radar-pulse-1020", "doc-radar-pulse-1021", "doc-radar-pulse-1022", "doc-radar-pulse-1023", "doc-radar-pulse-1026", "doc-radar-pulse-1027", "doc-radar-pulse-1028", "doc-radar-pulse-1029", "doc-radar-pulse-1030"], "content": `# 需求雷达脉搏 · 2026-12-30（Asia/Shanghai）
+
+## 早间脉搏（约 08:56 +08；雷达 06:04）
+
+来源：线上 requirement-trendradar data/meta.json + job_leads.json（published_at 2026-12-30 06:04:57 +08，every_4h；job_leads_run_id 20261230-060359-27f484af；last_run_id 20261230-060457-be8a41ba；opportunities_run_id 20261230-060457-04a61fc4）。公开数据 only。相对 午间 10:51 的 22/0：帖数 0 → 22，推荐池 仍空；新进 9 / 淡出 9。
+
+| 指标 | 数值 |
+|---|---|
+| 帖子总数 | **22**（午间 10:51 22） |
+| 推荐数量 | **0** |
+| Job ingest | OK |
+| Fiverr | 仍跳过（HTTP 403 login/bot wall at https://www.fiverr.com/buyer_requests） |
+| Trends | 仍 demo |
+| 周榜 | weekly_source=computed、weekly_demo_active=false（2026-W53）；关键词周榜仍空，apps_top 以 Product Hunt 为主，不作建站主线 |
+
+## 雷达推荐
+
+- 无（公开池推荐数 0）。
+
+## 关键词过关但仍不推荐（事实）
+
+| 帖 | 预算 | 标 | score | 备注 |
+|---|---|---|---|---|
+| **Responsive Business Website with Mobile-Optimized Shop** | $250–750 | 237→**248** | 75 | 加固/命中tool: lovable, cursor；一期未过；红海，不投 |
+| **AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation** | $375–750 | 364→**372** | 67 | 加固/命中phrase: ai agent；一期未过；红海，不投 |
+| **todos contentos** | $250–750 | **227** | 67 | 加固/命中phrase: mcp server；一期未过；红海，不投 |
+
+关键词过关 3 张，都不投。
+
+## 相对 午间 10:51 变化（事实）
+
+- 推荐池仍空；KW 主信号：Responsive Business Website with Mobile-Optimized Shop 237→248；AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation 364→372；新进 todos contentos 227。都不投。
+- **WordPress + WooCommerce + WPRently Party Rental Site — No Booqable**：440→**657** → +217，本刷最大涨幅；关键词未过；红海，不投
+- **Responsive Business Website with Mobile-Optimized Shop**：237→**248** → +11；一期未过；红海，不投
+- **AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation**：364→**372** → +8；一期未过；红海，不投
+- **Flutter Shopping App Build**：100→**105** → +5；关键词未过；一期未过；红海，不投
+- **Full-Cycle B2B Sales & Business Development Manager – IT & Software Services**：8→**13** → +5；关键词未过；一期未过；销售/电销岗，不投
+- **Drive Salon App Bookings**：70→**74** → +4；关键词未过；一期未过，不投
+- **Stripe Connect Payment Split Test**：292→**296** → +4；关键词未过；红海，不投
+- 其他在池涨幅：AI-Integrated Digital Marketing Curriculum Designer 61→**62**（+1）、Build IU Management ERP Marketplace 93→**94**（+1）、Build Multi-Agent B2B Outreach System 74→**75**（+1）、Remote Phone Receptionist Support 23→**24**（+1）。
+- 持平：Commission Cold Caller / B2B Sales Partner — AI Receptionist for Small Businesses | 25% First Month + 15% for 6 Months **4**、Counselling Platform Website and App **178**。
+- **淡出**（对比包在池、本刷不在池）：
+
+  | 帖 | 对比标 | 预算 | 备注 |
+  |---|---|---|---|
+  | **Australian Holiday Travel Lead Generation** | 3 | $30–250 | **本刷淡出**；关键词未过；一期未过，不补投 |
+  | **Buenos Aires Local Assistant** | 9 | $8–15/hr | **本刷淡出**；关键词未过；一期未过，不补投 |
+  | **Fix Python Appointment Bot Errors** | 221 | $30–250 | **本刷淡出**；关键词未过；红海，不补投 |
+  | **Healthcare Sales Executives & Paid Interns for Chennai & Bangalore** | 6 | ₹600–1500 | **本刷淡出**；关键词未过；一期未过；销售/电销岗，不补投 |
+  | **Hiring commission-only sales reps in Mississauga and the GTA** | 2 | $250–750 | **本刷淡出**；关键词未过；一期未过；销售/电销岗，不补投 |
+  | **Restaurant & Lounge Booking Website** | 358 | €30–250 | **本刷淡出**；关键词未过；一期未过；红海，不补投 |
+  | **Social Media Manager for Udibawa** | 30 | ₹1500–12500 | **本刷淡出**；关键词未过；一期未过，不补投 |
+  | **Zoho Real Estate Platform Revamp** | 53 | ₹1500–12500 | **本刷淡出**；关键词未过；一期未过，不补投 |
+  | **Full-Stack Service Booking Website** | 108 | ₹1500–12500 | **本刷淡出**；已排除；关键词未过；一期未过；红海，不补投 |
+
+- **新进**：
+
+  | 帖 | 标 | 预算 | 备注 |
+  |---|---|---|---|
+  | **todos contentos** | **227** | $250–750 | 本刷入池即 227 标；一期未过；入池即红海，不投 |
+  | **Football Club Logistics Strategy** | **31** | $30–250 | 本刷入池即 31 标；关键词未过；一期未过，不投 |
+  | **GoHighLevel CRM Automation Setup** | **208** | $30–250 | 本刷入池即 208 标；关键词未过；一期未过；入池即红海，不投 |
+  | **MCP Freelancer Project Management Integration** | **336** | €250–750 | 本刷入池即 336 标；关键词未过；入池即红海，不投 |
+  | **Premium Multi-Page Booking Website** | **130** | ₹1500–12500 | 本刷入池即 130 标；关键词未过；一期未过；入池即红海，不投 |
+  | **Real Estate ISA Appointment Setter** | **9** | $2–8/hr | 本刷入池即 9 标；关键词未过；一期未过；销售/电销岗，不投 |
+  | **Travel Booking UI/UX and APK** | **46** | ₹1500–12500 | 本刷入池即 46 标；关键词未过；一期未过，不投 |
+  | **UAE Market Research Appointment Setter** | **7** | ₹1500–12500 | 本刷入池即 7 标；关键词未过；一期未过；销售/电销岗，不投 |
+  | **Wix Recurring Service Booking Setup - leading to ongoing maintainance of website** | **227** | £20–250 | 本刷入池即 227 标；关键词未过；一期未过；入池即红海，不投 |
+
+- 机会卡包：125→**130**（opportunities_run_id 20261230-060457-04a61fc4）。观察 8→**5**：新升/新进观察 **TinyASR by Telegram**（Product Hunt，锚 TinyASR by Telegram）、**telegram customer support bot developer**（AI 客服，锚 TinyASR by Telegram）；淡出观察 **browser automation agent playwright**、**n8n ai agent docker**、**n8n custom ai agent workflow**、**openai assistants api integration agent**、**web scraping gpt agent python**；仍在观察 **ai app launch health check**（锚 AIWriteBook）、**ai generated app security audit**（锚 AIWriteBook）、**claude code local workflow**（锚 Claude Cross-Project Messaging）。观察卡付费意图分均为 0，不改 SEO 下一动作；PH 产品卡仍不作建站主线。雷达包内仍无 Go 卡。SEO 主线仍优先周边 Go 卡 HiddenRoles（ATS Careers Detector），不随观察名单改道。周榜 2026-W53，apps_top 前项：Andromedus、Geulsoe、Jife、Wee Woo、Perplexity Guardian 1 Decider、Poolside Desktop Assistant、Mito Upload Your Existing Labs、Latte；新进榜：无新进榜摘录。PH 周榜涨幅不作建站主线，不当 SEO 实盘信号。
+
+### 本地 intel 扫描（相对上次 hub 提交 12-29 10:56）
+
+- /workspace/freelancer/：仍无新于 10-26 晚分层短名单 / discover / templates；无新 demand_samples_*。
+- /workspace/upwork/：无今日新 checked/digest/screened。
+- /workspace/出海变现/：无新要点正文。
+- /workspace/demand-radar/：exports 仍无新可读岗位导出。
+- /workspace/notes/radar-daily/reminded-ids.json：若无新文件则仍停在上次记录；本轮无新二次扫描文件。
+- 接单短名单目录无新 md/txt；本轮实质增量若有，来自线上雷达包。
+
+动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 WordPress + WooCommerce + WPRently Party Rental Site — No Booqable（657） / AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation（372） / MCP Freelancer Project Management Integration（336，新进） / Stripe Connect Payment Split Test（296） / Responsive Business Website with Mobile-Optimized Shop（248） / todos contentos（227，新进） / Wix Recurring Service Booking Setup - leading to ongoing maintainance of website（227，新进） / GoHighLevel CRM Automation Setup（208，新进） / Counselling Platform Website and App（178） / Premium Multi-Page Booking Website（130，新进） / Flutter Shopping App Build（105） / Build IU Management ERP Marketplace（94） / Build Multi-Agent B2B Outreach System（75） / Drive Salon App Bookings（74） / AI-Integrated Digital Marketing Curriculum Designer（62） / Travel Booking UI/UX and APK（46，新进） / Football Club Logistics Strategy（31，新进） / Remote Phone Receptionist Support（24） / Full-Cycle B2B Sales & Business Development Manager – IT & Software Services（13） / Real Estate ISA Appointment Setter（9，新进） / UAE Market Research Appointment Setter（7，新进） / Commission Cold Caller / B2B Sales Partner — AI Receptionist for Small Businesses | 25% First Month + 15% for 6 Months（4）。本刷淡出的 Australian Holiday Travel Lead Generation（3）、Buenos Aires Local Assistant（9）、Fix Python Appointment Bot Errors（221）、Healthcare Sales Executives & Paid Interns for Chennai & Bangalore（6）、Hiring commission-only sales reps in Mississauga and the GTA（2）、Restaurant & Lounge Booking Website（358）、Social Media Manager for Udibawa（30）、Zoho Real Estate Platform Revamp（53）、Full-Stack Service Booking Website（108），不补投。
+`},
 ]
 };
