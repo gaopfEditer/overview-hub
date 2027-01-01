@@ -18564,7 +18564,7 @@ MVP 功能范围：编码检测与转换、分隔符/引号修复、坏行报告
 
 动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 MCP Freelancer Project Management Integration（404） / AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation（381） / Stripe Connect Payment Split Test（305） / Dog Grooming Website Development（300，新进） / UI/UX Design for a Local Salon Appointment Booking Website（298） / Website Color Scheme Integration（280，已排除） / GoHighLevel CRM Automation Setup（277） / todos contentos（252） / Responsive Business Website with Mobile-Optimized Shop（251） / Event Center Website and Marketing（219，新进） / Counselling Platform Website and App（178） / Configure 3 AI Agents Using Claude Code, OpenAI & n8n（148） / One-Page Site With AI Chatbot（118，新进） / Flutter Shopping App Build（109） / Hotel name（102） / Build IU Management ERP Marketplace（97） / Drive Salon App Bookings（75） / Build Multi-Tenant Estate Management SaaS（43，已排除） / B2B Cold Caller for AI Services（24） / Australian Holiday Travel Leads, Priority on Families Traveling Soon（23） / Buenos Aires Local Assistant（15） / Full-Cycle B2B Sales & Business Development Manager – IT & Software Services（14） / B2B Cold Caller for Meta Ads（0）。本刷淡出的 Remote Phone Receptionist Support（24）、Solar Consultation Booking Website（254），不补投。
 `},
-{"id": "doc-radar-pulse-0101", "title": "需求雷达脉搏 2027-01-01（03:16 晚间）", "theme": "市场研究", "date": "2027-01-01 03:16", "summary": "公开池 23/0→21/1 @03:16（相对下午 13:33，新进4/淡出6）。推荐 1。KW 5：Responsive Business Website with Mobile-Optimized Shop 251→253、AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation 381→385、One-Page Site With AI Chatbot 118→204、todos contentos 252→256、UI/UX Design for a Local Salon Appointment Booking Website 298→316。本刷最大涨幅是 Event Center Website and Marketing 219→404。新进 Windows Local AI Environment Setup（36）、Google & Meta Ads for Tire Repair（98）、MediCare Diagnostic Centre Management Website（91）、Commission-only phone sales rep – we give you the leads (UK / US)（6），不投。淡出 Configure 3 AI Agents Using Claude Code, OpenAI & n8n（148）、Australian Holiday Travel Leads, Priority on Families Traveling Soon（23）、B2B Cold Caller for Meta Ads（0）、Buenos Aires Local Assistant（15）、Counselling Platform Website and App（178）、Hotel name（102），不补投。机会卡 133→126，观察 9→8。", "tags": ["雷达", "Freelancer", "脉搏", "预约", "高客单", "SEO", "晚间", "21帖", "KW5", "WindowsLocalAIEnvironmentSet", "ResponsiveBusinessWebsiteWit", "AIAgentsForAppointmentSchedu", "OnePageSiteWithAI", "TodosContentos", "UIUXDesignForA", "GoogleMetaAdsForTire", "MediCareDiagnosticCentreMana", "CommissionOnlyPhoneSalesRep", "淡出Configure3AIAgentsUsing", "淡出AustralianHolidayTravelL", "淡出B2BColdCallerForMeta", "淡出BuenosAiresLocalAssistan", "淡出CounsellingPlatformWebsi", "淡出HotelName", "观察收窄至8", "机会卡刷新"], "source": "", "path": "docs/notes/radar_pulse_2027-01-01.md", "related_docs": ["doc-radar-pulse-1019", "doc-radar-pulse-1020", "doc-radar-pulse-1021", "doc-radar-pulse-1022", "doc-radar-pulse-1023", "doc-radar-pulse-1026", "doc-radar-pulse-1027", "doc-radar-pulse-1028", "doc-radar-pulse-1029", "doc-radar-pulse-1030"], "content": `# 需求雷达脉搏 · 2027-01-01（Asia/Shanghai）
+{"id": "doc-radar-pulse-0101", "title": "需求雷达脉搏 2027-01-01（03:16 晚间 → 09:16 午间）", "theme": "市场研究", "date": "2027-01-01 09:16", "summary": "公开池 21/1→21/1 @09:16（相对晚间 03:16，新进2/淡出2）。推荐 1。KW 4：Responsive Business Website with Mobile-Optimized Shop 253 持平、AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation 385→387、todos contentos 256→259、UI/UX Design for a Local Salon Appointment Booking Website 316→319。本刷最大涨幅是 MediCare Diagnostic Centre Management Website 91→103。新进 Sales Partner for Website and Software Projects (Commission Only)（12）、Website Profil Bisnis Profesional（25），不投。淡出 One-Page Site With AI Chatbot（204）、Website Color Scheme Integration（370），不补投。机会卡 126→129，观察 8→9。", "tags": ["雷达", "Freelancer", "脉搏", "预约", "高客单", "SEO", "晚间", "21帖", "KW5", "WindowsLocalAIEnvironmentSet", "ResponsiveBusinessWebsiteWit", "AIAgentsForAppointmentSchedu", "OnePageSiteWithAI", "TodosContentos", "UIUXDesignForA", "GoogleMetaAdsForTire", "MediCareDiagnosticCentreMana", "CommissionOnlyPhoneSalesRep", "淡出Configure3AIAgentsUsing", "淡出AustralianHolidayTravelL", "淡出B2BColdCallerForMeta", "淡出BuenosAiresLocalAssistan", "淡出CounsellingPlatformWebsi", "淡出HotelName", "观察收窄至8", "机会卡刷新", "午间", "KW4", "SalesPartnerForWebsiteAnd", "WebsiteProfilBisnisProfesion", "淡出OnePageSiteWithAI", "淡出WebsiteColorSchemeIntegr", "观察升至9"], "source": "", "path": "docs/notes/radar_pulse_2027-01-01.md", "related_docs": ["doc-radar-pulse-1019", "doc-radar-pulse-1020", "doc-radar-pulse-1021", "doc-radar-pulse-1022", "doc-radar-pulse-1023", "doc-radar-pulse-1026", "doc-radar-pulse-1027", "doc-radar-pulse-1028", "doc-radar-pulse-1029", "doc-radar-pulse-1030"], "content": `# 需求雷达脉搏 · 2027-01-01（Asia/Shanghai）
 
 ## 晚间脉搏（约 08:58 +08；雷达 03:16）
 
@@ -18642,6 +18642,73 @@ MVP 功能范围：编码检测与转换、分隔符/引号修复、坏行报告
 - 接单短名单目录无新 md/txt；本轮实质增量若有，来自线上雷达包。
 
 动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 Dog Grooming Website Development（481） / MCP Freelancer Project Management Integration（416） / Event Center Website and Marketing（404） / AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation（385） / Website Color Scheme Integration（370，已排除） / UI/UX Design for a Local Salon Appointment Booking Website（316） / Stripe Connect Payment Split Test（307） / GoHighLevel CRM Automation Setup（285） / todos contentos（256） / Responsive Business Website with Mobile-Optimized Shop（253） / One-Page Site With AI Chatbot（204） / Flutter Shopping App Build（113） / Build IU Management ERP Marketplace（99） / Google & Meta Ads for Tire Repair（98，新进） / MediCare Diagnostic Centre Management Website（91，新进） / Drive Salon App Bookings（75） / Build Multi-Tenant Estate Management SaaS（45，已排除） / Windows Local AI Environment Setup（36，新进） / B2B Cold Caller for AI Services（25） / Full-Cycle B2B Sales & Business Development Manager – IT & Software Services（14） / Commission-only phone sales rep – we give you the leads (UK / US)（6，新进，已排除）。本刷淡出的 Configure 3 AI Agents Using Claude Code, OpenAI & n8n（148）、Australian Holiday Travel Leads, Priority on Families Traveling Soon（23）、B2B Cold Caller for Meta Ads（0）、Buenos Aires Local Assistant（15）、Counselling Platform Website and App（178）、Hotel name（102），不补投。
+
+## 午间脉搏（约 11:00 +08；雷达 09:16）
+
+来源：线上 requirement-trendradar data/meta.json + job_leads.json（published_at 2027-01-01 09:16:59 +08，every_4h；job_leads_run_id 20270101-091602-0acf5b06；last_run_id 20270101-091659-4b4bdc6d；opportunities_run_id 20270101-091659-717587df）。公开数据 only。相对 晚间 03:16 的 21/1：帖数 0 → 21，推荐池 1；新进 2 / 淡出 2。
+
+| 指标 | 数值 |
+|---|---|
+| 帖子总数 | **21**（晚间 03:16 21） |
+| 推荐数量 | **1** |
+| Job ingest | OK |
+| Fiverr | 仍跳过（HTTP 403 login/bot wall at https://www.fiverr.com/buyer_requests） |
+| Trends | 仍 demo |
+| 周榜 | weekly_source=computed、weekly_demo_active=false（2026-W53）；关键词周榜仍空，apps_top 以 Product Hunt 为主，不作建站主线 |
+
+## 雷达推荐
+
+- **Windows Local AI Environment Setup**（标 36，₹400–750/hr）
+
+## 关键词过关但仍不推荐（事实）
+
+| 帖 | 预算 | 标 | score | 备注 |
+|---|---|---|---|---|
+| **Responsive Business Website with Mobile-Optimized Shop** | $250–750 | **253** | 75 | 加固/命中tool: lovable, cursor；一期未过；红海，不投 |
+| **AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation** | $375–750 | 385→**387** | 67 | 加固/命中phrase: ai agent；一期未过；红海，不投 |
+| **todos contentos** | $250–750 | 256→**259** | 67 | 加固/命中phrase: mcp server；一期未过；红海，不投 |
+| **UI/UX Design for a Local Salon Appointment Booking Website** | $100–150 | 316→**319** | 67 | 嵌入/命中phrase: appointment booking；一期未过；红海，不投 |
+
+关键词过关 4 张。
+
+## 相对 晚间 03:16 变化（事实）
+
+- 推荐 1；KW：Responsive Business Website with Mobile-Optimized Shop 253 持平；AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation 385→387；todos contentos 256→259；UI/UX Design for a Local Salon Appointment Booking Website 316→319。
+- **MediCare Diagnostic Centre Management Website**：91→**103** → +12，本刷最大涨幅；关键词未过；一期未过；红海，不投
+- **Dog Grooming Website Development**：481→**490** → +9；关键词未过；一期未过；红海，不投
+- **Google & Meta Ads for Tire Repair**：98→**107** → +9；关键词未过；一期未过；红海；投放/文案岗，不投
+- **Event Center Website and Marketing**：404→**412** → +8；关键词未过；一期未过；红海，不投
+- **todos contentos**：256→**259** → +3；一期未过；红海，不投
+- **UI/UX Design for a Local Salon Appointment Booking Website**：316→**319** → +3；一期未过；红海，不投
+- **GoHighLevel CRM Automation Setup**：285→**288** → +3；关键词未过；一期未过；红海，不投
+- 其他在池涨幅：AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation 385→**387**（+2）、Build Multi-Tenant Estate Management SaaS 45→**47**（+2）、Drive Salon App Bookings 75→**76**（+1）、MCP Freelancer Project Management Integration 416→**417**（+1）、Stripe Connect Payment Split Test 307→**308**（+1）。
+- 持平：Windows Local AI Environment Setup **36**、Responsive Business Website with Mobile-Optimized Shop **253**、B2B Cold Caller for AI Services **25**、Build IU Management ERP Marketplace **99**、Flutter Shopping App Build **113**、Full-Cycle B2B Sales & Business Development Manager – IT & Software Services **14**、Commission-only phone sales rep – we give you the leads (UK / US) **6**。
+- **淡出**（对比包在池、本刷不在池）：
+
+  | 帖 | 对比标 | 预算 | 备注 |
+  |---|---|---|---|
+  | **One-Page Site With AI Chatbot** | 204 | $10–30 | **本刷淡出**；一期未过；红海，不补投 |
+  | **Website Color Scheme Integration** | 370 | $750–1500 | **本刷淡出**；已排除；关键词未过；红海，不补投 |
+
+- **新进**：
+
+  | 帖 | 标 | 预算 | 备注 |
+  |---|---|---|---|
+  | **Sales Partner for Website and Software Projects (Commission Only)** | **12** | $10–30 | 本刷入池即 12 标；关键词未过；一期未过；销售/电销岗，不投 |
+  | **Website Profil Bisnis Profesional** | **25** | $15–25/hr | 本刷入池即 25 标；关键词未过；一期未过，不投 |
+
+- 机会卡包：126→**129**（opportunities_run_id 20270101-091659-717587df）。观察 8→**9**：新升/新进观察 **Fumadocs Factory**（Product Hunt，锚 Fumadocs Factory）；仍在观察 **Windows Local AI Environment Setup**（锚 Windows Local AI Environment Setup）、**ai generated app security audit**（锚 0security）、**intercom ai chatbot custom workflow**（锚 Notion Custom Blocks）、**n8n custom ai agent workflow**（锚 Notion Custom Blocks）、**owasp security fix nextjs app**（锚 0security）、**rate limit api security harden**（锚 0security）、**shopify app custom integration api**（锚 Notion Custom Blocks）、**zapier replacement custom api integration**（锚 Notion Custom Blocks）。雷达包内仍无 Go 卡。SEO 主线仍优先周边 Go 卡 HiddenRoles（ATS Careers Detector），不随观察名单改道。周榜 2026-W53，apps_top 前项：Dingbat、Fumadocs Factory、Magic Middle Click、Bloodmotion；新进榜：无新进榜摘录。PH 周榜涨幅不作建站主线，不当 SEO 实盘信号。
+
+### 本地 intel 扫描（相对上次 hub 提交 01-01 08:59）
+
+- /workspace/freelancer/：仍无新于 10-26 晚分层短名单 / discover / templates；无新 demand_samples_*。
+- /workspace/upwork/：无今日新 checked/digest/screened。
+- /workspace/出海变现/：无新要点正文。
+- /workspace/demand-radar/：exports 仍无新可读岗位导出。
+- /workspace/notes/radar-daily/reminded-ids.json：若无新文件则仍停在上次记录；本轮无新二次扫描文件。
+- 接单短名单目录无新 md/txt；本轮实质增量若有，来自线上雷达包。
+
+动作：过滤口径不变——只追高客单；标多/低价/电销约访/投放岗/泛建站/整盘低码一律不投；主线 SEO 找词建站，平台接单降优先级。不追 Dog Grooming Website Development（490） / MCP Freelancer Project Management Integration（417） / Event Center Website and Marketing（412） / AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation（387） / UI/UX Design for a Local Salon Appointment Booking Website（319） / Stripe Connect Payment Split Test（308） / GoHighLevel CRM Automation Setup（288） / todos contentos（259） / Responsive Business Website with Mobile-Optimized Shop（253） / Flutter Shopping App Build（113） / Google & Meta Ads for Tire Repair（107） / MediCare Diagnostic Centre Management Website（103） / Build IU Management ERP Marketplace（99） / Drive Salon App Bookings（76） / Build Multi-Tenant Estate Management SaaS（47，已排除） / Windows Local AI Environment Setup（36） / B2B Cold Caller for AI Services（25） / Website Profil Bisnis Profesional（25，新进） / Full-Cycle B2B Sales & Business Development Manager – IT & Software Services（14） / Sales Partner for Website and Software Projects (Commission Only)（12，新进） / Commission-only phone sales rep – we give you the leads (UK / US)（6，已排除）。本刷淡出的 One-Page Site With AI Chatbot（204）、Website Color Scheme Integration（370），不补投。
 `},
 ]
 };
